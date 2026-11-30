@@ -1,0 +1,234 @@
+{
+ "date": "2026-11-30",
+ "processed_at": "2026-11-30T06:15:35+01:00",
+ "searches_used": 40,
+ "notes": "collector run in sandbox (FRESH, 35 candidates); 4 of 35 candidates kept; 1 item from web search; claude_checks: Carbon Herald and Energimyndigheten opened (nothing new in scope), IEA/Sodir/OIES 403 -> site searches found nothing new; 16 related links",
+ "sent_to_review": [
+  {
+   "title": "Australia and Singapore set terms for cross-border CO₂ storage",
+   "title_en": null,
+   "source": "Global CCS Institute",
+   "date": "2026-11-26",
+   "url": "https://www.globalccsinstitute.com/australia-and-singapore-set-terms-for-cross-border-co%e2%82%82-storage/",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "Australia and Singapore signed a bilateral treaty in Canberra on 24 November governing the shipment of CO₂ captured in Singapore to Australia for permanent sub-seabed storage. Singapore accounts for emissions up to the point where a shipment is first offloaded in Australian jurisdiction, measured on the quantity and composition of the CO₂ stream; Australia is responsible from that handover onward. The treaty enters into force 30 days after both governments complete domestic procedures, after which a Joint Management Committee will coordinate permitting and measurement and verification.",
+   "why_it_matters": "A worked template for allocating emissions liability at a ship-to-terminal handover point between an exporting and a storing state, directly comparable to the Nordic bilateral export arrangements used for Northern Lights and Greensand.",
+   "candidate_id": "d31cacb792",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Upstream (paywalled)",
+     "url": "https://www.upstreamonline.com/carbon-capture/australia-and-singapore-target-cross-border-ccs-in-first-of-its-kind-agreement/2-1-2079038"
+    }
+   ],
+   "related": [
+    {
+     "title": "Fem nordeuropeiska länder ingår bilaterala överenskommelser om export av koldioxid för permanent lagring",
+     "url": "https://regeringen.se/pressmeddelanden/2024/04/fem-nordeuropeiska-lander-ingar-bilaterala-overenskommelser-om-export-av-koldioxid-for-permanent-lagring/",
+     "source": "Regeringskansliet",
+     "reason": "The North Sea equivalent: the 2024 bilateral arrangements between Sweden, Norway, Denmark, Belgium and the Netherlands that enable cross-border CO₂ export for storage."
+    },
+    {
+     "title": "Northern Lights enters into cross-border transport and storage agreement with Ørsted",
+     "url": "https://norlights.com/news/northern-lights-enters-into-cross-border-transport-and-storage-agreement-with-orsted/",
+     "source": "Northern Lights",
+     "reason": "A commercial cross-border ship-based CO₂ export contract (Denmark to Norway) operating under the kind of state-to-state framework the treaty creates."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "DNV awards Approval in Principle for LCO2 carrier design developed by Shell and Brevik Engineering",
+     "url": "https://www.dnv.com/news/dnv-awards-approval-in-principle-for-lco2-carrier-design-developed-by-shell-and-brevik-engineering",
+     "source": "DNV",
+     "reason": "Large LCO₂ carrier design aimed at Asia-Pacific CCS shipping, the vessel class an Australia–Singapore export route would need.",
+     "reason_dropped": "could not verify page (HTTP 403)"
+    }
+   ],
+   "id": "d31cacb792",
+   "found_by": "candidate",
+   "run_date": "2026-11-30"
+  },
+  {
+   "title": "Milliardkutt kan få konsekvenser for karbonfangst",
+   "title_en": "Billion-krone cut may have consequences for carbon capture",
+   "source": "Teknisk Ukeblad (TU.no)",
+   "date": "2026-11-25",
+   "url": "https://www.tu.no/energi/enova-milliardkutt-kan-fa-konsekvenser-for-karbonfangst/7188442",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "Zero, Bellona, CCUS Norge and Klimakur for avfallsforbrenning (KAN) jointly called on the parties in Norway's budget negotiations to set aside more money for Enova and carbon capture, after the government's 2027 budget proposal cut Enova's appropriation by about NOK 4 billion. Enova says carbon-capture activity will remain high in 2027 but that a budget of the proposed size would affect its support offering afterwards. Bellona warns the next funding round could only support capture at parts of one waste incineration plant and some smaller biogas plants.",
+   "why_it_matters": "Enova funding sets how many new Norwegian capture sources (waste-to-energy, biogas) enter the network after Longship, i.e. the future CO₂ volumes feeding Northern Lights and other shipping chains.",
+   "candidate_id": "e6f8d4811f",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Celsio puts Klemetsrud carbon capture project on hold",
+     "url": "https://gassnova.no/en/news/celsio-puts-klemetsrud-carbon-capture-project-on-hold",
+     "source": "Gassnova",
+     "reason": "Earlier example of how public funding caps and cost estimates decided whether a Norwegian waste-to-energy capture project went ahead."
+    },
+    {
+     "title": "The entire CCS value chain must be considered as one system",
+     "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+     "source": "CCS Norway (Gassnova)",
+     "reason": "Longship lessons on where costs and risks arise between capture, transport and storage, relevant to how cuts at the capture end propagate along the chain."
+    },
+    {
+     "title": "Brevik CCS shares lessons learned from industrial carbon capture",
+     "url": "https://ccsnorway.com/brevik-ccs-carbon-capture-lessons-learned-2025",
+     "source": "CCS Norway (Gassnova)",
+     "reason": "Benefits-realisation reporting from the state-funded Brevik project, the reference case for what public CCS support has delivered so far."
+    }
+   ],
+   "id": "e6f8d4811f",
+   "found_by": "candidate",
+   "run_date": "2026-11-30"
+  },
+  {
+   "title": "Impact of compositional variability of CO2 mixture on pipeline flow under variable operating and design conditions",
+   "title_en": null,
+   "source": "International Journal of Greenhouse Gas Control",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1016/j.ijggc.2026.104836",
+   "type": "paper",
+   "paywalled": false,
+   "category": "transport",
+   "summary": "The paper examines how variable amounts of impurities such as N₂, O₂, CH₄ and H₂ in captured CO₂ streams affect thermophysical properties, phase behaviour and the pressure and temperature evolution along transport pipelines. The authors train Kolmogorov–Arnold networks on simulations from a one-dimensional Homogeneous Equilibrium Model to study the effect of compositional variability under different operating and design conditions.",
+   "why_it_matters": "Multi-source networks blend streams of different purity; a fast surrogate for how composition shifts pressure drop and phase behaviour helps set pipeline sizing and CO₂ specifications in network-design models.",
+   "candidate_id": "ab82c9b829",
+   "authors": "Luca Xhasana, Gabriele Bicelli, Davide Picchi, Valentina Ciriello, Daniel M. Tartakovsky",
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Carbon Dioxide Pipeline Ordinance: new safety requirements for CO₂ transport infrastructure",
+     "url": "https://www.gleisslutz.com/en/know-how/carbon-dioxide-pipeline-ordinance-new-safety-requirements-co2-transport-infrastructure",
+     "source": "Gleiss Lutz",
+     "reason": "Germany's draft CO₂ pipeline safety ordinance, the regulatory side of designing pipelines for impure CO₂ streams."
+    },
+    {
+     "title": "CO₂ Pipelines under the New KSpTG: Operator Obligations, Liability and Regulatory Outlook",
+     "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/co2-pipelines-under-the-new-ksptg-operator-obligations-liability-and-regulatory-outlook.html",
+     "source": "Heuking",
+     "reason": "Operator duties and leak liability for CO₂ pipelines and networks under Germany's amended act, which shape design margins."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "DNV and Partners commence second phase of low-pressure CO₂ ship transport project",
+     "url": "https://www.dnv.com/news/2026/dnv-and-partners-commence-second-phase-of-low-pressure-co-ship-transport-project/",
+     "source": "DNV",
+     "reason": "The CETO JIP studies the same impurity question for ship transport, generating data for CO₂ product specifications.",
+     "reason_dropped": "could not verify page (HTTP 403)"
+    }
+   ],
+   "id": "ab82c9b829",
+   "found_by": "candidate",
+   "run_date": "2026-11-30",
+   "doi": "10.1016/j.ijggc.2026.104836"
+  },
+  {
+   "title": "Provaris large-scale LCO₂ tank for CCS supply chains receives DNV Approval in Principle",
+   "title_en": null,
+   "source": "Provaris Energy",
+   "date": "2026-11-27",
+   "url": "https://provaris.energy/news/provaris-large-scale-lco2-tank-for-ccs-supply-chains-receives-dnv-approval-in-principle",
+   "type": "news",
+   "paywalled": false,
+   "category": "ships_ports",
+   "summary": "DNV has awarded an Approval in Principle to the 25,000 m³ low-pressure liquefied CO₂ tank developed by Provaris Energy and Yinson Production, engineered as a Type C-equivalent tank for shipboard installation. The tank is being developed for Yinson's floating storage and injection units, LCO₂ carriers and terminal storage, in line with Yinson's offshore CCS strategy including the Havstjerne project in the Norwegian North Sea (Harbour Energy 60%, Stella Maris CCS 40%). Next steps are further engineering and testing and progression toward General Approval for Ship Application.",
+   "why_it_matters": "Much larger low-pressure tank units would change carrier and floating-storage sizing and unit costs in ship-based chains such as Havstjerne's direct offshore injection concept.",
+   "candidate_id": null,
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Discovery Alert",
+     "url": "https://discoveryalert.com/asx-stock-news/energy/pv1-provaris-energy-lco2-tank-approval-in-principle-november-2026/"
+    }
+   ],
+   "related": [
+    {
+     "title": "Capital flows into Norway's CO₂ storage market as Yinson advances CCS project",
+     "url": "https://provaris.energy/news/capital-flows-into-norways-co2-storage-market-as-yinson-advances-ccs-project",
+     "source": "Provaris Energy",
+     "reason": "Context on Havstjerne, the Northern Lights expansion and NYK's Trudvang stake, the projects the tank is meant to serve."
+    },
+    {
+     "title": "SLB selected for FEED work on Havstjerne carbon storage project",
+     "url": "https://worldoil.com/news/2026/8/25/slb-selected-for-feed-work-on-havstjerne-carbon-storage-project/",
+     "source": "World Oil",
+     "reason": "Reservoir, well and subsea FEED for Havstjerne, the storage end of the chain the FSIU and tank would feed."
+    },
+    {
+     "title": "CO₂ transport and storage are critical to scaling up CCS",
+     "url": "https://ccsnorway.com/co%e2%82%82-transport-and-storage-are-critical-to-scaling-up-ccs",
+     "source": "CCS Norway (Gassnova)",
+     "reason": "Longship lessons on shared hubs and flexible shipping options, the logistics role large LCO₂ containment targets."
+    }
+   ],
+   "date_unconfirmed": true,
+   "related_dropped": [
+    {
+     "title": "DNV assessment advances Aker BP and Höegh Evi's ship-based CO₂ transport and offshore injection concept",
+     "url": "https://www.dnv.com/news/2026/dnv-assessment-advances-aker-bp-and-hoegh-evis-ship-based-co2-transport-and-offshore-injection-concept/",
+     "source": "DNV",
+     "reason": "A competing Norwegian ship-to-subsea-well injection concept (Atlas) that also relies on floating CO₂ handling.",
+     "reason_dropped": "could not verify page (HTTP 403)"
+    }
+   ],
+   "id": "9e210391ff",
+   "found_by": "web_search",
+   "run_date": "2026-11-30"
+  },
+  {
+   "title": "COP31 Unpacked: Key Insights from Antalya",
+   "title_en": null,
+   "source": "IEAGHG",
+   "date": "2026-11-30",
+   "url": "https://ieaghg.org/events/cop31-unpacked-key-insights-from-antalya/",
+   "type": "event",
+   "paywalled": false,
+   "category": "events",
+   "summary": "Free virtual IEAGHG webinar on 10 December 2026 (11:00–12:00) with Tim Dixon (IEAGHG), Olivia Powis (CCSA) and Elsy T. Milan (Imperial College London). The agenda covers key takeaways from the COP31 negotiations and what COP31 means for carbon capture and storage, followed by Q&A. Registration is via a Microsoft Teams event page.",
+   "why_it_matters": "Quick briefing on whether COP31 outcomes shift international backing for CCS and CDR, which feeds into cross-border CO₂ trade and storage demand assumptions.",
+   "candidate_id": "3e7cd28cf3",
+   "authors": null,
+   "event_date": "2026-12-10",
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "COP31, Antalya – The longest-ever COP and failing at the end.",
+     "url": "https://ieaghg.org/news/cop31-antalya-the-longest-ever-cop-and-failing-at-the-end/",
+     "source": "IEAGHG",
+     "reason": "IEAGHG's account of how CCUS and CDR targets entered and then fell out of the COP31 cover decision."
+    },
+    {
+     "title": "COP31, Antalya – A Busy COP for IEAGHG!",
+     "url": "https://ieaghg.org/news/cop31-antalya-a-busy-cop-for-ieaghg/",
+     "source": "IEAGHG",
+     "reason": "Overview of COP31 side events on CBAM, cross-border CCS and regional CCUS development."
+    }
+   ],
+   "id": "3e7cd28cf3",
+   "found_by": "candidate",
+   "run_date": "2026-11-30"
+  }
+ ],
+ "related_updates": [],
+ "dropped": [],
+ "review_queue_result": {
+  "ok": true,
+  "added": 5,
+  "skipped": [],
+  "related_added": 0
+ },
+ "candidates_seen": 35,
+ "candidates_date": "2026-11-30"
+}
