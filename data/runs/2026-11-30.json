@@ -1,8 +1,8 @@
 {
  "date": "2026-11-30",
- "processed_at": "2026-11-30T06:15:35+01:00",
+ "processed_at": "2026-11-30T17:01:36+01:00",
  "searches_used": 40,
- "notes": "collector run in sandbox (FRESH, 35 candidates); 4 of 35 candidates kept; 1 item from web search; claude_checks: Carbon Herald and Energimyndigheten opened (nothing new in scope), IEA/Sodir/OIES 403 -> site searches found nothing new; 16 related links",
+ "notes": "collector run in sandbox (FRESH, 35 candidates); 4 of 35 candidates kept; 1 item from web search; claude_checks: Carbon Herald and Energimyndigheten opened (nothing new in scope), IEA/Sodir/OIES 403 -> site searches found nothing new; 16 related links; TOP-UP 17:00: 5 new candidates screened, 0 kept (CME marine-CDR letter dated 18 Nov, before since; Woodside/Chevron Angel CCS stake swap is corporate M&A with no transport angle; SINTEF CCU Days 2027 page returned 403 and CCU is out of scope; Danish COP31 politics and SINTEF AI event off-topic)",
  "sent_to_review": [
   {
    "title": "Australia and Singapore set terms for cross-border CO₂ storage",
@@ -225,10 +225,31 @@
  "dropped": [],
  "review_queue_result": {
   "ok": true,
-  "added": 5,
-  "skipped": [],
+  "added": 0,
+  "skipped": [
+   {
+    "id": "d31cacb792",
+    "why": "already pending"
+   },
+   {
+    "id": "e6f8d4811f",
+    "why": "already pending"
+   },
+   {
+    "id": "ab82c9b829",
+    "why": "already pending"
+   },
+   {
+    "id": "9e210391ff",
+    "why": "already pending"
+   },
+   {
+    "id": "3e7cd28cf3",
+    "why": "already pending"
+   }
+  ],
   "related_added": 0
  },
- "candidates_seen": 35,
+ "candidates_seen": 40,
  "candidates_date": "2026-11-30"
 }
