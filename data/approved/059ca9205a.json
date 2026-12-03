@@ -1,0 +1,45 @@
+{
+ "id": "059ca9205a",
+ "title": "Techno-economic evaluation report",
+ "title_en": null,
+ "source": "Zenodo (CTS CETP project, Deliverable D3.1)",
+ "date": "2026-11-18",
+ "url": "https://doi.org/10.5281/zenodo.24338491",
+ "type": "report",
+ "paywalled": false,
+ "category": "research",
+ "summary": "Bottom-up techno-economic assessment of full CCS chains in four European regions, including the Baltic Sea and the North Sea, comparing direct ship injection (DSI) with a dedicated pipeline and with conventional shipping to an offshore platform (net present costs in 2030 euros, 2031–2065). Capture accounts for roughly 65–90% of full-chain costs; pipelines give the lowest transport and storage cost where feasible, while DSI and conventional shipping have similar costs.",
+ "why_it_matters": "Directly comparable mode-choice cost data (pipeline vs ship vs direct injection) for the Baltic and North Sea, usable as input to Nordic-Baltic network optimisation.",
+ "candidate_id": "059ca9205a",
+ "authors": "Paulo Mesquita, Roman Berenblyum, Júlio Carneiro, Anders Nermoen, Tore Hatlen, Alla Shogenova, Kazbulat Shogenov, Alexandra Dudu, Yuliia Demchuk, Nematollah Zamani, Gaurav Soni",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "DNV Finds Aker BP, Höegh Evi's Offshore CO2 Injection Concept Feasible",
+   "url": "https://www.oedigital.com/news/544001-dnv-finds-aker-bp-h-egh-evi-s-offshore-co2-injection-concept-feasible",
+   "source": "Offshore Engineer (OEDigital)",
+   "reason": "Industry counterpart to the CTS analysis: DNV feasibility statement for direct ship-to-well CO2 injection at the Norwegian Atlas project."
+  },
+  {
+   "title": "International Carbon Dioxide Flows",
+   "url": "https://ieaghg.org/publications/international-carbon-dioxide-flows/",
+   "source": "IEAGHG",
+   "reason": "IEAGHG study of the scale and direction of cross-border CO2 flows to storage in 2035 and 2050 (members only for six months)."
+  },
+  {
+   "title": "European energy leaders sign MoU to develop major cross border CO₂ infrastructure between Germany and the Netherlands",
+   "url": "https://oge.net/en/press-releases/2026/european-energy-leaders-sign-mou",
+   "source": "OGE",
+   "reason": "Planned German-Dutch CO2 pipeline linked to Aramis: the pipeline alternative that ship-based chains compete with in the North Sea."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-23",
+ "doi": "10.5281/zenodo.24338491",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:24Z"
+}
