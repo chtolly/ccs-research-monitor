@@ -1,0 +1,38 @@
+{
+ "id": "a71b92d588",
+ "title": "In focus: Industrial carbon management – how it works and why we need it",
+ "title_en": null,
+ "source": "European Commission – DG Energy",
+ "date": "2026-11-17",
+ "url": "https://energy.ec.europa.eu/news/focus-industrial-carbon-management-how-it-works-and-why-we-need-it-2026-11-17_en",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "DG Energy explainer on industrial carbon management stating that the Commission plans to propose legislation for an internal CO2 market and infrastructure in early 2027, and recalling the NZIA target of 50 Mt/yr of storage capacity by 2030. It notes the latest PCI/PMI list includes 17 CO2 transport and storage projects, that CEF has given €978 million to CO2 infrastructure, and that Yara Sluiskil began capturing CO2 in September 2026 for shipment to Northern Lights.",
+ "why_it_matters": "Confirms the timing of the EU CO2 market and infrastructure regulation, which will set access and tariff rules for cross-border pipeline and shipping networks.",
+ "candidate_id": null,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Norne, Port of Aalborg seal 30-year pact for EU-backed CO2 hub - Offshore Energy",
+   "url": "https://www.offshore-energy.biz/norne-port-of-aalborg-seal-30-year-pact-for-eu-backed-co2-hub/",
+   "source": "Offshore Energy",
+   "reason": "Example of a CEF-backed Nordic CO2 hub of the kind the Commission's PCI/CEF framework supports."
+  },
+  {
+   "title": "New Innovation Fund awards underscore growing market demand for CO₂ storage and cross-border transport – Clean Air Task Force",
+   "url": "https://www.catf.us/2025/11/new-innovation-fund-awards-underscore-growing-market-demand-co2-storage-cross-border-transport/",
+   "source": "Clean Air Task Force",
+   "reason": "Background on EU Innovation Fund support for CO2 transport and storage, the funding stream an ICM IPCEI would complement."
+  }
+ ],
+ "found_by": "web_search",
+ "run_date": "2026-11-23",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:29Z"
+}
