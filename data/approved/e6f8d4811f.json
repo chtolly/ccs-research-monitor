@@ -1,0 +1,44 @@
+{
+ "id": "e6f8d4811f",
+ "title": "Milliardkutt kan få konsekvenser for karbonfangst",
+ "title_en": "Billion-krone cut may have consequences for carbon capture",
+ "source": "Teknisk Ukeblad (TU.no)",
+ "date": "2026-11-25",
+ "url": "https://www.tu.no/energi/enova-milliardkutt-kan-fa-konsekvenser-for-karbonfangst/7188442",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "Zero, Bellona, CCUS Norge and Klimakur for avfallsforbrenning (KAN) jointly called on the parties in Norway's budget negotiations to set aside more money for Enova and carbon capture, after the government's 2027 budget proposal cut Enova's appropriation by about NOK 4 billion. Enova says carbon-capture activity will remain high in 2027 but that a budget of the proposed size would affect its support offering afterwards. Bellona warns the next funding round could only support capture at parts of one waste incineration plant and some smaller biogas plants.",
+ "why_it_matters": "Enova funding sets how many new Norwegian capture sources (waste-to-energy, biogas) enter the network after Longship, i.e. the future CO₂ volumes feeding Northern Lights and other shipping chains.",
+ "candidate_id": "e6f8d4811f",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Celsio puts Klemetsrud carbon capture project on hold",
+   "url": "https://gassnova.no/en/news/celsio-puts-klemetsrud-carbon-capture-project-on-hold",
+   "source": "Gassnova",
+   "reason": "Earlier example of how public funding caps and cost estimates decided whether a Norwegian waste-to-energy capture project went ahead."
+  },
+  {
+   "title": "The entire CCS value chain must be considered as one system",
+   "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Longship lessons on where costs and risks arise between capture, transport and storage, relevant to how cuts at the capture end propagate along the chain."
+  },
+  {
+   "title": "Brevik CCS shares lessons learned from industrial carbon capture",
+   "url": "https://ccsnorway.com/brevik-ccs-carbon-capture-lessons-learned-2025",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Benefits-realisation reporting from the state-funded Brevik project, the reference case for what public CCS support has delivered so far."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-30",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-30)",
+ "submitted_at": "2026-11-30T05:15:33Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:21Z"
+}
