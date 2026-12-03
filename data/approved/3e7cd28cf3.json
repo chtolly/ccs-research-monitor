@@ -1,0 +1,38 @@
+{
+ "id": "3e7cd28cf3",
+ "title": "COP31 Unpacked: Key Insights from Antalya",
+ "title_en": null,
+ "source": "IEAGHG",
+ "date": "2026-11-30",
+ "url": "https://ieaghg.org/events/cop31-unpacked-key-insights-from-antalya/",
+ "type": "event",
+ "paywalled": false,
+ "category": "events",
+ "summary": "Free virtual IEAGHG webinar on 10 December 2026 (11:00–12:00) with Tim Dixon (IEAGHG), Olivia Powis (CCSA) and Elsy T. Milan (Imperial College London). The agenda covers key takeaways from the COP31 negotiations and what COP31 means for carbon capture and storage, followed by Q&A. Registration is via a Microsoft Teams event page.",
+ "why_it_matters": "Quick briefing on whether COP31 outcomes shift international backing for CCS and CDR, which feeds into cross-border CO₂ trade and storage demand assumptions.",
+ "candidate_id": "3e7cd28cf3",
+ "authors": null,
+ "event_date": "2026-12-10",
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "COP31, Antalya – The longest-ever COP and failing at the end.",
+   "url": "https://ieaghg.org/news/cop31-antalya-the-longest-ever-cop-and-failing-at-the-end/",
+   "source": "IEAGHG",
+   "reason": "IEAGHG's account of how CCUS and CDR targets entered and then fell out of the COP31 cover decision."
+  },
+  {
+   "title": "COP31, Antalya – A Busy COP for IEAGHG!",
+   "url": "https://ieaghg.org/news/cop31-antalya-a-busy-cop-for-ieaghg/",
+   "source": "IEAGHG",
+   "reason": "Overview of COP31 side events on CBAM, cross-border CCS and regional CCUS development."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-30",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-30)",
+ "submitted_at": "2026-11-30T05:15:33Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:49:08Z"
+}
