@@ -1,0 +1,50 @@
+{
+ "id": "9e210391ff",
+ "title": "Provaris large-scale LCO₂ tank for CCS supply chains receives DNV Approval in Principle",
+ "title_en": null,
+ "source": "Provaris Energy",
+ "date": "2026-11-27",
+ "url": "https://provaris.energy/news/provaris-large-scale-lco2-tank-for-ccs-supply-chains-receives-dnv-approval-in-principle",
+ "type": "news",
+ "paywalled": false,
+ "category": "ships_ports",
+ "summary": "DNV has awarded an Approval in Principle to the 25,000 m³ low-pressure liquefied CO₂ tank developed by Provaris Energy and Yinson Production, engineered as a Type C-equivalent tank for shipboard installation. The tank is being developed for Yinson's floating storage and injection units, LCO₂ carriers and terminal storage, in line with Yinson's offshore CCS strategy including the Havstjerne project in the Norwegian North Sea (Harbour Energy 60%, Stella Maris CCS 40%). Next steps are further engineering and testing and progression toward General Approval for Ship Application.",
+ "why_it_matters": "Much larger low-pressure tank units would change carrier and floating-storage sizing and unit costs in ship-based chains such as Havstjerne's direct offshore injection concept.",
+ "candidate_id": null,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Discovery Alert",
+   "url": "https://discoveryalert.com/asx-stock-news/energy/pv1-provaris-energy-lco2-tank-approval-in-principle-november-2026/"
+  }
+ ],
+ "related": [
+  {
+   "title": "Capital flows into Norway's CO₂ storage market as Yinson advances CCS project",
+   "url": "https://provaris.energy/news/capital-flows-into-norways-co2-storage-market-as-yinson-advances-ccs-project",
+   "source": "Provaris Energy",
+   "reason": "Context on Havstjerne, the Northern Lights expansion and NYK's Trudvang stake, the projects the tank is meant to serve."
+  },
+  {
+   "title": "SLB selected for FEED work on Havstjerne carbon storage project",
+   "url": "https://worldoil.com/news/2026/8/25/slb-selected-for-feed-work-on-havstjerne-carbon-storage-project/",
+   "source": "World Oil",
+   "reason": "Reservoir, well and subsea FEED for Havstjerne, the storage end of the chain the FSIU and tank would feed."
+  },
+  {
+   "title": "CO₂ transport and storage are critical to scaling up CCS",
+   "url": "https://ccsnorway.com/co%e2%82%82-transport-and-storage-are-critical-to-scaling-up-ccs",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Longship lessons on shared hubs and flexible shipping options, the logistics role large LCO₂ containment targets."
+  }
+ ],
+ "date_unconfirmed": true,
+ "found_by": "web_search",
+ "run_date": "2026-11-30",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-30)",
+ "submitted_at": "2026-11-30T05:15:33Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:49:19Z"
+}
