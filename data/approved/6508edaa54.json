@@ -1,0 +1,38 @@
+{
+ "id": "6508edaa54",
+ "title": "UK building offshore carbon storage capability close to northern industrial clusters",
+ "title_en": null,
+ "source": "Offshore magazine",
+ "date": "2026-11-18",
+ "url": "https://www.offshore-mag.com/energy-transition/article/55419946/uk-building-offshore-carbon-storage-capability-close-to-northern-industrial-clusters",
+ "type": "news",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "Feature by Jeremy Beckman on offshore storage projects: Endurance (East Coast Cluster, ~140 km offshore pipeline, Phase 1 injection above 5 Mt/yr), Morecambe Net Zero (pipeline from Peak Cluster cement and lime producers; a ship-based import concept at Barrow was studied), and Project Greensand, where CO2 is trucked to Esbjerg and shipped to Nini West. It also covers Porthos and Prinos.",
+ "why_it_matters": "One-page comparison of pipeline versus truck-and-ship chains in operating and planned North Sea stores, including Greensand's Danish logistics chain.",
+ "candidate_id": null,
+ "authors": "Jeremy Beckman",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Major UK CCS project clears milestone toward offshore CO₂ storage",
+   "url": "https://www.worldoil.com/news/2026/6/9/major-uk-ccs-project-clears-milestone-toward-offshore-co2-storage/",
+   "source": "World Oil",
+   "reason": "Background on Morecambe Net Zero moving into the Assess Phase, one of the projects covered in the feature."
+  },
+  {
+   "title": "Project Greensand Case Study | Sustainability",
+   "url": "https://www.ineos.com/sustainability/case-studies/project-greensand/",
+   "source": "INEOS",
+   "reason": "Operator's page on the Greensand ship-based chain (truck, Esbjerg terminal, carrier, Nini West) described in the feature."
+  }
+ ],
+ "found_by": "web_search",
+ "run_date": "2026-11-23",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:25Z"
+}
