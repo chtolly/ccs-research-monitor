@@ -1,0 +1,38 @@
+{
+ "id": "bc450d6cf2",
+ "title": "publication 20/11/2026 Joint letter calling for an IPCEI on Industrial Carbon Management On 20 November 2026, Carbon Management Europe joined 25 other… Open Letters Read More",
+ "title_en": null,
+ "source": "Carbon Management Europe",
+ "date": "2026-11-20",
+ "url": "https://carbonmanagementeurope.org/publication/joint-letter-ipcei-industrial-carbon-management/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "Carbon Management Europe and 25 other organisations ask Member States to launch a JEF-IPCEI identification process for a combined CCUS programme, name lead coordinating bodies and commission a scoping study. They want the 2024 Industrial Carbon Management Strategy turned into a co-investment programme linking capture, cross-border transport, utilisation and storage, with design work starting in 2027.",
+ "why_it_matters": "An IPCEI would be a new state-aid route for cross-border CO2 transport and storage chains, affecting how Nordic hubs and shipping links could be financed.",
+ "candidate_id": "bc450d6cf2",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "IPCEI - Competition Policy - European Commission",
+   "url": "https://competition-policy.ec.europa.eu/state-aid/ipcei_en",
+   "source": "European Commission",
+   "reason": "Explains the IPCEI state-aid instrument the joint letter asks Member States to use for carbon management."
+  },
+  {
+   "title": "New Innovation Fund awards underscore growing market demand for CO₂ storage and cross-border transport – Clean Air Task Force",
+   "url": "https://www.catf.us/2025/11/new-innovation-fund-awards-underscore-growing-market-demand-co2-storage-cross-border-transport/",
+   "source": "Clean Air Task Force",
+   "reason": "Background on EU Innovation Fund support for CO2 transport and storage, the funding stream an ICM IPCEI would complement."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-23",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:33Z"
+}
