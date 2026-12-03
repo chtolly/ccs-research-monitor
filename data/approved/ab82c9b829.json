@@ -1,0 +1,39 @@
+{
+ "id": "ab82c9b829",
+ "title": "Impact of compositional variability of CO2 mixture on pipeline flow under variable operating and design conditions",
+ "title_en": null,
+ "source": "International Journal of Greenhouse Gas Control",
+ "date": "2026-11-27",
+ "url": "https://doi.org/10.1016/j.ijggc.2026.104836",
+ "type": "paper",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "The paper examines how variable amounts of impurities such as N₂, O₂, CH₄ and H₂ in captured CO₂ streams affect thermophysical properties, phase behaviour and the pressure and temperature evolution along transport pipelines. The authors train Kolmogorov–Arnold networks on simulations from a one-dimensional Homogeneous Equilibrium Model to study the effect of compositional variability under different operating and design conditions.",
+ "why_it_matters": "Multi-source networks blend streams of different purity; a fast surrogate for how composition shifts pressure drop and phase behaviour helps set pipeline sizing and CO₂ specifications in network-design models.",
+ "candidate_id": "ab82c9b829",
+ "authors": "Luca Xhasana, Gabriele Bicelli, Davide Picchi, Valentina Ciriello, Daniel M. Tartakovsky",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Carbon Dioxide Pipeline Ordinance: new safety requirements for CO₂ transport infrastructure",
+   "url": "https://www.gleisslutz.com/en/know-how/carbon-dioxide-pipeline-ordinance-new-safety-requirements-co2-transport-infrastructure",
+   "source": "Gleiss Lutz",
+   "reason": "Germany's draft CO₂ pipeline safety ordinance, the regulatory side of designing pipelines for impure CO₂ streams."
+  },
+  {
+   "title": "CO₂ Pipelines under the New KSpTG: Operator Obligations, Liability and Regulatory Outlook",
+   "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/co2-pipelines-under-the-new-ksptg-operator-obligations-liability-and-regulatory-outlook.html",
+   "source": "Heuking",
+   "reason": "Operator duties and leak liability for CO₂ pipelines and networks under Germany's amended act, which shape design margins."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-30",
+ "doi": "10.1016/j.ijggc.2026.104836",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-30)",
+ "submitted_at": "2026-11-30T05:15:33Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:20Z"
+}
