@@ -1,0 +1,38 @@
+{
+ "id": "9d47119b16",
+ "title": "Longer project duration leads to higher Porthos project budget",
+ "title_en": null,
+ "source": "Porthos CO2 (Netherlands)",
+ "date": "2026-11-19",
+ "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/",
+ "type": "news",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "Porthos says construction will be completed by the end of 2027 at the earliest, with operations realistically starting in 2028; delays centre on the offshore platform and the compressor station. The cost increase is estimated at up to €397 million including a risk buffer, raising the budget from the €1.3 billion FID baseline to a maximum of €1.7 billion.",
+ "why_it_matters": "Hard cost-overrun and schedule data for a pipeline-based North Sea transport and storage system, useful for calibrating capex and start-up uncertainty in network models.",
+ "candidate_id": "9d47119b16",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Aramis takes next step towards investment decision",
+   "url": "https://www.gasunie.nl/en/news/aramis-takes-next-step-towards-investment-decision",
+   "source": "Gasunie",
+   "reason": "Neighbouring Rotterdam CO2 transport project; useful comparison for schedule and governance of Dutch CCS infrastructure."
+  },
+  {
+   "title": "European energy leaders sign MoU to develop major cross border CO₂ infrastructure between Germany and the Netherlands",
+   "url": "https://oge.net/en/press-releases/2026/european-energy-leaders-sign-mou",
+   "source": "OGE",
+   "reason": "Planned German-Dutch CO2 pipeline linked to Aramis: the pipeline alternative that ship-based chains compete with in the North Sea."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-23",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:50:27Z"
+}
