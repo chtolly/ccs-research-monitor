@@ -1,0 +1,43 @@
+{
+ "id": "d31cacb792",
+ "title": "Australia and Singapore set terms for cross-border CO₂ storage",
+ "title_en": null,
+ "source": "Global CCS Institute",
+ "date": "2026-11-26",
+ "url": "https://www.globalccsinstitute.com/australia-and-singapore-set-terms-for-cross-border-co%e2%82%82-storage/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "Australia and Singapore signed a bilateral treaty in Canberra on 24 November governing the shipment of CO₂ captured in Singapore to Australia for permanent sub-seabed storage. Singapore accounts for emissions up to the point where a shipment is first offloaded in Australian jurisdiction, measured on the quantity and composition of the CO₂ stream; Australia is responsible from that handover onward. The treaty enters into force 30 days after both governments complete domestic procedures, after which a Joint Management Committee will coordinate permitting and measurement and verification.",
+ "why_it_matters": "A worked template for allocating emissions liability at a ship-to-terminal handover point between an exporting and a storing state, directly comparable to the Nordic bilateral export arrangements used for Northern Lights and Greensand.",
+ "candidate_id": "d31cacb792",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Upstream (paywalled)",
+   "url": "https://www.upstreamonline.com/carbon-capture/australia-and-singapore-target-cross-border-ccs-in-first-of-its-kind-agreement/2-1-2079038"
+  }
+ ],
+ "related": [
+  {
+   "title": "Fem nordeuropeiska länder ingår bilaterala överenskommelser om export av koldioxid för permanent lagring",
+   "url": "https://regeringen.se/pressmeddelanden/2024/04/fem-nordeuropeiska-lander-ingar-bilaterala-overenskommelser-om-export-av-koldioxid-for-permanent-lagring/",
+   "source": "Regeringskansliet",
+   "reason": "The North Sea equivalent: the 2024 bilateral arrangements between Sweden, Norway, Denmark, Belgium and the Netherlands that enable cross-border CO₂ export for storage."
+  },
+  {
+   "title": "Northern Lights enters into cross-border transport and storage agreement with Ørsted",
+   "url": "https://norlights.com/news/northern-lights-enters-into-cross-border-transport-and-storage-agreement-with-orsted/",
+   "source": "Northern Lights",
+   "reason": "A commercial cross-border ship-based CO₂ export contract (Denmark to Norway) operating under the kind of state-to-state framework the treaty creates."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-30",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-30)",
+ "submitted_at": "2026-11-30T05:15:33Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:49:39Z"
+}
