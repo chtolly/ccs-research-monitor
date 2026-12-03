@@ -1,0 +1,39 @@
+{
+ "id": "4cb95f126c",
+ "title": "Identifying and Structuring Risks in CCS Infrastructures - A Systematic Literature Review",
+ "title_en": null,
+ "source": "Repository KITopen (Karlsruhe Institute of Technology)",
+ "date": "2026-11-18",
+ "url": "https://doi.org/10.5445/ir/1000199259",
+ "type": "paper",
+ "paywalled": false,
+ "category": "research",
+ "summary": "KIT working paper (Working Paper Series in Production and Energy, No. 84) reviewing 76 full-text publications on risks in large-scale CCS infrastructure linking capture, conditioning, transport and geological storage. The identified risks are mapped to five CCS stages and seven risk categories and consolidated into 35 risk clusters, presented as a risk matrix and a risk register with causes, impacts, mitigation measures and sources. The authors find that storage limitations, capacity shortfalls, technical interfaces and coordination problems often affect more than one stage, and note the tools do not replace quantitative risk assessment.",
+ "why_it_matters": "A structured catalogue of cross-stage risks (capacity shortfalls, interfaces, coordination) that can be turned into uncertainty sets or scenarios for stochastic and robust CCS network-design models.",
+ "candidate_id": "4cb95f126c",
+ "authors": "Moritz Fierke, Sonja Rosenberg, Vincent Bäsler, Frank Schultmann",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Making carbon capture & storage work",
+   "url": "https://www.rolandberger.com/en/Insights/Publications/Making-carbon-capture-storage-work.html",
+   "source": "Roland Berger",
+   "reason": "Industry view that CCS is now mainly a coordination problem, with liability frameworks and shared transport infrastructure as key barriers, the same cross-chain risks the review structures."
+  },
+  {
+   "title": "Hydrogen supply chain uncertainty: A systematic literature review",
+   "url": "https://energy-proceedings.org/?p=11515",
+   "source": "Energy Proceedings",
+   "reason": "Systematic review of uncertainty factors in hydrogen supply chain models, a methodological counterpart for turning risk lists into optimisation inputs."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-23",
+ "doi": "10.5445/ir/1000199259",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T15:16:20Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:49:47Z"
+}
