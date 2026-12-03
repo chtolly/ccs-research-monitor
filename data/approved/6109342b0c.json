@@ -1,0 +1,33 @@
+{
+ "id": "6109342b0c",
+ "title": "Summer School 2027",
+ "title_en": null,
+ "source": "DTU Offshore",
+ "date": "2026-11-19",
+ "url": "https://offshore.dtu.dk/about/events/summer-school",
+ "type": "event",
+ "paywalled": false,
+ "category": "events",
+ "summary": "DTU Offshore's 2027 Summer School on subsurface storage runs 7–10 September 2027 at DTU Lyngby Campus, Denmark. The four-day programme includes a track on CO₂ storage and carbon management (regulation, site characterisation, well integrity, monitoring and risk), alongside underground hydrogen and gas storage, geothermal, digitalisation and AI, and technical excursions. Registration is open via the page; no deadline is stated.",
+ "why_it_matters": "A Danish course on the storage end of the chain, including storage regulation and risk, useful for researchers who model storage-site capacity and constraints in Nordic CCS networks.",
+ "candidate_id": null,
+ "authors": null,
+ "event_date": "2027-09-07",
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "12th Delft Summer School",
+   "url": "https://tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/sections/reservoir-engineering/summer-school",
+   "source": "TU Delft",
+   "reason": "Comparable European summer school on subsurface energy storage, including CCS in aquifers and depleted fields and underground hydrogen storage."
+  }
+ ],
+ "date_unconfirmed": true,
+ "found_by": "web_search",
+ "run_date": "2026-11-19",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-19)",
+ "submitted_at": "2026-11-19T16:16:21Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:48:16Z"
+}
