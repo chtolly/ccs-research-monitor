@@ -1,5 +1,41 @@
 [
  {
+  "id": "53e43f774f",
+  "url": "https://doi.org/10.5281/zenodo.24338903",
+  "doi": "10.5281/zenodo.24338903",
+  "title": "Techno-economic drivers and challenges for direct ship injection including replicability analysis",
+  "date": "2026-11-18",
+  "status": "published",
+  "digest_date": "2026-12-03"
+ },
+ {
+  "id": "4cb95f126c",
+  "url": "https://doi.org/10.5445/ir/1000199259",
+  "doi": "10.5445/ir/1000199259",
+  "title": "Identifying and Structuring Risks in CCS Infrastructures - A Systematic Literature Review",
+  "date": "2026-11-18",
+  "status": "published",
+  "digest_date": "2026-12-03"
+ },
+ {
+  "id": "d31cacb792",
+  "url": "https://www.globalccsinstitute.com/australia-and-singapore-set-terms-for-cross-border-co%e2%82%82-storage/",
+  "doi": "",
+  "title": "Australia and Singapore set terms for cross-border CO₂ storage",
+  "date": "2026-11-26",
+  "status": "published",
+  "digest_date": "2026-12-03"
+ },
+ {
+  "id": "9e210391ff",
+  "url": "https://provaris.energy/news/provaris-large-scale-lco2-tank-for-ccs-supply-chains-receives-dnv-approval-in-principle",
+  "doi": "",
+  "title": "Provaris large-scale LCO₂ tank for CCS supply chains receives DNV Approval in Principle",
+  "date": "2026-11-27",
+  "status": "published",
+  "digest_date": "2026-12-03"
+ },
+ {
   "id": "3e7cd28cf3",
   "url": "https://ieaghg.org/events/cop31-unpacked-key-insights-from-antalya/",
   "doi": "",
