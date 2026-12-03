@@ -1,0 +1,39 @@
+{
+ "id": "53e43f774f",
+ "title": "Techno-economic drivers and challenges for direct ship injection including replicability analysis",
+ "title_en": null,
+ "source": "Zenodo (CTS CETP project, Deliverable D3.2)",
+ "date": "2026-11-18",
+ "url": "https://doi.org/10.5281/zenodo.24338903",
+ "type": "report",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "Assesses drivers, barriers and replicability of direct ship injection (DSI), where a CO2 carrier connects to a subsea injection system without an offshore platform or pipeline, for Portugal, the Baltic Sea, the Black Sea and the North Sea. DSI is found most useful in early deployment with low-to-medium volumes and dispersed emitters; main barriers are regulatory, operational and commercial, and in a Mediterranean network model DSI was not lowest-cost but appeared in several near-optimal routes.",
+ "why_it_matters": "Clarifies when platform-free ship injection belongs in an optimal CO2 network, relevant to Baltic emitters without pipeline access and to Norwegian DSI projects such as Atlas.",
+ "candidate_id": "53e43f774f",
+ "authors": "Gaurav Soni, Roman Berenblyum, Júlio Carneiro, Yuliia Demchuk, Alexandra Dudu, Pedro Miguel Ferreira Cardoso Madureira, Paulo Mesquita, Ole Johan Østvedt, Alla Shogenova, Kazbulat Shogenov",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "DNV Finds Aker BP, Höegh Evi's Offshore CO2 Injection Concept Feasible",
+   "url": "https://www.oedigital.com/news/544001-dnv-finds-aker-bp-h-egh-evi-s-offshore-co2-injection-concept-feasible",
+   "source": "Offshore Engineer (OEDigital)",
+   "reason": "Industry counterpart to the CTS analysis: DNV feasibility statement for direct ship-to-well CO2 injection at the Norwegian Atlas project."
+  },
+  {
+   "title": "International Carbon Dioxide Flows",
+   "url": "https://ieaghg.org/publications/international-carbon-dioxide-flows/",
+   "source": "IEAGHG",
+   "reason": "IEAGHG study of the scale and direction of cross-border CO2 flows to storage in 2035 and 2050 (members only for six months)."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-11-23",
+ "doi": "10.5281/zenodo.24338903",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-11-23)",
+ "submitted_at": "2026-11-23T05:11:31Z",
+ "approved_by": "Erna Engebrethsen",
+ "approved_at": "2026-12-03T11:49:52Z"
+}
