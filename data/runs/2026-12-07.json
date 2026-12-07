@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-07",
+ "processed_at": "2026-12-07T06:14:37+01:00",
+ "searches_used": 32,
+ "notes": "collector run in sandbox (FRESH, 40 candidates); 8 of 40 candidates kept; 0 items from web search (31 searches found only items older than since=2026-11-27); claude_checks: Energimyndigheten opened (newest 13 Nov), Carbon Herald returned empty page, IEA/Sodir/OIES 403 -> site searches found nothing new; 25 related links",
+ "sent_to_review": [
+  {
+   "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+   "title_en": null,
+   "source": "European Commission – DG CLIMA",
+   "date": "2026-12-02",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "The Commission announced the first signed and planned offtake agreements under the EU CRCF Buyers' Club: over €120 million from 24 corporate buyers for more than 390,000 tonnes of removals from 13 projects in seven countries, including Denmark, Norway and Sweden. The purchases cover BioCCS, DACCS and biochar; Stockholm Exergi's BECCS project is named. DG CLIMA says further agreements will be announced at regular intervals.",
+   "why_it_matters": "Voluntary removal offtakes are a revenue stream for Nordic BioCCS emitters, which affects how much CO2 enters shipping and storage chains such as Northern Lights.",
+   "candidate_id": "ca514ec688",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Carbon Management Europe",
+     "url": "https://carbonmanagementeurope.org/first-eu-buyers-club-purchases-of-carbon-removals-send-strong-signal-of-market-demand/"
+    }
+   ],
+   "related": [
+    {
+     "title": "Certification methodologies - Climate Action - European Commission",
+     "url": "https://climate.ec.europa.eu/areas-action/carbon-removals-and-carbon-farming/certification-methodologies_en",
+     "source": "European Commission",
+     "reason": "The CRCF methodologies (BioCCS, DACCS, biochar) that define which removals buyers can count."
+    },
+    {
+     "title": "Swedish Energy Agency grants SEK 9.3 billion to store 5.75 million tonnes of biogenic carbon dioxide",
+     "url": "https://www.energimyndigheten.se/en/news/2026/swedish-energy-agency-grants-sek-9.3-billion-to-store-5.75-million-tonnes-of-biogenic-carbon-dioxide/",
+     "source": "Swedish Energy Agency",
+     "reason": "Sweden's second bio-CCS reverse auction: the state-backed revenue stream that Nordic BioCCS projects stack with voluntary removal sales."
+    },
+    {
+     "title": "Stockholm Exergi: Where carbon turns to stone",
+     "url": "https://www.nib.int/articles/stockholm-exergi-where-carbon-turns-to-stone",
+     "source": "Nordic Investment Bank",
+     "reason": "Shows the actual financing stack (state support, Innovation Fund grant, NIB loan) of the largest Nordic BioCCS project."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "Certifying EU permanent carbon removals",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/785709/EPRS_BRI(2026)785709_EN.pdf",
+     "source": "European Parliamentary Research Service",
+     "reason": "Briefing on the first CRCF delegated act and the role of permanent removals after 2030.",
+     "reason_dropped": "page text does not match the title"
+    }
+   ],
+   "id": "ca514ec688",
+   "found_by": "candidate",
+   "run_date": "2026-12-07"
+  },
+  {
+   "title": "CO₂-terminalprojekt i Aalborg skifter hænder",
+   "title_en": "CO₂ terminal project in Aalborg changes hands",
+   "source": "DK Havenergi (Danish Offshore Industry)",
+   "date": "2026-12-04",
+   "url": "https://www.doi.dk/en/ccs/artikel/co-terminalprojekt-i-aalborg-skifter-haender",
+   "type": "news",
+   "paywalled": false,
+   "category": "ships_ports",
+   "summary": "LBC Tank Terminals has agreed to acquire Fidelis New Energy's CO2 import terminal project at the Port of Aalborg. LBC will develop, own and operate the terminal, designed in its first phase to receive up to 5 million tonnes of CO2 per year by ship, with a pipeline connection to permanent storage; a final investment decision is targeted for 2028. The doi.dk article is behind a subscription; open trade coverage is listed below.",
+   "why_it_matters": "A change of owner for a planned 5 Mt/yr Danish ship-receiving hub, a key node for Baltic and Nordic shipping routes into onshore Danish storage.",
+   "candidate_id": "d377a5ff4a",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "ChemXplore",
+     "url": "https://chemxplore.com/news/lbc-acquires-aalborg-co2-import-terminal"
+    },
+    {
+     "source": "Quantum Commodity Intelligence",
+     "url": "https://www.qcintel.com/hydrogen/article/lbc-agrees-to-acquire-co2-import-terminal-project-in-denmark-78880.html"
+    }
+   ],
+   "related": [
+    {
+     "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+     "url": "https://portofaalborg.dk/en/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+     "source": "Port of Aalborg",
+     "reason": "Background on the same Aalborg CO2 hub: lease, CEF grant and quay construction before the sale to LBC."
+    },
+    {
+     "title": "Vantaan Energia and the Port of Helsinki to collaborate – major industrial-scale carbon dioxide terminal, Vuosaari Carbon Hub, planned for Vuosaari Harbour",
+     "url": "https://www.portofhelsinki.fi/en/about-us/port-of-helsinki/whats-new/vantaan-energia-and-the-port-of-helsinki-to-collaborate-major-industrial-scale-carbon-dioxide-terminal-vuosaari-carbon-hub-planned-for-vuosaari-harbour/",
+     "source": "Port of Helsinki",
+     "reason": "A Baltic export-side CO2 terminal (liquefaction, buffer storage, ship loading) that could feed hubs such as Aalborg."
+    },
+    {
+     "title": "LBC Terminals Signs MOU to Advance Carbon Shipping in North Sea",
+     "url": "https://www.txgulf.org/news/lbc-partners-with-associated-british-ports-and-north-sea-port-to-advance-carbon-shipping-in-north-se",
+     "source": "Greater Houston Port Bureau",
+     "reason": "LBC's other CO2 terminal and shipping-corridor plans (ABP, North Sea Port), showing how Aalborg fits its network."
+    }
+   ],
+   "id": "d377a5ff4a",
+   "found_by": "candidate",
+   "run_date": "2026-12-07"
+  },
+  {
+   "title": "Five awards in second carbon storage licensing round",
+   "title_en": null,
+   "source": "North Sea Transition Authority (UK)",
+   "date": "2026-12-02",
+   "url": "https://www.nstauthority.co.uk/news-publications/five-awards-in-second-carbon-storage-licensing-round/",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "The NSTA made five carbon storage licence offers in the first tranche of the UK's second licensing round, covering about 850,000 acres with potential to store up to 300 Mt of CO2. Equinor Low Carbon UK gets a new licence off Norfolk in the Southern North Sea; Spirit Energy and Net Zero North Sea Storage get areas merged into existing licences. Equinor's work programme starts with re-evaluating seismic data and could lead to an appraisal well and test injection.",
+   "why_it_matters": "Adds UK North Sea storage capacity that competes with Norwegian and Danish sites for continental European CO2 shipped across the North Sea.",
+   "candidate_id": "e5baa953d7",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Splash247",
+     "url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/"
+    },
+    {
+     "source": "Upstream (paywalled)",
+     "url": "https://www.upstreamonline.com/carbon-capture/uk-awards-five-new-carbon-storage-licences/2-1-2082763"
+    }
+   ],
+   "related": [
+    {
+     "title": "TotalEnergies-led trio authorized to assess North Sea Inez area for CO2 storage",
+     "url": "https://www.offshore-mag.com/energy-transition/news/55344094/danish-energy-agency-totalenergies-led-trio-authorized-to-assess-north-sea-inez-area-for-co2-storage",
+     "source": "Offshore",
+     "reason": "Danish counterpart: a 2026 CO2 storage exploration permit, useful for comparing licensing pace around the North Sea."
+    },
+    {
+     "title": "The Ministry of Climate, Energy and Utilities grants Denmark’s first full-scale CO2 storage permits in the Danish North Sea",
+     "url": "https://ens.dk/en/press/ministry-climate-energy-and-utilities-grants-denmarks-first-full-scale-co2-storage-permits",
+     "source": "Danish Energy Agency",
+     "reason": "Denmark's first full-scale storage licences, for comparison of licence terms with the UK round."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "DNV assessment advances Aker BP and Höegh Evi's ship-based CO₂ transport and offshore injection concept",
+     "url": "https://www.dnv.com/news/2026/dnv-assessment-advances-aker-bp-and-hoegh-evis-ship-based-co2-transport-and-offshore-injection-concept/",
+     "source": "DNV",
+     "reason": "Competing Norwegian storage offer: ship-to-subsea injection, with no pipeline or onshore terminal.",
+     "reason_dropped": "could not verify page (HTTP 403)"
+    }
+   ],
+   "id": "e5baa953d7",
+   "found_by": "candidate",
+   "run_date": "2026-12-07"
+  },
+  {
+   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+   "title_en": null,
+   "source": "European Commission",
+   "date": "2026-12-03",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "The Commission opened five new Innovation Fund calls with a total budget of €5.2 billion from EU ETS revenues. According to CINEA's calls page, the 2026 round includes an SME call, a Maritime call and a Net-Zero Technologies call; carbon capture, use and storage is among the Fund's eligible sectors, and the Maritime and Net-Zero Technologies calls close on 22 April 2027.",
+   "why_it_matters": "The main EU grant route for CO2 capture, shipping and storage projects; Nordic chains such as Atlas and Beccs Stockholm were funded through earlier rounds.",
+   "candidate_id": "268100da3a",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "EU Innovation Fund awards EUR 223 million to Aker BP and Höegh Evi for the Atlas CO2 transport and storage project",
+     "url": "https://www.prnewswire.com/news-releases/eu-innovation-fund-awards-eur-223-million-to-aker-bp-and-hoegh-evi-for-the-atlas-co2-transport-and-storage-project-302913891.html",
+     "source": "Aker BP / Höegh Evi (PR Newswire)",
+     "reason": "Most recent Innovation Fund award to a Nordic ship-based CO2 transport and storage network; shows what the NZT call funds."
+    },
+    {
+     "title": "Ravenna CCS selected under the European Innovation Fund",
+     "url": "https://www.eni.com/en-IT/media/press-release/2026/10/ravenna-ccs-selected-under-the-european-innovation-fund.html",
+     "source": "Eni",
+     "reason": "Another IF25 large-scale award, for a multimodal CO2 transport and storage hub in the Adriatic."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "EU Innovation Fund Awards Highlight Demand For CO2 Storage And Transport",
+     "url": "https://carbonherald.com/eu-innovation-fund-awards-highlight-demand-for-co2-storage-and-transport/",
+     "source": "Carbon Herald",
+     "reason": "Overview of how the previous Innovation Fund round favoured CO2 transport and storage projects.",
+     "reason_dropped": "link did not open (ConnectionError)"
+    }
+   ],
+   "id": "268100da3a",
+   "found_by": "candidate",
+   "run_date": "2026-12-07"
+  },
+  {
+   "title": "Germany’s offshore carbon storage legislation faces legal challenge",
+   "title_en": null,
+   "source": "Splash247",
+   "date": "2026-12-01",
+   "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "German environmental organisation BUND, with several individual claimants, has filed a constitutional challenge at the Federal Constitutional Court in Karlsruhe against the legislation that allows commercial-scale CCS in Germany, including permanent CO2 storage beneath the North Sea.",
+   "why_it_matters": "Germany is expected to be a large CO2 exporter to Norwegian and Danish storage; legal uncertainty over its CCS law could affect cross-border volumes and pipeline and shipping plans.",
+   "candidate_id": "2ebe452017",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Upstream (paywalled)",
+     "url": "https://www.upstreamonline.com/carbon-capture/german-nonprofit-files-challenge-to-carbon-capture-law/2-1-2081769"
+    }
+   ],
+   "related": [
+    {
+     "title": "The 2025 amendment to the Carbon Dioxide Act: New legal framework for CO₂ transport and storage",
+     "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/the-2025-amendment-to-the-carbon-dioxide-act-new-legal-framework-for-co2-transport-and-storage.html",
+     "source": "Heuking",
+     "reason": "Explains the amended German act now being challenged, including its new CO2 pipeline framework."
+    },
+    {
+     "title": "German lawmakers pave way for CO2 export and offshore storage",
+     "url": "https://www.cleanenergywire.org/news/german-lawmakers-pave-way-co2-export-and-offshore-storage",
+     "source": "Clean Energy Wire",
+     "reason": "The January 2026 export and offshore-storage package that underpins German CO2 flows to Norwegian and Danish storage."
+    },
+    {
+     "title": "Weg frei für die Speicherung von Kohlendioxid",
+     "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/speicherung-von-kohlendioxid-2376946",
+     "source": "Bundesregierung",
+     "reason": "German government's own account of the amended storage act when it entered into force (in German)."
+    }
+   ],
+   "id": "2ebe452017",
+   "found_by": "candidate",
+   "run_date": "2026-12-07"
+  },
+  {
+   "title": "The role of European ports in carbon capture, utilization, and storage systems",
+   "title_en": null,
+   "source": "Maritime Policy & Management",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1080/03088839.2026.2769465",
+   "type": "paper",
+   "paywalled": false,
+   "category": "ships_ports",
+   "summary": "The paper examines the role of European ports in deploying CCUS systems, arguing that ports' expertise in infrastructure and management (land use, stakeholders, facilities) positions them as potential facilitators. The authors note that the literature on ports' role in CCUS is scarce and that empirical examples are few.",
+   "why_it_matters": "Ports are the hubs where ship-based CO2 chains are aggregated and buffered; research on their role informs terminal siting and hub-capacity assumptions in network models.",
+   "candidate_id": "23b1731c9e",
+   "authors": "Rikke Drustrup, Jesper Raakjær, Lucia Mortensen",
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+     "url": "https://portofaalborg.dk/en/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+     "source": "Port of Aalborg",
+     "reason": "Background on the same Aalborg CO2 hub: lease, CEF grant and quay construction before the sale to LBC."
+    },
+    {
+     "title": "Vantaan Energia and the Port of Helsinki to collaborate – major industrial-scale carbon dioxide terminal, Vuosaari Carbon Hub, planned for Vuosaari Harbour",
+     "url": "https://www.portofhelsinki.fi/en/about-us/port-of-helsinki/whats-new/vantaan-energia-and-the-port-of-helsinki-to-collaborate-major-industrial-scale-carbon-dioxide-terminal-vuosaari-carbon-hub-planned-for-vuosaari-harbour/",
+     "source": "Port of Helsinki",
+     "reason": "A Baltic export-side CO2 terminal (liquefaction, buffer storage, ship loading) that could feed hubs such as Aalborg."
+    },
+    {
+     "title": "CO2 on sea routes. Time for shipping and ports [REPORT]",
+     "url": "https://www.bssc.pl/2026/03/01/co2-on-sea-routes-time-for-shipping-and-ports-report/",
+     "source": "Baltic Sea Shipping Club (BSSC)",
+     "reason": "Ports' role from the onboard-capture side: offloading and handling liquid CO2 from container ships."
+    }
+   ],
+   "id": "23b1731c9e",
+   "found_by": "candidate",
+   "run_date": "2026-12-07",
+   "doi": "10.1080/03088839.2026.2769465"
+  }
+ ],
+ "related_updates": [],
+ "dropped": [
+  {
+   "title": "Building Bankable BioCCS: Lessons from Nordic projects",
+   "url": "https://carbonmanagementeurope.org/publication/building-bankable-bioccs/",
+   "reason": "title differs from the collected candidate"
+  },
+  {
+   "title": "DNV addresses key CO₂ pipeline challenges in major revision of industry guidance",
+   "url": "https://www.dnv.com/news/2026/dnv-addresses-key-co2-pipeline-challenges-in-major-revision-of-industry-guidance/",
+   "reason": "title differs from the collected candidate"
+  }
+ ],
+ "review_queue_result": {
+  "ok": true,
+  "added": 6,
+  "skipped": [],
+  "related_added": 0
+ },
+ "candidates_seen": 40,
+ "candidates_date": "2026-12-07"
+}
