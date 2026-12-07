@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T17:00:15+01:00",
- "collected_by": "github",
- "digest_date": "2026-11-30",
- "since": "2026-11-20",
+ "generated_at": "2026-12-07T06:10:21+01:00",
+ "collected_by": "routine",
+ "digest_date": "2026-12-07",
+ "since": "2026-11-27",
  "first_run": false,
  "categories": [
   "research",
@@ -19,274 +19,376 @@
  "max_related_searches": 20,
  "related_links_per_item": 5,
  "needs_related": [],
- "pending_in_review": [
-  {
-   "title": "Summer School 2027",
-   "url": "https://offshore.dtu.dk/about/events/summer-school"
-  },
-  {
-   "title": "Negotiations finalised to link EU and UK Emissions Trading Systems",
-   "url": "https://climate.ec.europa.eu/news-other-reads/news/negotiations-finalised-link-eu-and-uk-emissions-trading-systems-2026-11-20_en"
-  },
-  {
-   "title": "Longer project duration leads to higher Porthos project budget",
-   "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
-  },
-  {
-   "title": "publication 20/11/2026 Joint letter calling for an IPCEI on Industrial Carbon Management On 20 November 2026, Carbon Management Europe joined 25 other… Open Letters Read More",
-   "url": "https://carbonmanagementeurope.org/publication/joint-letter-ipcei-industrial-carbon-management/"
-  },
-  {
-   "title": "Techno-economic evaluation report",
-   "url": "https://doi.org/10.5281/zenodo.24338491"
-  },
-  {
-   "title": "Techno-economic drivers and challenges for direct ship injection including replicability analysis",
-   "url": "https://doi.org/10.5281/zenodo.24338903"
-  },
-  {
-   "title": "In focus: Industrial carbon management – how it works and why we need it",
-   "url": "https://energy.ec.europa.eu/news/focus-industrial-carbon-management-how-it-works-and-why-we-need-it-2026-11-17_en"
-  },
-  {
-   "title": "UK building offshore carbon storage capability close to northern industrial clusters",
-   "url": "https://www.offshore-mag.com/energy-transition/article/55419946/uk-building-offshore-carbon-storage-capability-close-to-northern-industrial-clusters"
-  },
-  {
-   "title": "Identifying and Structuring Risks in CCS Infrastructures - A Systematic Literature Review",
-   "url": "https://doi.org/10.5445/ir/1000199259"
-  },
-  {
-   "title": "Australia and Singapore set terms for cross-border CO₂ storage",
-   "url": "https://www.globalccsinstitute.com/australia-and-singapore-set-terms-for-cross-border-co%e2%82%82-storage/"
-  },
-  {
-   "title": "Milliardkutt kan få konsekvenser for karbonfangst",
-   "url": "https://www.tu.no/energi/enova-milliardkutt-kan-fa-konsekvenser-for-karbonfangst/7188442"
-  },
-  {
-   "title": "Impact of compositional variability of CO2 mixture on pipeline flow under variable operating and design conditions",
-   "url": "https://doi.org/10.1016/j.ijggc.2026.104836"
-  },
-  {
-   "title": "Provaris large-scale LCO₂ tank for CCS supply chains receives DNV Approval in Principle",
-   "url": "https://provaris.energy/news/provaris-large-scale-lco2-tank-for-ccs-supply-chains-receives-dnv-approval-in-principle"
-  },
-  {
-   "title": "COP31 Unpacked: Key Insights from Antalya",
-   "url": "https://ieaghg.org/events/cop31-unpacked-key-insights-from-antalya/"
-  }
- ],
+ "pending_in_review": [],
  "counts": {
-  "news": 13,
-  "papers": 10,
-  "already_published_skipped": 4
+  "news": 28,
+  "papers": 12,
+  "already_published_skipped": 2
  },
  "items": [
   {
    "kind": "news",
-   "source": "DK Havenergi – CCS news (Denmark)",
-   "title": "Samira Nawa ser sammenbrudt COP31 som nødvendig genstart af diplomatiet 23. NOV 2026 8.33 Klima Navne Politik",
-   "url": "https://www.doi.dk/en/ccs/artikel/samira-nawa-ser-sammenbrudt-cop31-som-noedvendig-genstart-af-diplomatiet",
+   "source": "European Commission – DG CLIMA",
+   "title": "Commissioner Hoekstra and industry representatives look to boost heat pump affordability and unlock growth",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en",
    "date": null,
    "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "5b12711679"
+   "id": "3e2ffa7302"
+  },
+  {
+   "kind": "news",
+   "source": "European Commission – DG CLIMA",
+   "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "ca514ec688"
+  },
+  {
+   "kind": "news",
+   "source": "European Commission – DG CLIMA",
+   "title": "5 things you should know about how climate policy can save you money",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "895dd547ed"
+  },
+  {
+   "kind": "news",
+   "source": "Equinor",
+   "title": "4 December 2026 | 11:30 (CET) PETRONAS joins the Bay du Nord partnership Equinor and PETRONAS have signed an agreement under which PETRONAS will acquire a 30% interest in the Bay du Nord project.",
+   "url": "https://www.equinor.com/news/20261204-petronas-joins-the-bay-du-nord-partnership",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "0384713de2"
+  },
+  {
+   "kind": "news",
+   "source": "Equinor",
+   "title": "2 December 2026 | 08:13 (CET) A new gas discovery in the North Sea",
+   "url": "https://www.equinor.com/news/20261202-rav-beta-gas-discovery",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "30455c4611"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "CO₂-terminalprojekt i Aalborg skifter hænder 4. DEC 2026 13.15 Carbon Capture & Storage Erhverv Plan & Byg",
+   "url": "https://www.doi.dk/en/ccs/artikel/co-terminalprojekt-i-aalborg-skifter-haender",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "d377a5ff4a"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "Klimaminister Nawa har lært at omfavne CO2-fangst trods skepsis 2. DEC 2026 18.17 Carbon Capture & Storage Klima Politik",
+   "url": "https://www.doi.dk/en/ccs/artikel/klimaminister-nawa-har-laert-at-omfavne-co2-fangst-trods-skepsis",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "4582c470c4"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "Maersk Training står foran andet ejerskifte på under et halvt år 1. DEC 2026 13.43 Erhverv Sikkerhed",
+   "url": "https://www.doi.dk/en/ccs/artikel/maersk-training-staar-foran-andet-ejerskifte-paa-under-et-halvt-aar",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "a379842036"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "Esbjerg vil undersøge afvikling af flytrafik i lufthavn 25. NOV 2026 12.15 Nordsøen Økonomi Transport",
+   "url": "https://www.doi.dk/en/ccs/artikel/esbjerg-vil-undersoege-afvikling-af-flytrafik-i-lufthavn",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "b1a50238b2"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "20 lande råber op: Udfasning af olie handler om overlevelse 20. NOV 2026 12.48 Energi Klima Politik",
+   "url": "https://www.doi.dk/en/ccs/artikel/20-lande-raaber-op-udfasning-af-olie-handler-om-overlevelse",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "a9e17eaaa5"
+  },
+  {
+   "kind": "news",
+   "source": "DK Havenergi – CCS news (Denmark)",
+   "title": "Fossile brændsler slipper igen uden om ved klimatopmøde 19. NOV 2026 14.28 Energi Klima Politik",
+   "url": "https://www.doi.dk/en/ccs/artikel/fossile-braendsler-slipper-igen-uden-om-ved-klimatopmoede",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "30adea5ec9"
+  },
+  {
+   "kind": "news",
+   "source": "Upstream – carbon capture (paywalled)",
+   "title": "UK awards five new carbon storage licences carbon capture",
+   "url": "https://www.upstreamonline.com/carbon-capture/uk-awards-five-new-carbon-storage-licences/2-1-2082763",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "paywalled_source": true,
+   "id": "4399120d9e"
+  },
+  {
+   "kind": "news",
+   "source": "Upstream – carbon capture (paywalled)",
+   "title": "German nonprofit files challenge to carbon capture law carbon capture",
+   "url": "https://www.upstreamonline.com/carbon-capture/german-nonprofit-files-challenge-to-carbon-capture-law/2-1-2081769",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "paywalled_source": true,
+   "id": "f8cb003979"
+  },
+  {
+   "kind": "news",
+   "source": "DNV – news",
+   "title": "Energy 03 December, 2026 DNV addresses key CO₂ pipeline challenges in major revision of industry guidance DNV has published a major revision of its recommended practice DNV-RP-F104 for carbon dioxide (CO₂) pipeline systems. The new edition addresses ",
+   "url": "https://www.dnv.com/news/2026/dnv-addresses-key-co2-pipeline-challenges-in-major-revision-of-industry-guidance/",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "57446420d5"
+  },
+  {
+   "kind": "news",
+   "source": "North Sea Transition Authority (UK)",
+   "title": "Five awards in second carbon storage licensing round",
+   "url": "https://www.nstauthority.co.uk/news-publications/five-awards-in-second-carbon-storage-licensing-round/",
+   "date": null,
+   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
+   "id": "e5baa953d7"
   },
   {
    "kind": "report",
    "source": "Carbon Management Europe – publications",
-   "title": "publication 18/11/2026 Open letter calling for a European Roadmap for novel marine carbon dioxide removal Carbon Management Europe has joined other organisations and scientific experts… Open Letters CDR CRCF Read More",
-   "url": "https://carbonmanagementeurope.org/publication/joint-letter-marine-carbon-dioxide-removal/",
+   "title": "publication 01/12/2026 Building Bankable BioCCS: Lessons from Nordic projects Executive summary In carbon dioxide removal (CDR) and biogenic emissions… Reports CDR Finance Read More",
+   "url": "https://carbonmanagementeurope.org/publication/building-bankable-bioccs/",
    "date": null,
    "summary": "(New link on the organisation's reports page; publication date not given by the page list — confirm before use.)",
-   "id": "9e3f247690"
-  },
-  {
-   "kind": "event",
-   "source": "SINTEF – events and courses",
-   "title": "Ccu days 2027",
-   "url": "https://www.sintef.no/en/events/ccu-days-2027/",
-   "date": null,
-   "summary": "(Listed on the organisation's events page. Open it to confirm the event, its date, place and any registration or abstract deadline; keep it only if that is still ahead and relevant.)",
-   "id": "73cd8b22f3"
-  },
-  {
-   "kind": "event",
-   "source": "SINTEF – events and courses",
-   "title": "Speculative Futures of AI",
-   "url": "https://www.sintef.no/en/events/speculative-futures-of-ai/",
-   "date": null,
-   "summary": "(Listed on the organisation's events page. Open it to confirm the event, its date, place and any registration or abstract deadline; keep it only if that is still ahead and relevant.)",
-   "id": "8d971d272d"
+   "id": "02a7ee78cf"
   },
   {
    "kind": "news",
-   "source": "Offshore Engineer (OEDigital)",
-   "title": "Woodside, Chevron Complete Australia Oil and Gas, CCS Asset Swap",
-   "url": "https://www.oedigital.com/news/544602-woodside-chevron-complete-australia-oil-and-gas-ccs-asset-swap",
-   "date": "2026-11-30",
-   "summary": "Woodside has completed an asset swap with Chevron, increasing its operated interest in Australia's North West Shelf (NWS) LNG project to 50% and receiving a total…",
-   "id": "775019450e"
-  },
-  {
-   "kind": "report",
-   "source": "IEAGHG – technical reports",
-   "title": "Network of National CCUS Centres of Excellence",
-   "url": "https://ieaghg.org/publications/3rd-network-of-national-ccus-centres-of-excellence-nncce/",
-   "date": "2026-11-27",
-   "summary": "Members of the Network of National CCUS Centres of Excellence compare how they have funded CCUS work, from government grants and industry support to development-bank and international climate finance. The meeting found that funding alone rarely decides progress: government endorsement, policy alignment, technical capability and institutional readiness matter just as much. The post Network of National CCUS Centres of Excellence appeared first on IEAGHG .",
-   "id": "2264f2d04f"
-  },
-  {
-   "kind": "news",
-   "source": "Splash247 – CO2 stories",
-   "title": "Chevron under fire as Gorgon methane emissions linked to deliberate venting",
-   "url": "https://splash247.com/chevron-under-fire-as-gorgon-methane-emissions-linked-to-deliberate-venting/",
-   "date": "2026-11-26",
-   "summary": "US energy giant Chevron is facing renewed scrutiny over its Gorgon LNG project in Western Australia after regulators confirmed that massive methane plumes detected by satellites were linked to deliberate venting during operational problems with its carbon capture and storage (CCS) system. Western Australia’s Department of Water and Environmental Regulation (DWER) said on November 25 …",
-   "id": "b8dd4072b7"
+   "source": "Global CCS Institute",
+   "title": "Malaysia launches CCUS Roadmap 2050",
+   "url": "https://www.globalccsinstitute.com/malaysia-launches-ccus-roadmap-2050/",
+   "date": "2026-12-05",
+   "summary": "By Aishah Hatta, Head of Southeast Asia The launch of Malaysia’s CCUS Roadmap 2050 by Minister of Economy YB Akmal Nasrullah Mohd Nasir on 24 November 2026 marks an important step in putting the country’s CCUS ambitions into practice. Building on the CCUS Act 2025, the roadmap sets out 27 initiatives and four flagship projects […] The post Malaysia launches CCUS Roadmap 2050 appeared first on Global CCS Institute .",
+   "id": "f428b68bd9"
   },
   {
    "kind": "news",
    "source": "IEAGHG",
-   "title": "COP31, Antalya – A Busy COP for IEAGHG!",
-   "url": "https://ieaghg.org/news/cop31-antalya-a-busy-cop-for-ieaghg/",
-   "date": "2026-11-24",
-   "summary": "The post COP31, Antalya – A Busy COP for IEAGHG! appeared first on IEAGHG .",
-   "id": "0476d8d37d"
+   "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
+   "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
+   "date": "2026-12-04",
+   "summary": "The post GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight appeared first on IEAGHG .",
+   "id": "ba7e632c2a"
+  },
+  {
+   "kind": "news",
+   "source": "IEAGHG",
+   "title": "GHGT-18 Share-a-thon: Sharing creative approaches to public outreach and education",
+   "url": "https://ieaghg.org/news/ghgt-18-share-a-thon/",
+   "date": "2026-12-03",
+   "summary": "The GHGT-18 Share-a-thon explored how experts are communicating the science and importance of carbon capture, utilisation and storage. The post GHGT-18 Share-a-thon: Sharing creative approaches to public outreach and education appeared first on IEAGHG .",
+   "id": "f25a420df0"
   },
   {
    "kind": "news",
    "source": "EU Innovation Fund / CINEA",
-   "title": "Commission awards €477 million in grants to cleantech projects under the Innovation Fund",
-   "url": "https://cinea.ec.europa.eu/news-events/news/commission-awards-eur477-million-grants-cleantech-projects-under-innovation-fund-2026-11-25_en",
-   "date": "2026-11-24",
-   "summary": "Today, ten additional projects selected under the Innovation Fund 2024 call (IF24 Call) have signed Grant Agreements with the European Climate, Infrastructure and Environment Executive Agency (CINEA).",
-   "id": "77cfe18b3b"
+   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+   "date": "2026-12-03",
+   "summary": "Today, the European Commission has opened five new calls for proposals under the Innovation Fund, with a total budget of €5.2 billion in EU Emissions Trading System (EU ETS) revenues.",
+   "id": "268100da3a"
   },
   {
    "kind": "news",
    "source": "Splash247 – CO2 stories",
-   "title": "EnEarth takes control of Scottish carbon storage project",
-   "url": "https://splash247.com/enearth-takes-control-of-scottish-carbon-storage-project/",
-   "date": "2026-11-24",
-   "summary": "Carbon storage developer EnEarth has agreed to acquire Storegga’s 30% stake in the Acorn carbon capture and storage project in northeast Scotland, taking over as lead developer of the North Sea scheme. The transaction will transfer Storegga’s project interest and development responsibilities to EnEarth, together with the management team and staff currently working on Acorn. …",
-   "id": "d564f945cd"
+   "title": "UK hands out five offshore carbon storage licences",
+   "url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/",
+   "date": "2026-12-03",
+   "summary": "The UK’s North Sea Transition Authority (NSTA) has offered five carbon storage licences to Equinor, Spirit Energy, and Net Zero North Sea Storage in the first batch of awards under the country’s second carbon storage licensing round. The licences cover around 3,440 sq km across one new storage site and four extensions to existing licensed …",
+   "id": "45a5a793de"
   },
   {
    "kind": "news",
    "source": "IEAGHG",
-   "title": "COP31, Antalya – The longest-ever COP and failing at the end.",
-   "url": "https://ieaghg.org/news/cop31-antalya-the-longest-ever-cop-and-failing-at-the-end/",
-   "date": "2026-11-23",
-   "summary": "COP31 took place in Antalya, Turkiye, from 9 to 22 November. It was unique in having a shared Presidency between Turkiye and Australia The post COP31, Antalya – The longest-ever COP and failing at the end. appeared first on IEAGHG .",
-   "id": "3a9adc93ef"
+   "title": "Panel discussion 3: Unlocking CDR: What’s holding back scale?",
+   "url": "https://ieaghg.org/news/panel-discussion-3-unlocking-cdr/",
+   "date": "2026-12-02",
+   "summary": "Carbon dioxide removal (CDR) offers a pathway to enable Australia and the world to meet net-zero targets, but scaling it remains a challenge. The post Panel discussion 3: Unlocking CDR: What’s holding back scale? appeared first on IEAGHG .",
+   "id": "6feed3acb0"
   },
   {
    "kind": "news",
    "source": "Carbon Management Europe (formerly ZEP)",
-   "title": "EU-UK ETS linkage opens new opportunities for industrial decarbonisation, CO₂ storage and carbon removals",
-   "url": "https://carbonmanagementeurope.org/eu-uk-ets-linkage/",
-   "date": "2026-11-20",
-   "summary": "Carbon Management Europe welcomes today’s agreement to link the European Union and United Kingdom Emissions Trading Systems, marking an important step towards greater carbon market integration and closer cooperation on industrial decarbonisation across Europe. The agreement, which aims to make the two carbon markets fully linked by 1 January 2028, will improve regulatory consistency, increase Continue reading \"EU-UK ETS linkage opens new opportunities for industrial decarbonisation, CO₂ storage and carbon removals \" The post EU-UK ETS linkage opens new opportunities for industrial…",
-   "id": "0ee5080c7c"
+   "title": "First EU Buyers Club purchases of carbon removals send strong signal of market demand",
+   "url": "https://carbonmanagementeurope.org/first-eu-buyers-club-purchases-of-carbon-removals-send-strong-signal-of-market-demand/",
+   "date": "2026-12-02",
+   "summary": "Press release Brussels, 02 December 2026 – Today, the European Commission announced a coalition of private companies has signed or planned agreements worth more than €120 million to remove over 390,000 tonnes of CO2 from the atmosphere through 13 carbon removal projects in 7 European countries. Carbon Management Europe says this coalition could become something bigger: Continue reading \"First EU Buyers Club purchases of carbon removals send strong signal of market demand\" The post First EU Buyers Club purchases of carbon removals send strong signal of market demand appeared first on Carbon…",
+   "id": "5255695d20"
   },
   {
    "kind": "news",
-   "source": "Riviera – Carbon Capture & Storage",
-   "title": "UK and EU leaders pledge to link emissions trading schemes",
-   "url": "https://www.rivieramm.com/news-content-hub/uk-and-eu-leaders-pledge-to-link-emissions-trading-schemes-90645",
-   "date": "2026-11-20",
-   "summary": "Deal aims to simplify maritime compliance and open cross-border CO2 storage market",
-   "id": "5cfba438de"
+   "source": "IEAGHG",
+   "title": "GHGT-18 Panel Discussion 2: CCS at the Crossroads",
+   "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-2-ccs-at-the-crossroads/",
+   "date": "2026-12-01",
+   "summary": "The 2nd Panel Discussion at GHGT-18 focused on balancing ambitious targets with energy security, cost and decarbonisation. The post GHGT-18 Panel Discussion 2: CCS at the Crossroads appeared first on IEAGHG .",
+   "id": "ae4a54e5f6"
+  },
+  {
+   "kind": "news",
+   "source": "IEAGHG",
+   "title": "Panel 1: 20 years since the IPCC Special Report on CCS: A discussion with the authors of review papers on CCS from the upcoming IJGGC Special Issue",
+   "url": "https://ieaghg.org/news/panel-1-session-3d-20-years-since-the-ipcc-special-report-on-ccs-a-discussion-with-the-authors-of-review-papers-on-ccs-from-the-upcoming-ijggc-special-issue/",
+   "date": "2026-12-01",
+   "summary": "The post Panel 1: 20 years since the IPCC Special Report on CCS: A discussion with the authors of review papers on CCS from the upcoming IJGGC Special Issue appeared first on IEAGHG .",
+   "id": "fe54231110"
+  },
+  {
+   "kind": "news",
+   "source": "EU Innovation Fund / CINEA",
+   "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
+   "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
+   "date": "2026-12-01",
+   "summary": "A total of 49 projects have signed their grant agreements following the Innovation Fund 2025 Heat and Hydrogen Auctions, with six additional hydrogen projects receiving support through national funding under Auctions-as-a-Service.",
+   "id": "b8b4f6b837"
+  },
+  {
+   "kind": "news",
+   "source": "Splash247 – carbon capture stories",
+   "title": "Germany’s offshore carbon storage legislation faces legal challenge",
+   "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/",
+   "date": "2026-12-01",
+   "summary": "German environmental organisation BUND has launched a constitutional challenge against legislation paving the way for commercial-scale carbon capture and storage (CCS), including the permanent storage of carbon dioxide beneath the North Sea. The organisation, alongside several individual claimants, is taking the case to Germany’s Federal Constitutional Court in Karlsruhe, arguing that recent energy legislation undermines …",
+   "id": "2ebe452017"
+  },
+  {
+   "kind": "report",
+   "source": "IEAGHG – technical reports",
+   "title": "3rd Meeting of the Network of National CCUS Centres of Excellence",
+   "url": "https://ieaghg.org/publications/3rd-network-of-national-ccus-centres-of-excellence-nncce/",
+   "date": "2026-11-27",
+   "summary": "Members of the Network of National CCUS Centres of Excellence compare how they have funded CCUS work, from government grants and industry support to development-bank and international climate finance. The meeting found that funding alone rarely decides progress: government endorsement, policy alignment, technical capability and institutional readiness matter just as much. The post 3rd Meeting of the Network of National CCUS Centres of Excellence appeared first on IEAGHG .",
+   "id": "2264f2d04f"
+  },
+  {
+   "kind": "paper",
+   "source": "Renewable and Sustainable Energy Reviews",
+   "title": "Energy transition and emission reduction measures for sustainable maritime transport: A systematic literature review",
+   "url": "https://doi.org/10.1016/j.rser.2026.117754",
+   "doi": "10.1016/j.rser.2026.117754",
+   "date": "2026-12-05",
+   "authors": "Wonhyeong Ryu, Christos A. Kontovas, Zaili Yang, Chia‐Hsun Chang",
+   "summary": "The transition towards sustainable maritime transport requires coordinated changes across shipping and ports, yet existing studies have largely examined the two sectors separately. This fragmentation limits understanding of how emission reduction measures interact across the maritime transport system and contribute to the wider low-carbon energy transition. This study addresses this gap through a systematic literature review conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) framework, covering both academic and grey literature. The review identifies a broad range of operational and technological measures and organises them into an…",
+   "id": "516c20d003"
+  },
+  {
+   "kind": "paper",
+   "source": "Applied Energy",
+   "title": "Deciphering and overcoming the CO2 transport bottleneck in low-temperature Li-CO2 batteries for Mars exploration",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129417",
+   "doi": "10.1016/j.apenergy.2026.129417",
+   "date": "2026-12-04",
+   "authors": "Shiyu Zhang, Ya Mao, Jiaqi Wang, Shuaiyi Yang, Haitao Zhu, Yifu Chen et al.",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "6eead23ed9"
+  },
+  {
+   "kind": "paper",
+   "source": "Research in Transportation Business & Management",
+   "title": "The policy-technology Nexus in shipping: How policy signals shape the competitiveness of onboard carbon capture",
+   "url": "https://doi.org/10.1016/j.rtbm.2026.101951",
+   "doi": "10.1016/j.rtbm.2026.101951",
+   "date": "2026-12-04",
+   "authors": "Zhonghao Wang, Mingjian Lu, Paul Hellier, Chengfan Tang, Jiahao WANG, Shengjie Dong et al.",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "9e7b11e05f"
+  },
+  {
+   "kind": "paper",
+   "source": "Eng",
+   "title": "Full-Chain Perspectives on CO2 Capture, Utilization, Storage and Monitoring Toward Oil Recovery and Carbon Geological Storage",
+   "url": "https://doi.org/10.3390/eng7120691",
+   "doi": "10.3390/eng7120691",
+   "date": "2026-12-02",
+   "authors": "Qiliang Zhang, Lu Wang, Yongchen Liu, Wang Zhao, Yizhi Long, Songlin He",
+   "summary": "Since the Industrial Revolution, fossil fuel combustion and industrial processes have continuously released greenhouse gases into the atmosphere, with carbon dioxide (CO2) being the dominant component [...]",
+   "id": "6351f9cd5e"
+  },
+  {
+   "kind": "paper",
+   "source": "WSEAS Transactions on Environment and Development",
+   "title": "Non-Competitive and Efficient Market for Carbon Capture with Help of Wood",
+   "url": "https://doi.org/10.37394/232015.2026.22.105",
+   "doi": "10.37394/232015.2026.22.105",
+   "date": "2026-12-02",
+   "authors": "Hans-Ootto Carmesin",
+   "summary": "Mankind has the global warming problem. That warming is essentially caused by the increase of the concentration of atmospheric carbon dioxide. As a consequence, the carbon capture problem arises. Wood does capture large amounts of carbon dioxide. While in a usual forest ecosystem, organisms transform wood back to carbon dioxide, the separation of wood can prevent this. However, in a usual competitive market, the free rider problem occurs: Most participants want carbon capture, without paying for it. In this paper, a non-competitive efficient market is proposed, which can solve the free rider problem, for the case of the separation of wood.",
+   "id": "8cee86b808"
+  },
+  {
+   "kind": "paper",
+   "source": "Fuel",
+   "title": "Mineralization-induced structural evolution during CO2 sequestration in basalt cores: Coupled reactive transport modeling",
+   "url": "https://doi.org/10.1016/j.fuel.2026.142521",
+   "doi": "10.1016/j.fuel.2026.142521",
+   "date": "2026-12-01",
+   "authors": "Yuantao Zhou, Deheng Kong, Fengshou Zhang, Zhenming Shi, Bo Li",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "6e4225c512"
+  },
+  {
+   "kind": "paper",
+   "source": "Current Sustainable/Renewable Energy Reports",
+   "title": "Low-Carbon Construction Materials for Net-Zero Urban Transitions: Scaling Innovation, Policy and Deployment",
+   "url": "https://doi.org/10.1007/s40518-026-00302-2",
+   "doi": "10.1007/s40518-026-00302-2",
+   "date": "2026-12-01",
+   "authors": "Sanjeev Kumar, Ankita Gangotra, Walker Darke, Olga Rataj",
+   "summary": "Purpose of Review The decarbonization of construction is increasingly constrained not by a shortage of low-carbon material concepts, but by the difficulty of deploying them at the scale and speed required by urban growth. This review examines how lifecycle carbon performance, resource availability, industrial capacity, supply chains, standards, finance, and governance jointly determine whether low-carbon construction materials can move from technical promise to widespread use. Recent Findings Recent evidence shows that material pathways differ sharply in deployment readiness. Clinker substitution and material efficiency can build on existing cement and concrete value chains, while deep…",
+   "id": "3da660c01f"
+  },
+  {
+   "kind": "paper",
+   "source": "Frontiers in Energy Research",
+   "title": "The strategic role of the United Kingdom chemical industry in achieving net zero: policy, carbon capture and international competitiveness",
+   "url": "https://doi.org/10.3389/fenrg.2026.2026418",
+   "doi": "10.3389/fenrg.2026.2026418",
+   "date": "2026-12-01",
+   "authors": "Mohammad Umair Jamal, Thomas W. Franklin, Peter Styring",
+   "summary": "The chemical industry is a foundational sector for the UK economy. It provides materials, technologies and intermediates that underpin a wide range of downstream manufacturing and essential services. Despite the strategic importance, there has been growing competition and pressure resulting from high energy costs, regulatory divergence between domestic and international scenarios, disruption to supply chain, limited access to demonstration scale facilities and gap in emerging skills. Alongside the rapid need to defossilise the industrial activity, these challenges are proving detrimental to the chemical sector. This paper examines the current position of the UK chemical industry within the…",
+   "id": "393f5db73b"
+  },
+  {
+   "kind": "paper",
+   "source": "Maritime Policy & Management",
+   "title": "The role of European ports in carbon capture, utilization, and storage systems",
+   "url": "https://doi.org/10.1080/03088839.2026.2769465",
+   "doi": "10.1080/03088839.2026.2769465",
+   "date": "2026-11-30",
+   "authors": "Rikke Drustrup, Jesper Raakjær, Lucia Mortensen",
+   "summary": "Systems for CO2 management are needed to reduce the global carbon footprint and ensure that the long-term temperature increase remains below 2°C according to the Paris Agreement. Ports, as key infrastructures, have a significant role to play in the deployment of Carbon Capture, Utilization, and Storage (CCUS) systems, which are seen as one of the most promising methods for keeping CO2 emissions under control. Ports’ expertise in infrastructure systems and management (land-use, stakeholder, facility, etc.) positions them as potential facilitators of the CCUS systems. Unfortunately, literature is scarce on the role of ports in the deployment of CCUS systems. Very few empirical examples of…",
+   "id": "23b1731c9e"
   },
   {
    "kind": "paper",
    "source": "Geoenergy Science and Engineering",
-   "title": "Transport-Regulated Calcite Dissolution and Storage Performance During Geological CO2 Storage in Carbonate Pore Networks",
+   "title": "Transport-regulated calcite dissolution and storage performance during geological CO2 storage in carbonate pore networks",
    "url": "https://doi.org/10.1016/j.geoen.2026.214950",
    "doi": "10.1016/j.geoen.2026.214950",
    "date": "2026-11-28",
    "authors": "Reza Mansourian, Saeid Khasi, Apostolos Kantzas",
    "summary": "Predicting CO 2 storage performance in carbonate formations requires understanding not only how CO 2 -rich aqueous solution perturbs mineral equilibria, but also when pore-scale chemical activity produces measurable mineral buffering and flow-property alteration. However, conventional bulk or outlet-based descriptions can obscure the distinction between local carbonate speciation, actual calcite dissolution, and integrated storage-relevant response. In this study, we develop a coupled pore-network reactive-transport framework to quantify single-phase CO 2 (aq) injection into calcite-bearing porous media. The framework links OpenPNM-based incompressible flow and multispecies…",
    "id": "cfd2db2565"
-  },
-  {
-   "kind": "paper",
-   "source": "The Journal of Physical Chemistry C",
-   "title": "Nanoconfinement-Induced Evolution of the Electrical Double Layer and Its Influence on CO2 Transport within Cylindrical Array Surfaces",
-   "url": "https://doi.org/10.1021/acs.jpcc.6c05624",
-   "doi": "10.1021/acs.jpcc.6c05624",
-   "date": "2026-11-26",
-   "authors": "Zireng Qi, Hongwei Chen, Weizhen Pan, Chunmei Wu, Xiang Wei, Yangfan Song et al.",
-   "summary": "Abstract Understanding interfacial mass transport under nanoconfinement is critical for advancing electrochemical CO2 capture. Here, MD simulations were performed to investigate the electric double layer (EDL) overlap and spatial arrangement of the [Bmim][Tf2N]/CO2 mixture confined within cylindrical nanoarrays. The diffusion coefficient of CO2 exhibited distinct three-stage dependence on array spacing. The maximum CO2 diffusivity is achieved at an array spacing of 7 Å, where steric hindrance excluded bulky ions from the outer throat. As the spacing increased to 8 Å, ions gradually occupied the transport pathways, leading to a minimum in CO2 diffusion coefficient. When the spacing exceeded…",
-   "id": "d923cbf788"
-  },
-  {
-   "kind": "paper",
-   "source": "Energies",
-   "title": "Hydrate-Based Marine CO2 Sequestration: Formation, Transport Feedbacks, and Long-Term Retention",
-   "url": "https://doi.org/10.3390/en19235720",
-   "doi": "10.3390/en19235720",
-   "date": "2026-11-25",
-   "authors": "Zhongwang Shao, Shaohe Zhang, Junxiang Liu, Dongyu Wu",
-   "summary": "Marine CO2 hydrate-based sequestration has attracted interest because hydrate formation can immobilize CO2 in a solid phase and restrict its migration. However, hydrate formation, transport feedbacks, and long-term retention operate across distinct spatial and temporal scales, and the extent to which hydrate formation improves sequestration performance remains uncertain. This review synthesizes evidence from experiments, numerical simulations, and deep-sea investigations of two pathways: the formation of hydrate-containing particles in open water followed by seafloor deposition, and in situ hydrate formation within subseafloor sediments. We examine how CO2–water contact, pore-scale…",
-   "id": "341edcb39b"
-  },
-  {
-   "kind": "paper",
-   "source": "Energy",
-   "title": "A Novel Net-Zero Multi-Energy System Based on Power-to-Gas and Carbon Capture and Utilization Technologies: Techno-Economic and Sustainability Optimization",
-   "url": "https://doi.org/10.1016/j.energy.2026.143239",
-   "doi": "10.1016/j.energy.2026.143239",
-   "date": "2026-11-24",
-   "authors": "Amir Ebrahimi-Moghadam",
-   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
-   "id": "4caa82a6e5"
-  },
-  {
-   "kind": "paper",
-   "source": "Plant Science Today",
-   "title": "Carbon sequestration in ornamental landscapes: Mechanisms, management and implications for urban green infrastructure: a systematic review",
-   "url": "https://doi.org/10.14719/pst.15866",
-   "doi": "10.14719/pst.15866",
-   "date": "2026-11-24",
-   "authors": "K Lakshana, K. R. Rajadurai, Andithevar Beaulah, D Leninraja, Krishnan Kalpana, G. Sathish",
-   "summary": "Accelerating urbanisation and climate change have intensified interest in nature-based strategies that enhance carbon sequestration within urban environments. Although urban forests are widely studied in climate-mitigation research, ornamental and floricultural landscapes remain comparatively underexplored despite their ecological significance and extensive distribution across urban regions. This review synthesises current knowledge on carbon sequestration in ornamental landscapes across plant, soil and landscape scales. It examines plant-level carbon allocation mechanisms, above- and below-ground biomass dynamics and soil organic carbon (SOC) formation processes, while evaluating the…",
-   "id": "ae4e6ac652"
-  },
-  {
-   "kind": "paper",
-   "source": "Research Square",
-   "title": "Feeling the “Pinch”? On the Cost of Relying on the Forest Sink to fulfill EU LULUCF and Climate Targets",
-   "url": "https://doi.org/10.21203/rs.3.rs-11810242/v1",
-   "doi": "10.21203/rs.3.rs-11810242/v1",
-   "date": "2026-11-23",
-   "authors": "David Ellison, Torgny Lind, Per‐Erik Wikberg",
-   "summary": "Several EU Member states have recently been rocked by revelations that their LULUCF-based net forest carbon removal targets are becoming more and more difficult to achieve. Though blame for this phenomenon has frequently been leveled at governments and the forestry sector, much of the difficulty in achieving these targets derives from the global inability to better respond to and manage the climate challenge. Tree growth is highly dependent upon the climate and our inability to adequately reduce energy and industrial sector emissions is increasingly challenging the climatic conditions under which trees grow. Depending on how important a role the LULUCF sector plays in meeting individual…",
-   "id": "8de131ec58"
-  },
-  {
-   "kind": "paper",
-   "source": "Separation and Purification Technology",
-   "title": "A physics-regularized neural network framework for pilot-scale MDEA/PZ-based CO2 capture: multi-objective optimization and decision analysis",
-   "url": "https://doi.org/10.1016/j.seppur.2026.140958",
-   "doi": "10.1016/j.seppur.2026.140958",
-   "date": "2026-11-21",
-   "authors": "Yindi Zhang, Haoqin Zhuang, Shadrack Adjei Takyi, Yue Xin, Zhuocheng Lin, Yan Xia et al.",
-   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
-   "id": "ce0fd389ff"
-  },
-  {
-   "kind": "paper",
-   "source": "Environmental Science & Technology",
-   "title": "Meta Life Cycle Assessment, Techno-Economic Analysis, and Risk Assessment of Carbon Mineralization Pathways to Inform Policy Frameworks",
-   "url": "https://doi.org/10.1021/acs.est.6c07336",
-   "doi": "10.1021/acs.est.6c07336",
-   "date": "2026-11-20",
-   "authors": "Matthew Hollingham, Jonathan Smith, Brandon Schwartz, Anne H. Menefee",
-   "summary": "Carbon mineralization can reduce both point-source and legacy CO2 emissions while minimizing long-term risk, and it is essential, urgent, and disconnected. There is no holistic governing carbon mineralization policy in the US or EU, even though carbon capture is already factored into all major global climate models, with mineralization (converting CO2 into stable carbonates) representing a major subset. If mineralization is to bolster the suite of climate mitigation strategies, it is vital that academic guidance be provided to inform the currently underinformed policy direction. To address this, this study presents a meta life cycle and techno-economic analysis of carbon mineralization…",
-   "id": "7969191bd1"
   },
   {
    "kind": "paper",
@@ -309,259 +411,100 @@
    "authors": "Ali Bozorgpour, Behshad Koohbor",
    "summary": "Injecting CO2 into depleted oil and gas reservoirs is a cost-effective method for geological CO2 sequestration as these reservoirs commonly possess proven capacity and sealing structures, and require lower exploration costs. The extracted brine can also be utilized for various thermal purposes. The presence of both natural and induced fractures in depleted oil and gas reservoirs can significantly impact their capacity for CO2 sequestration and thermal exploitation. Accurate simulation of the multi-phase transport and heat transfer resulting from CO2 injection requires a clear definition of properties for both the fracture and porous media. However, estimation of these properties,…",
    "id": "d04dd9b6cb"
-  },
-  {
-   "kind": "news",
-   "source": "European Commission – DG CLIMA",
-   "title": "2027 arrangements for the execution of transfers between the emission trading registries of the EU and Switzerland",
-   "url": "https://climate.ec.europa.eu/news-other-reads/news/2027-arrangements-execution-transfers-between-emission-trading-registries-eu-and-switzerland-2026-11-26_en",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "faeb4f7b02"
-  },
-  {
-   "kind": "news",
-   "source": "European Commission – DG CLIMA",
-   "title": "Representatives of European regions and local communities gather in Dublin to accelerate adaptation to climate change",
-   "url": "https://climate.ec.europa.eu/news-other-reads/news/representatives-european-regions-and-local-communities-gather-dublin-accelerate-adaptation-climate-2026-11-24-0_en",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "5b3507102b"
-  },
-  {
-   "kind": "news",
-   "source": "Equinor",
-   "title": "25 November 2026 | 17:24 (CET) Equinor updates 2026 production guidance following temporary shut-ins Equinor updates its production guidance following specific temporary shut-ins and operational challenges. Temporary shut-ins at Bacalhau and Visund a",
-   "url": "https://www.equinor.com/news/20261125-equinor-updates-2026-production-guidance",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "9270870a3a"
-  },
-  {
-   "kind": "news",
-   "source": "Equinor",
-   "title": "25 November 2026 | 08:01 (CET) Equinor and JAPEX agree asset swap on the Norwegian continental shelf",
-   "url": "https://www.equinor.com/news/20261125-asset-swap-ncs",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "9cd6cc9977"
-  },
-  {
-   "kind": "news",
-   "source": "Equinor",
-   "title": "24 November 2026 | 07:44 (CET) Equinor and VNG sign 18-year gas sales agreement for supplies to Germany",
-   "url": "https://www.equinor.com/news/20261124-vng-18-year-gas-sales-agreement",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "f04fa0235e"
-  },
-  {
-   "kind": "news",
-   "source": "DK Havenergi – CCS news (Denmark)",
-   "title": "Vagtskifte i DK Medier-administrationen 27. NOV 2026 6.12 Administration Navne",
-   "url": "https://www.doi.dk/en/ccs/artikel/vagtskifte-i-dk-medier-administrationen",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "fe9c7159dd"
-  },
-  {
-   "kind": "news",
-   "source": "DK Havenergi – CCS news (Denmark)",
-   "title": "Nyt initiativ skal tiltrække 30 mio. kr. til danske energistartups 20. NOV 2026 11.45 Energi Økonomi",
-   "url": "https://www.doi.dk/en/ccs/artikel/nyt-initiativ-skal-tiltraekke-30-mio-kr-til-danske-energistartups",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "65962e39fc"
-  },
-  {
-   "kind": "news",
-   "source": "DK Havenergi – CCS news (Denmark)",
-   "title": "Danmark vil inspirere andre lande til at udfase kul og olie 17. NOV 2026 18.42 Klima",
-   "url": "https://www.doi.dk/en/ccs/artikel/danmark-vil-inspirere-andre-lande-til-at-udfase-kul-og-olie",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "6983c71fe2"
-  },
-  {
-   "kind": "news",
-   "source": "Upstream – carbon capture (paywalled)",
-   "title": "Australia and Singapore target cross-border CCS in 'first-of-its-kind' agreement carbon capture",
-   "url": "https://www.upstreamonline.com/carbon-capture/australia-and-singapore-target-cross-border-ccs-in-first-of-its-kind-agreement/2-1-2079038",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "paywalled_source": true,
-   "id": "a6d0a60292"
-  },
-  {
-   "kind": "news",
-   "source": "Upstream – carbon capture (paywalled)",
-   "title": "New buyer found for $1.3 billion UK CCS project carbon capture",
-   "url": "https://www.upstreamonline.com/carbon-capture/buyer-found-for-1-3-billion-uk-ccs-project/2-1-2077925",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "paywalled_source": true,
-   "id": "6d65709385"
-  },
-  {
-   "kind": "news",
-   "source": "Porthos CO2 (Netherlands)",
-   "title": "26 November 2026 Porthos VR Experience online available Read more",
-   "url": "https://www.porthosco2.nl/en/porthos-vr-experience-online-available/",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "2afb6345fe"
-  },
-  {
-   "kind": "news",
-   "source": "North Sea Transition Authority (UK)",
-   "title": "Joint NSTA, TCE and CES Statement on Carbon Storage",
-   "url": "https://www.nstauthority.co.uk/news-publications/joint-nsta-tce-and-ces-statement-on-carbon-storage/",
-   "date": null,
-   "summary": "(New link on the organisation's news page; publication date not given by the page list — confirm before use.)",
-   "id": "ddd6381dc5"
-  },
-  {
-   "kind": "event",
-   "source": "IEAGHG – events (GHGT, summer school, workshops)",
-   "title": "COP31 Unpacked: Key Insights from Antalya",
-   "url": "https://ieaghg.org/events/cop31-unpacked-key-insights-from-antalya/",
-   "date": null,
-   "summary": "(Listed on the organisation's events page. Open it to confirm the event, its date, place and any registration or abstract deadline; keep it only if that is still ahead and relevant.)",
-   "id": "3e7cd28cf3"
-  },
-  {
-   "kind": "news",
-   "source": "Global CCS Institute",
-   "title": "Australia and Singapore set terms for cross-border CO₂ storage",
-   "url": "https://www.globalccsinstitute.com/australia-and-singapore-set-terms-for-cross-border-co%e2%82%82-storage/",
-   "date": "2026-11-26",
-   "summary": "The Global CCS Institute welcomes the treaty signed by Australia and Singapore in Canberra on 24 November. It sets out how CO₂ captured in Singapore could be shipped to Australia for permanent storage beneath the seabed, and how the two governments would account for emissions along the way. Australia and Singapore must each complete their […] The post Australia and Singapore set terms for cross-border CO₂ storage appeared first on Global CCS Institute .",
-   "id": "d31cacb792"
-  },
-  {
-   "kind": "news",
-   "source": "Teknisk Ukeblad (TU.no)",
-   "title": "Milliardkutt kan få konsekvenser for karbonfangst",
-   "url": "https://www.tu.no/energi/enova-milliardkutt-kan-fa-konsekvenser-for-karbonfangst/7188442",
-   "date": "2026-11-25",
-   "summary": "Fire organisasjoner kommer på banen med et felles pengekrav i innspurten av budsjettforhandlingene.",
-   "id": "e6f8d4811f"
-  },
-  {
-   "kind": "paper",
-   "source": "Int. Journal of Greenhouse Gas Control",
-   "title": "Enhancing DACCS flexibility: Evaluating hardware modifications for cost-effective carbon dioxide removal",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002665?dgcid=rss_sd_all",
-   "date": null,
-   "summary": "Publication date: December 2026 Source: International Journal of Greenhouse Gas Control, Volume 157 Author(s): P. Postweiler, T. Wiederhoeft, D. Rezo, M. Engelpracht, B. Nilges, S. Hoseinpoori, C. Wedler, N. von der Assen",
-   "id": "f10fa91809"
-  },
-  {
-   "kind": "paper",
-   "source": "International journal of greenhouse gas control",
-   "title": "Impact of compositional variability of CO2 mixture on pipeline flow under variable operating and design conditions",
-   "url": "https://doi.org/10.1016/j.ijggc.2026.104836",
-   "doi": "10.1016/j.ijggc.2026.104836",
-   "date": "2026-11-27",
-   "authors": "Luca Xhasana, Gabriele Bicelli, Davide Picchi, Valentina Ciriello, Daniel M. Tartakovsky",
-   "summary": "Large-scale deployment of carbon capture and storage (CCS) technologies involves safe and efficient transport of CO 2 in pressurized pipelines, from industrial facilities to storage sites. Captured CO 2 streams typically contain variable amounts of impurities such as N 2 , O 2 , CH 4 , and H 2 , which can significantly affect thermophysical properties of the CO 2 mixture, altering its phase behavior and pressure and temperature evolution along the pipeline. We investigate the influence of compositional variability of such mixtures on CO 2 transport using Kolmogorov–Arnold networks (KANs). The latter are trained on simulations generated using a one-dimensional Homogeneous Equilibrium Model…",
-   "id": "ab82c9b829"
   }
  ],
  "log": [
-  "Today's list was collected by the Claude routine; topping it up with sources it could not reach.",
-  "Collecting for 2026-11-30 (items since 2026-11-20; first run: False)",
+  "Collecting for 2026-12-07 (items since 2026-11-27; first run: False)",
   "  ✓ feed Global CCS Institute: 12 entries, 1 new & relevant",
-  "  ✓ feed IEAGHG: 12 entries, 2 new & relevant",
-  "  ✓ feed Northern Lights: 10 entries, 0 new & relevant",
-  "  ✓ feed Int. Journal of Greenhouse Gas Control: 48 entries, 0 new & relevant",
-  "  ✓ feed gigaCCS (SINTEF-led research centre): 10 entries, 0 new & relevant",
-  "  ✓ feed CLIMIT: 10 entries, 0 new & relevant",
   "  ✓ feed CCUS Norway: 20 entries, 0 new & relevant",
+  "  ✓ feed Northern Lights: 10 entries, 0 new & relevant",
+  "  ✓ feed gigaCCS (SINTEF-led research centre): 10 entries, 0 new & relevant",
+  "  ✓ feed IEAGHG: 12 entries, 5 new & relevant",
   "  ✓ feed Longship / Langskip (ccsnorway.com): 10 entries, 0 new & relevant",
-  "  ✓ feed Norwegian SciTech News (NTNU/SINTEF): 10 entries, 0 new & relevant",
-  "  ✓ feed Gassnova: 10 entries, 0 new & relevant",
-  "  ✓ feed SINTEF news: 20 entries, 0 new & relevant",
+  "  ✓ feed CLIMIT: 10 entries, 0 new & relevant",
+  "  ✓ feed Int. Journal of Greenhouse Gas Control: 19 entries, 0 new & relevant",
   "  ✓ feed Carbon Management Europe (formerly ZEP): 10 entries, 1 new & relevant",
+  "  ✓ feed Gassnova: 10 entries, 0 new & relevant",
+  "  ✓ feed Norwegian SciTech News (NTNU/SINTEF): 10 entries, 0 new & relevant",
+  "  ✗ feed SINTEF news: HTTP 403",
+  "  ✓ feed EU Innovation Fund / CINEA: 30 entries, 2 new & relevant",
   "  ✓ feed Danish Energy Agency (Energistyrelsen): 25 entries, 0 new & relevant",
-  "  ✓ feed EU Innovation Fund / CINEA: 30 entries, 1 new & relevant",
   "  ✓ feed Clean Air Task Force (CATF): 8 entries, 0 new & relevant",
-  "  ✓ feed NCCS (SINTEF/NTNU research centre): 10 entries, 0 new & relevant",
-  "  ✓ feed Bellona Europa: 10 entries, 0 new & relevant",
-  "  ✓ feed SINTEF blog: 10 entries, 0 new & relevant",
-  "  ✓ feed Bellona: 20 entries, 0 new & relevant",
-  "  ✓ feed Splash247 (shipping): 10 entries, 0 new & relevant",
   "  ✓ feed State of Green (Denmark): 100 entries, 0 new & relevant",
+  "  ✓ feed Bellona: 20 entries, 0 new & relevant",
+  "  ✓ feed SINTEF blog: 10 entries, 0 new & relevant",
   "  ✓ feed ZERO: 10 entries, 0 new & relevant",
   "  ✓ feed Stockholm Exergi: 10 entries, 0 new & relevant",
+  "  ✓ feed Bellona Europa: 10 entries, 0 new & relevant",
+  "  ✓ feed Splash247 (shipping): 10 entries, 0 new & relevant",
   "  ✓ feed E24 energi: 39 entries, 0 new & relevant",
-  "  ✓ feed The Maritime Executive: 65 entries, 0 new & relevant",
-  "  ✓ feed Hellenic Shipping News: 20 entries, 0 new & relevant",
-  "  ✓ feed Teknisk Ukeblad (TU.no): 150 entries, 1 new & relevant",
+  "  ✓ feed Riviera – Carbon Capture & Storage: 20 entries, 0 new & relevant",
   "  ✓ feed Riviera – Ports & Terminals: 30 entries, 0 new & relevant",
-  "  ✓ feed Riviera – Carbon Capture & Storage: 20 entries, 1 new & relevant",
+  "  ✓ feed Teknisk Ukeblad (TU.no): 221 entries, 0 new & relevant",
+  "  ✓ feed Hellenic Shipping News: 20 entries, 0 new & relevant",
   "  ✓ feed gCaptain: 12 entries, 0 new & relevant",
   "  ✓ feed MarineLink: 10 entries, 0 new & relevant",
-  "  ✓ feed Offshore Engineer (OEDigital): 15 entries, 1 new & relevant",
-  "  ✓ feed Baird Maritime: 12 entries, 0 new & relevant",
-  "  ✓ feed Offshore Technology: 10 entries, 0 new & relevant",
+  "  ✓ feed The Maritime Executive: 63 entries, 0 new & relevant",
+  "  ✓ feed Offshore Engineer (OEDigital): 15 entries, 0 new & relevant",
+  "  ✓ feed Baird Maritime: 0 entries, 0 new & relevant",
   "  ✓ feed Seatrade Maritime: 50 entries, 0 new & relevant",
   "  ✓ feed LNG Prime: 10 entries, 0 new & relevant",
-  "  ✓ feed ShippingWatch: 30 entries, 0 new & relevant",
+  "  ✓ feed Offshore Technology: 10 entries, 0 new & relevant",
   "  ✓ feed Pipeline Technology Journal: 10 entries, 0 new & relevant",
+  "  ✓ feed ShippingWatch: 30 entries, 0 new & relevant",
   "  ✓ feed Carbon Pulse (headlines; articles paywalled): 10 entries, 0 new & relevant",
-  "  ✓ feed OGCI: 10 entries, 0 new & relevant",
   "  ✓ feed Gassco: 10 entries, 0 new & relevant",
-  "  ✓ feed Knutsen OAS Shipping: 10 entries, 0 new & relevant",
-  "  ✓ feed IOGP: 10 entries, 0 new & relevant",
-  "  ✓ feed Aker BP: 10 entries, 0 new & relevant",
-  "  ✓ feed Clarksons Research – insights: 10 entries, 0 new & relevant",
-  "  ✓ feed Splash247 – CO2 stories: 10 entries, 2 new & relevant",
   "  ✓ feed Höegh Evi: 12 entries, 0 new & relevant",
+  "  ✓ feed Aker BP: 10 entries, 0 new & relevant",
+  "  ✓ feed Splash247 – CO2 stories: 10 entries, 1 new & relevant",
   "  ✓ feed Splash247 – carbon capture stories: 10 entries, 2 new & relevant",
+  "  ✓ feed OGCI: 10 entries, 0 new & relevant",
+  "  ✓ feed Knutsen OAS Shipping: 10 entries, 0 new & relevant",
   "  ✓ feed IEAGHG – technical reports: 12 entries, 1 new & relevant",
-  "  ✓ feed Energy Transitions Commission: 10 entries, 0 new & relevant",
+  "  ✓ feed IOGP: 10 entries, 0 new & relevant",
   "  ✓ feed CATF – reports & papers: 8 entries, 0 new & relevant",
+  "  ✓ feed Clarksons Research – insights: 10 entries, 0 new & relevant",
+  "  ✓ feed Energy Transitions Commission: 10 entries, 0 new & relevant",
   "  ✗ feed Offshore Energy: HTTP 429",
-  "  ✓ page European Commission – DG CLIMA: 9 news links, 0 new",
+  "  ✓ feed NCCS (SINTEF/NTNU research centre): 10 entries, 0 new & relevant",
   "  ✓ page Porthos CO2 (Netherlands): 3 news links, 0 new",
-  "  ✗ page Aramis CCS (Netherlands): HTTP 403",
-  "  ✓ page Upstream – carbon capture (paywalled): 13 news links, 0 new",
-  "  ✓ page Project Greensand: 44 news links, 0 new",
-  "  ✓ page DK Havenergi – CCS news (Denmark): 8 news links, 1 new",
-  "  ✓ page Port of Rotterdam – news: 10 news links, 0 new",
-  "  ✓ page Equinor: 45 news links, 0 new",
+  "  ✓ page DK Havenergi – CCS news (Denmark): 10 news links, 6 new",
+  "  ✓ page European Commission – DG CLIMA: 11 news links, 3 new",
+  "  ✓ page Equinor: 45 news links, 2 new",
+  "  ✓ page Aramis CCS (Netherlands): 65 news links, 0 new",
   "  ✓ page Wärtsilä – news: 20 news links, 0 new",
-  "  ✓ page DNV – news: 19 news links, 0 new",
-  "  ✓ page Rystad Energy – newsroom: 17 news links, 0 new",
-  "  ✓ page North Sea Transition Authority (UK): 16 news links, 0 new",
-  "  ✓ page IEAGHG – news & insights: 11 news links, 0 new",
-  "  ✓ page Carbon Management Europe – publications: 9 news links, 1 new",
-  "  ✓ page DNV – publications: 5 news links, 0 new",
+  "  ✓ page Port of Rotterdam – news: 10 news links, 0 new",
+  "  ✓ page Project Greensand: 44 news links, 0 new",
+  "  ✓ page Upstream – carbon capture (paywalled): 13 news links, 2 new",
+  "  ✓ page IEAGHG – news & insights: 11 news links, 5 new",
+  "  ✓ page DNV – news: 19 news links, 1 new",
   "  ✓ page NTNU: 10 news links, 0 new",
+  "  ✓ page Rystad Energy – newsroom: 17 news links, 0 new",
+  "  ✓ page North Sea Transition Authority (UK): 16 news links, 1 new",
+  "  ✓ page DNV – publications: 5 news links, 0 new",
+  "  ✓ page Carbon Management Europe – publications: 9 news links, 1 new",
   "  ✓ page Port Esbjerg – news: 5 news links, 0 new",
-  "  ✓ events SINTEF – events and courses: 4 event links, 2 new",
+  "  ✗ page SINTEF – events and courses: HTTP 403",
+  "  ✓ events Carbon Management Europe / ZEP – events: 6 event links, 0 new",
   "  ✓ events IEAGHG – events (GHGT, summer school, workshops): 12 event links, 0 new",
   "  ✓ events gigaCCS – events: 6 event links, 0 new",
-  "  ✓ events Carbon Management Europe / ZEP – events: 9 event links, 0 new",
   "  ✓ events NCCS – events: 6 event links, 0 new",
-  "  ✓ Crossref 'CO2 transport network optimization': 4 relevant",
+  "  ✓ Crossref 'CO2 transport network optimization': 3 relevant",
   "  ✓ Crossref 'CCS supply chain optimization': 0 relevant",
   "  ✓ Crossref 'CO2 shipping': 0 relevant",
   "  ✓ Crossref 'carbon capture transport infrastructure': 0 relevant",
   "  ✓ Crossref 'CO2 pipeline network design': 0 relevant",
   "  ✓ Crossref 'CCS hub cluster': 0 relevant",
-  "  ✓ Crossref 'CO2 intermediate storage terminal': 1 relevant",
-  "  ✓ Crossref 'carbon capture and storage Nordic': 1 relevant",
-  "  ✓ OpenAlex 'CO2 transport network optimization': 0 relevant",
+  "  ✓ Crossref 'CO2 intermediate storage terminal': 2 relevant",
+  "  ✓ Crossref 'carbon capture and storage Nordic': 3 relevant",
+  "  ✓ OpenAlex 'CO2 transport network optimization': 1 relevant",
   "  ✓ OpenAlex 'CCS supply chain optimization': 1 relevant",
-  "  ✓ OpenAlex 'CO2 shipping': 2 relevant",
-  "  ✓ OpenAlex 'carbon capture transport infrastructure': 4 relevant",
-  "  ✓ OpenAlex 'CO2 pipeline network design': 2 relevant",
-  "  ✓ OpenAlex 'CCS hub cluster': 0 relevant",
+  "  ✓ OpenAlex 'CO2 shipping': 4 relevant",
+  "  ✓ OpenAlex 'carbon capture transport infrastructure': 7 relevant",
+  "  ✓ OpenAlex 'CO2 pipeline network design': 1 relevant",
+  "  ✓ OpenAlex 'CCS hub cluster': 3 relevant",
   "  ✓ OpenAlex 'CO2 intermediate storage terminal': 0 relevant",
-  "  ✓ OpenAlex 'carbon capture and storage Nordic': 3 relevant",
-  "  ✓ abstracts found for 1 of 3 papers that lacked one",
-  "Top-up: 5 new candidates added to today's list."
+  "  ✓ OpenAlex 'carbon capture and storage Nordic': 2 relevant",
+  "  ✓ abstracts found for 2 of 5 papers that lacked one"
  ]
 }
