@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "searches_used": 32,
-  "notes": "collector run in sandbox (FRESH, 40 candidates); 8 of 40 candidates kept; 0 items from web search (31 searches found only items older than since=2026-11-27); claude_checks: Energimyndigheten opened (newest 13 Nov), Carbon Herald returned empty page, IEA/Sodir/OIES 403 -> site searches found nothing new; 25 related links",
+  "searches_used": 39,
+  "notes": "TOP-UP: 11 new candidates screened (SINTEF events pages 403, Carbon Pulse 403), 5 kept; no new web searches (step 3 skipped); 18 related links for new items. Morning run: collector run in sandbox (FRESH, 40 candidates); 8 of 40 candidates kept; 0 items from web search (31 searches found only items older than since=2026-11-27); claude_checks: Energimyndigheten opened (newest 13 Nov), Carbon Herald returned empty page, IEA/Sodir/OIES 403 -> site searches found nothing new; 25 related links",
   "items": [
     {
       "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
@@ -330,6 +330,214 @@
           "url": "https://www.bssc.pl/2026/03/01/co2-on-sea-routes-time-for-shipping-and-ports-report/",
           "source": "Baltic Sea Shipping Club (BSSC)",
           "reason": "Ports' role from the onboard-capture side: offloading and handling liquid CO2 from container ships."
+        }
+      ]
+    },
+    {
+      "title_en": null,
+      "paywalled": false,
+      "origin": "candidate",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "title": "Isometric and Bigadan issue EU’s first Bio-CCS certificates",
+      "source": "Project Greensand",
+      "date": "2026-12-07",
+      "url": "https://www.greensandfuture.com/news/isometric-and-bigadan-issue-eus-first-bio-ccs-certificates",
+      "type": "news",
+      "category": "nordic_projects",
+      "summary": "Isometric and Bigadan announced 430 carbon removal certificates for Bio-CCS, described as the first issued in the EU. They were generated at Bigadan's Kalundborg Bioenergy biomethane plant on Zealand, Denmark, which captures biogenic CO₂ and can remove up to 25,000 tonnes a year. The CO₂ is shipped on Carbon Destroyer 1 to the Greensand Future storage site in the Danish North Sea and the certificates were verified under Isometric's Bio-CCS Protocol.",
+      "why_it_matters": "A first full-chain Danish Bio-CCS case (biogas capture → ship → offshore depleted field) with credited removals, useful as a reference chain and revenue model for small dispersed biogenic sources feeding shared shipping routes.",
+      "candidate_id": "084e8ad2f8",
+      "related": [
+        {
+          "title": "Carbon Destroyer 1 marks EU CCS milestone",
+          "url": "https://www.rivieramm.com/news-content-hub/carbon-destroyer-1-marks-eu-ccs-milestone-86150",
+          "source": "Riviera",
+          "reason": "The purpose-built CO₂ carrier that moves the Kalundborg CO₂ from the Esbjerg terminal to the Nini West platform."
+        },
+        {
+          "title": "INEOS opens the first full-scale CO₂ storage site in the EU",
+          "url": "https://www.ineos.com/ineos-opens-the-first-full-scale-co2-storage-site-in-the-eu/",
+          "source": "INEOS",
+          "reason": "The start of commercial operations at Greensand, the storage end of this chain."
+        },
+        {
+          "title": "CRCF Bio-CCS v1.0 — Isometric",
+          "url": "https://registry.isometric.com/protocol/bio-ccs-crcf/1.0",
+          "source": "Isometric",
+          "reason": "Isometric's Bio-CCS protocol written for the EU CRCF, which sets the accounting rules that transport and storage emissions must meet."
+        }
+      ]
+    },
+    {
+      "title_en": null,
+      "paywalled": false,
+      "origin": "candidate",
+      "authors": null,
+      "event_date": "2026-12-15",
+      "also_reported_by": [],
+      "title": "Virtual book launch: “Legal Frameworks for Carbon Capture and Storage (CCS) and Carbon Dioxide Removal (CDR)”",
+      "source": "gigaCCS (SINTEF-led research centre)",
+      "date": "2026-12-07",
+      "url": "https://gigaccs.no/event/webinar/virtual-book-launch-legal-frameworks-for-carbon-capture-and-storage-ccs-and-carbon-dioxide-removal-cdr/",
+      "type": "event",
+      "category": "events",
+      "summary": "The Department for Energy and Resources Law at the University of Oslo, with FME gigaCCS, holds a free online webinar on 15 December 2026 (13:00–14:40 CET, Zoom) to launch a book edited by Prof. Catherine Banet. Talks cover EU CCS policy, regulation of marine CDR, the regulatory model and liability for transboundary geological CO₂ storage sites in European waters, and default and bankruptcy in Norwegian CO₂ storage licences.",
+      "why_it_matters": "Transboundary storage liability and licence default rules shape cross-border chain contracts and risk allocation in Nordic-North Sea network models.",
+      "candidate_id": "0040d6e1c9",
+      "related": [
+        {
+          "title": "The EU legal framework for cross-border CO2 transport and storage in the context of the requirements of the London Protocol",
+          "url": "https://climate.ec.europa.eu/system/files/2022-09/EU-London_Protocol_Analysis_paper_final0930.pdf",
+          "source": "European Commission",
+          "reason": "Commission analysis of how the London Protocol export rules apply to cross-border CO₂ transport and storage in the EU."
+        },
+        {
+          "title": "The carbon voyage – Emissions liability in transporting CO2 by sea for CCS",
+          "url": "https://law.nus.edu.sg/wp-content/uploads/2023/06/CML-WPS-2305.pdf",
+          "source": "NUS Centre for Maritime Law",
+          "reason": "Legal paper on liability gaps in shipping CO₂ across borders, under the London Protocol and HNS Convention."
+        },
+        {
+          "title": "Regulatory Barriers to a European Market for CO2 transport by ship",
+          "url": "https://www.slaughterandmay.com/insights/importedcontent/regulatory-barriers-to-a-european-market-for-co2-transport-by-ship/",
+          "source": "Slaughter and May",
+          "reason": "Law-firm analysis of treaty and EU ETS gaps affecting CO₂ shipping to storage."
+        },
+        {
+          "title": "OGCI publishes new reports on long-term CO₂ storage risk, liability and licence transfer considerations",
+          "url": "https://www.ogci.com/news/ogci-publishes-new-reports-on-long-term-co%E2%82%82-storage-risk-liability-and-licence-transfer-considerations/",
+          "source": "OGCI",
+          "reason": "Industry reports on storage licence transfer and long-term liability, the same issues as the book's Norwegian licence chapter."
+        }
+      ]
+    },
+    {
+      "title_en": null,
+      "paywalled": false,
+      "origin": "candidate",
+      "authors": "Frank Thomas",
+      "event_date": null,
+      "also_reported_by": [],
+      "title": "GHGT-18 Panel 6: The Role of Insurance in Scaling Up CCS",
+      "source": "IEAGHG",
+      "date": "2026-12-07",
+      "url": "https://ieaghg.org/news/ghgt-18-panel-6-the-role-of-insurance-in-scaling-up-ccs/",
+      "type": "news",
+      "category": "policy",
+      "summary": "An IEAGHG write-up of a GHGT-18 panel on how insurance can move CCS projects from technically viable to investable. Using a hypothetical 2 Mt/yr transport and storage project, panellists grouped risks into financial, technical, safety/operational, regulatory and integration (cross-chain) risks, and noted that conventional insurance struggles with long-term liability for stored CO₂. They urged early engagement between developers, regulators and insurers and allocating each risk to the party best able to control it.",
+      "why_it_matters": "Cross-chain and long-term liability risk allocation drives contract structures and risk premia between capture, shipping and storage operators in multi-party networks.",
+      "candidate_id": "dd24c81e53",
+      "related": [
+        {
+          "title": "Insurance for Carbon Capture and Storage – State of the Market",
+          "url": "https://www.globalccsinstitute.com/wp-content/uploads/2025/08/Insurance-for-CCS-Global-CCS-Institute-2.pdf",
+          "source": "Global CCS Institute",
+          "reason": "Review of the CCS insurance market and products for the risks the panel discussed."
+        },
+        {
+          "title": "OGCI publishes new reports on long-term CO₂ storage risk, liability and licence transfer considerations",
+          "url": "https://www.ogci.com/news/ogci-publishes-new-reports-on-long-term-co%E2%82%82-storage-risk-liability-and-licence-transfer-considerations/",
+          "source": "OGCI",
+          "reason": "OGCI's 2026 reports on post-injection risk and licence transfer, the long-term liability issue the panel discussed."
+        },
+        {
+          "title": "Financial Mechanisms for Long-Term CO₂ Storage Liabilities",
+          "url": "https://ieaghg.org/publications/financial-mechanisms-for-long-term-co2-storage-liabilities/",
+          "source": "IEAGHG",
+          "reason": "Earlier IEAGHG report on funding long-term storage liability and transfer to the state."
+        },
+        {
+          "title": "Expediting Sectoral Decarbonisation: Strategic implications for the insurance industry",
+          "url": "https://www.genevaassociation.org/node/20725",
+          "source": "The Geneva Association",
+          "reason": "The insurance industry's view of the new risks in industrial decarbonisation, beyond CCS."
+        }
+      ]
+    },
+    {
+      "title_en": null,
+      "paywalled": false,
+      "origin": "candidate",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [
+        {
+          "source": "Carbon Pulse",
+          "url": "https://carbon-pulse.com/579064/"
+        }
+      ],
+      "title": "Article 23 progress reports under scrutiny: Obligated entities indicate strong growth in the storage project pipeline, despite uneven commitment",
+      "source": "Clean Air Task Force (CATF)",
+      "date": "2026-12-07",
+      "url": "https://www.catf.us/2026/12/article-23-progress-reports-under-scrutiny/",
+      "type": "news",
+      "category": "policy",
+      "summary": "A CATF briefing (Article 23 Watch) analyses the first progress reports of all 44 oil and gas producers obligated under Article 23 of the Net-Zero Industry Act. It identifies 31 CO₂ storage projects in ten Member States, with about 33 Mt/yr of reported capacity that could count toward the EU's 50 Mt/yr injection target for 2030, roughly two-thirds of it. Attribution of capacity to individual entities is often unclear, and many tie storage delivery to the wider CO₂ value chain.",
+      "why_it_matters": "Updated EU storage-supply figures (sites, countries, capacity) are direct inputs for sizing sink capacity and competition for Nordic shipping routes in 2030 network scenarios.",
+      "candidate_id": "43deea7cc2",
+      "related": [
+        {
+          "title": "The EU's 2030 carbon storage target",
+          "url": "https://climate.ec.europa.eu/eu-action/industrial-carbon-management/eus-2030-carbon-storage-target_en",
+          "source": "European Commission",
+          "reason": "The Commission's page on the 50 Mt/yr target and the annual reporting duty these progress reports come from."
+        },
+        {
+          "title": "Annual Report: The first year of Article 23",
+          "url": "https://www.catf.us/2026/03/annual-report-the-first-year-of-article-23/",
+          "source": "Clean Air Task Force",
+          "reason": "Earlier Article 23 Watch assessment, a baseline for comparing the new figures."
+        },
+        {
+          "title": "CO2 injection capacity obligations under the Net-Zero Industry Act and oil and gas production in the EU",
+          "url": "https://www.ibanet.org/co2-injection-capacity-obligations-net-zer0-industry-act",
+          "source": "International Bar Association",
+          "reason": "Legal analysis arguing the obligation may be unworkable until the wider value chain is coordinated."
+        },
+        {
+          "title": "Policy vs. Practicality: assessing the feasibility of meeting NZIA Article 23",
+          "url": "https://www.woodmac.com/ja/news/opinion/policy-vs-practicality-assessing-the-feasibility-of-meeting-nzia-article-23/",
+          "source": "Wood Mackenzie",
+          "reason": "A 2025 consultancy estimate of the pipeline gap against the 2030 target, for comparison."
+        }
+      ]
+    },
+    {
+      "title_en": null,
+      "paywalled": true,
+      "origin": "candidate",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "title": "Cheaper bioCCS will dominate EU’s carbon removal buying up to 2040 -study",
+      "source": "Carbon Pulse",
+      "date": "2026-12-07",
+      "url": "https://carbon-pulse.com/579000/",
+      "type": "news",
+      "category": "policy",
+      "summary": "Carbon Pulse reports on a new study finding that bioenergy with CCS is likely to be the largest source of permanent carbon removals under the EU ETS up to 2040, with upgrading of biomethane production facilities the cheapest technology. The article is paywalled; only the headline and teaser could be checked.",
+      "why_it_matters": "If ETS removal demand favours biomethane BioCCS, many small, dispersed CO₂ sources will need aggregation, which affects truck/rail/ship collection and hub design in Nordic networks.",
+      "candidate_id": "d68bbdb458",
+      "related": [
+        {
+          "title": "EU Emissions Trading System: Domestic Permanent Carbon Removals",
+          "url": "https://www.catf.us/resource/eu-emissions-trading-system-domestic-permanent-carbon-removals",
+          "source": "Clean Air Task Force",
+          "reason": "CATF on the Commission's proposal to procure 250 Mt of permanent removals for the ETS by 2040."
+        },
+        {
+          "title": "How the EU can utilize its carbon market to scale up carbon dioxide removal",
+          "url": "https://publications.pik-potsdam.de/pubman/item/item_34291_1/component/file_34292/1-s2.0-S2542435126000796-main.pdf",
+          "source": "PIK / Joule",
+          "reason": "Modelling study finding ETS integration could drive 68–86 Mt/yr of removals by 2050."
+        },
+        {
+          "title": "Incitament och bokföring av permanenta upptag i EU:s klimatpolitik till 2040",
+          "url": "https://www.naturvardsverket.se/4921a4/contentassets/82ba32d8069a4e619c123f587c0aa197/analys-av-incitament-och-bokforing-av-permanenta-upptag-i-eu-till-2040.pdf",
+          "source": "Naturvårdsverket",
+          "reason": "Swedish EPA analysis (in Swedish) of incentives and accounting for permanent removals in EU policy to 2040."
         }
       ]
     }
