@@ -1,0 +1,73 @@
+# When any of the other workflows fails, open a GitHub issue labelled "auto-repair" with the
+# end of the failure log. Opening that issue starts the Claude repair routine
+# ("CCS research monitor – auto-repair"), which follows REPAIR.md: it fixes the cause, re-runs
+# what failed, checks that it passes and closes the issue. The routine also sweeps once a day.
+name: 4 · Auto-repair
+
+on:
+  workflow_run:
+    workflows: ["1 · Collect candidates", "2 · Verify & publish", "3 · Check this week's run"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Open a TEST issue to check that the repair routine starts (nothing is broken)"
+        type: boolean
+        default: true
+
+permissions:
+  actions: read
+  issues: write
+  contents: read
+
+jobs:
+  open-issue:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Open an auto-repair issue
+        run: |
+          gh label create auto-repair --color B60205 --description "Opened automatically; the Claude repair routine fixes it" --force >/dev/null
+
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TITLE="TEST: auto-repair check $(date -u +%F' '%H:%M) UTC"
+            printf '%s\n' "This is a TEST issue: nothing is broken." "" \
+              "Repair routine: confirm that you were started, add a line to REPAIR_LOG.md saying the test worked, push it with a commit message ending in 'Fixes #<this issue number>', and send a PushNotification saying the auto-repair test worked." > body.md
+          else
+            NAME="${{ github.event.workflow_run.name }}"
+            RUN_ID="${{ github.event.workflow_run.id }}"
+            # Brakes against a repair loop: at most 6 issues a day, and one open issue per workflow.
+            TODAY=$(date -u +%F)
+            OPENED_TODAY=$(gh issue list --label auto-repair --state all --search "created:>=$TODAY" --json number --jq length)
+            if [ "$OPENED_TODAY" -ge 6 ]; then
+              echo "::error::Already 6 auto-repair issues today; not opening more. The daily repair sweep will handle it."
+              exit 1
+            fi
+            EXISTING=$(gh issue list --label auto-repair --state open --search "in:title \"$NAME\"" --json number --jq '.[0].number // empty')
+            gh run view "$RUN_ID" --log-failed 2>/dev/null | sed 's/\x1b\[[0-9;]*m//g' | grep -v -E 'git config|safe.directory|extraheader|includeif|credentials|Temporarily overriding HOME' | tail -n 120 | cut -c1-400 > log.txt || true
+            {
+              echo "**Failed workflow:** $NAME"
+              echo "**Run:** ${{ github.event.workflow_run.html_url }} (id $RUN_ID)"
+              echo "**Commit:** ${{ github.event.workflow_run.head_sha }} — ${{ github.event.workflow_run.display_title }}"
+              echo "**Started:** ${{ github.event.workflow_run.run_started_at }}"
+              echo
+              echo "End of the failure log:"
+              echo '```'
+              cat log.txt
+              echo '```'
+              echo
+              echo "Repair routine: follow REPAIR.md."
+            } > body.md
+            if [ -n "$EXISTING" ]; then
+              # A comment does not start the routine again; the open issue is already being repaired
+              # (or the daily sweep will pick it up).
+              gh issue comment "$EXISTING" --body-file body.md
+              echo "Added the new failure to open issue #$EXISTING"
+              exit 0
+            fi
+            TITLE="Auto-repair: $NAME failed ($(date -u +%F))"
+          fi
+          gh issue create --title "$TITLE" --label auto-repair --body-file body.md
