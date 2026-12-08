@@ -152,7 +152,8 @@ feeds:
   - {name: "Bellona Europa", url: "https://eu.bellona.org/feed/", filter: true}
   - {name: "Clean Air Task Force (CATF)", url: "https://www.catf.us/feed/", filter: true}
   - {name: "ZERO", url: "https://zero.no/feed/", filter: true}
-  - {name: "Offshore Energy", url: "https://www.offshore-energy.biz/feed/", filter: true}
+  # Offshore Energy (offshore-energy.biz) is no longer a feed: since Dec 2026 its site sits behind a
+  # "Vercel Security Checkpoint" that answers every robot with HTTP 429. Claude checks it instead (claude_checks).
   - {name: "Splash247 (shipping)", url: "https://splash247.com/feed/", filter: true}
   # Splash's main feed only lists its last 10 posts (it publishes more per day), so CO2 stories
   # scroll off before the daily run. Its search feeds list the latest posts on a topic instead.
@@ -239,6 +240,7 @@ claude_checks:
   - {name: "Swedish Energy Agency – news", url: "https://www.energimyndigheten.se/en/news/"}
   - {name: "Carbon Herald", url: "https://carbonherald.com/"}
   - {name: "Oxford Institute for Energy Studies – publications (blocks GitHub)", url: "https://www.oxfordenergy.org/publications/"}
+  - {name: "Offshore Energy (blocks all robots: use a site:offshore-energy.biz search)", url: "https://www.offshore-energy.biz/"}
 
 # Topics Claude web-searches each week (limited by max_web_searches)
 search_topics:
