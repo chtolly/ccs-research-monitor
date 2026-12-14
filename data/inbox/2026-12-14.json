@@ -1,321 +1,426 @@
 {
- "date": "2026-12-14",
- "searches_used": 40,
- "notes": "collector run in sandbox (FRESH, 39 candidates, since 2026-12-04); 8 of 39 kept (3 others were already sent to review on 2026-12-07); 0 items from web search (40 searches; nothing new dated since 2026-12-04 beyond candidates); claude_checks: Energimyndigheten (newest 13 Nov) and Carbon Herald (no Nordic/transport items) opened; IEA, Sodir, OIES 403 -> site searches found nothing new; offshore-energy.biz site search found nothing new; 4 related searches; 26 related links",
- "items": [
-  {
-   "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
-   "title_en": null,
-   "source": "Hellenic Shipping News",
-   "date": "2026-12-13",
-   "url": "https://www.hellenicshippingnews.com/from-validation-to-scale-advancing-low-pressure-co%e2%82%82-shipping-for-the-next-generation-of-ccs/",
-   "type": "news",
-   "paywalled": false,
-   "category": "ships_ports",
-   "summary": "Republication of a DNV expert story (first posted on dnv.com on 1 December 2026) on a low-pressure liquid CO2 carrier design by Shell and Brevik Engineering that received DNV Approval in Principle in March 2025: 74,000 cbm in 15 cylindrical tanks at about −50°C and 6–8 barg. DNV says the CETO joint industry project found no fundamental technical barriers at study level, with cargo-handling tests at DNV Spadeadam, and that lower pressure allows larger tanks and lower unit transport costs over long distances.",
-   "why_it_matters": "Large low-pressure carriers change the cost-per-tonne curve for long-haul CO2 shipping, which feeds vessel sizing, terminal tank design and ship-vs-pipeline breakpoints in network models.",
-   "origin": "candidate",
-   "candidate_id": "be209a9cef",
-   "authors": null,
-   "event_date": null,
-   "also_reported_by": [
+  "date": "2026-12-14",
+  "searches_used": 40,
+  "notes": "collector run in sandbox (FRESH, 39 candidates, since 2026-12-04); 8 of 39 kept (3 others were already sent to review on 2026-12-07); 0 items from web search (40 searches; nothing new dated since 2026-12-04 beyond candidates); claude_checks: Energimyndigheten (newest 13 Nov) and Carbon Herald (no Nordic/transport items) opened; IEA, Sodir, OIES 403 -> site searches found nothing new; offshore-energy.biz site search found nothing new; 4 related searches; 26 related links | TOP-UP 2026-12-14 evening: 10 new candidates screened, 3 kept (CME double-burden letter, Carbon Pulse EU CO2 infrastructure delay, Ozona pipeline acquisition); DK ETS and Greenpeace/Equinor pages showed no CCS content; Cowi item pre-dates since; solid-looping event, onboard capture AiP, Pathways interview and legacy-well paper out of scope; 4 related searches; 8 related links",
+  "items": [
     {
-     "source": "DNV",
-     "url": "https://www.dnv.com/expert-story/maritime-impact/scaling-co2-shipping-through-low-pressure-innovation/"
+      "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
+      "title_en": null,
+      "source": "Hellenic Shipping News",
+      "date": "2026-12-13",
+      "url": "https://www.hellenicshippingnews.com/from-validation-to-scale-advancing-low-pressure-co%e2%82%82-shipping-for-the-next-generation-of-ccs/",
+      "type": "news",
+      "paywalled": false,
+      "category": "ships_ports",
+      "summary": "Republication of a DNV expert story (first posted on dnv.com on 1 December 2026) on a low-pressure liquid CO2 carrier design by Shell and Brevik Engineering that received DNV Approval in Principle in March 2025: 74,000 cbm in 15 cylindrical tanks at about −50°C and 6–8 barg. DNV says the CETO joint industry project found no fundamental technical barriers at study level, with cargo-handling tests at DNV Spadeadam, and that lower pressure allows larger tanks and lower unit transport costs over long distances.",
+      "why_it_matters": "Large low-pressure carriers change the cost-per-tonne curve for long-haul CO2 shipping, which feeds vessel sizing, terminal tank design and ship-vs-pipeline breakpoints in network models.",
+      "origin": "candidate",
+      "candidate_id": "be209a9cef",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [
+        {
+          "source": "DNV",
+          "url": "https://www.dnv.com/expert-story/maritime-impact/scaling-co2-shipping-through-low-pressure-innovation/"
+        }
+      ],
+      "related": [
+        {
+          "title": "What we know about CO2 shipping AiPs",
+          "url": "https://www.rivieramm.com/news-content-hub/what-we-know-about-co2-shipping-aips-88024",
+          "source": "Riviera Maritime Media",
+          "reason": "Overview of class approvals in principle for CO2 carrier and floating storage designs, placing the Shell/Brevik low-pressure AiP among competing concepts."
+        },
+        {
+          "title": "Time to decompress with new tank type",
+          "url": "https://www.lr.org/en/knowledge/insights-articles/time-to-decompress/",
+          "source": "Lloyd's Register",
+          "reason": "A different class society's view of low-pressure LCO2 carriers (22,000 cbm, ~8 bar), useful for comparing tank concepts and sizes."
+        },
+        {
+          "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
+          "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
+          "source": "IEAGHG",
+          "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
+        },
+        {
+          "title": "Svitzer targets CO2 shipping with ATBs",
+          "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
+          "source": "Riviera Maritime Media",
+          "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
+        }
+      ]
+    },
+    {
+      "title": "CCS a priority in Norway’s new energy research strategy",
+      "title_en": null,
+      "source": "gigaCCS (SINTEF-led research centre)",
+      "date": "2026-12-09",
+      "url": "https://gigaccs.no/news/ccs-a-priority-in-norways-new-energy-research-strategy/",
+      "type": "news",
+      "paywalled": false,
+      "category": "research",
+      "summary": "Energi2050, the national strategy body for energy research under the Ministry of Energy, presented Norway's first energy research strategy covering the whole energy field to Energy Minister Terje Aasland on 1 December 2026. CCS is one of ten priority areas, with CO2 management among seven technology areas, and the strategy recommends a predictable multi-year increase in energy research funding.",
+      "why_it_matters": "Sets the direction of Norwegian public research funding for CO2 management, including transport and storage, for the coming years: relevant for SINTEF/NTNU project calls and partners.",
+      "origin": "candidate",
+      "candidate_id": "4e9e0f50ea",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "49 millioner kroner til CO2-fangst og -lagring",
+          "url": "https://www.forskningsradet.no/nyheter/2025/49-millioner-kroner-til-co2-fangst-og--lagring/",
+          "source": "Research Council of Norway",
+          "reason": "Recent Research Council funding for five CO2 handling projects: the kind of portfolio the new Energi2050 priorities will steer."
+        },
+        {
+          "title": "The entire CCS value chain must be considered as one system",
+          "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+          "source": "CCS Norway (Gassnova)",
+          "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
+        },
+        {
+          "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
+          "url": "https://npf.no/konferansen/ccs-2026/",
+          "source": "Norsk Petroleumsforening",
+          "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
+        }
+      ]
+    },
+    {
+      "title": "TCCS-14",
+      "title_en": null,
+      "source": "gigaCCS (SINTEF-led research centre)",
+      "date": "2026-12-06",
+      "url": "https://gigaccs.no/event/tccs-14/",
+      "type": "event",
+      "paywalled": false,
+      "category": "events",
+      "summary": "The 14th Trondheim CCS Conference (TCCS-14), organised by gigaCCS, SINTEF and NTNU, takes place 7–10 June 2027 at NTNU Gløshaugen, Trondheim. The conference site (tccs.no) invites abstracts from across the CCS value chain; the abstract portal opens 1 January 2027 and registration is not yet open.",
+      "why_it_matters": "The main Nordic research conference on CCS, including CO2 transport and value-chain work: a natural venue for presenting supply-chain and network-optimisation results.",
+      "origin": "candidate",
+      "candidate_id": "c3ca3dfd29",
+      "authors": null,
+      "event_date": "2027-06-07",
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
+          "url": "https://npf.no/konferansen/ccs-2026/",
+          "source": "Norsk Petroleumsforening",
+          "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
+        },
+        {
+          "title": "Summer School 2027",
+          "url": "https://offshore.dtu.dk/about/events/summer-school",
+          "source": "DTU Offshore",
+          "reason": "Another 2027 Nordic training event on subsurface storage (7–10 Sept 2027, Lyngby)."
+        },
+        {
+          "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
+          "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
+          "source": "IEAGHG",
+          "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
+        }
+      ]
+    },
+    {
+      "title": "CO2 Conditioning Technologies: Strategies & Cost Consideration for Commercial Deployment",
+      "title_en": null,
+      "source": "IEAGHG",
+      "date": "2026-12-14",
+      "url": "https://ieaghg.org/events/co2-conditioning-technologies-strategies/",
+      "type": "event",
+      "paywalled": false,
+      "category": "events",
+      "summary": "Free IEAGHG webinar on 21 January 2027 (15:00–16:00) presenting an IEAGHG study carried out by Wood on conditioning CO2 to meet quality specifications for transport, storage and utilisation. It covers impurity sources, how impurity loads affect conditioning costs, infrastructure and materials, and four industry examples (CHP, steel blast furnace, oxy-fuel power, bioethanol).",
+      "why_it_matters": "Conditioning cost per source type is a missing parameter in many CO2 network models; spec mismatches between shippers and terminals also shape hub design.",
+      "origin": "candidate",
+      "candidate_id": "a1759284f9",
+      "authors": null,
+      "event_date": "2027-01-21",
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Northern Lights and DNV collaborate to update the CO₂ Quality specifications for carbon transport and storage",
+          "url": "https://www.dnv.com/article/northern-lights-and-dnv-collaborate-to-update-the-co2-quality-specifications-for-carbon-transport-and-storage/",
+          "source": "DNV",
+          "reason": "The Northern Lights CO2 quality spec that sets the conditioning target for Nordic shippers."
+        },
+        {
+          "title": "CO2 pipelines",
+          "url": "https://www.dnv.com/focus-areas/ccs/carbon-pipelines/",
+          "source": "DNV",
+          "reason": "DNV overview of CO2 pipeline design and operation that lists impurity control as a core challenge."
+        },
+        {
+          "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+          "url": "https://catf.us/resource/building-future-proof-co2-transport-infrastructure-europe",
+          "source": "Clean Air Task Force",
+          "reason": "Policy brief on regulation, funding, cross-chain risk and CO2 purity standards for a European CO2 transport network."
+        }
+      ]
+    },
+    {
+      "title": "Introduction to fit-for-purpose CO₂ storage reservoir modelling",
+      "title_en": null,
+      "source": "Carbon Management Europe",
+      "date": "2026-12-14",
+      "url": "https://carbonmanagementeurope.org/event/co2-storage-reservoir-modelling-webinar/",
+      "type": "event",
+      "paywalled": false,
+      "category": "events",
+      "summary": "Online webinar on 20 January 2027 (13:00–14:30 UTC) organised by Carbon Management Europe with TNO and SCCS, supported by IEAGHG. Speakers from TNO, SCCS and Carbon Management Europe cover reservoir simulation for capacity, injectivity and pressure build-up, fit-for-purpose model design, and building confidence through uncertainty analysis and history matching.",
+      "why_it_matters": "Storage capacity and injectivity estimates are key sink-side inputs (and uncertainties) in source–sink network optimisation.",
+      "origin": "candidate",
+      "candidate_id": "6827449974",
+      "authors": null,
+      "event_date": "2027-01-20",
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
+          "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
+          "source": "IEAGHG",
+          "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
+        },
+        {
+          "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
+          "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
+          "source": "Geological Survey of Sweden (SGU)",
+          "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
+        },
+        {
+          "title": "Unlocking Europe’s CO2 Storage Potential",
+          "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
+          "source": "Clean Air Task Force",
+          "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
+        }
+      ]
+    },
+    {
+      "title": "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
+      "title_en": null,
+      "source": "Journal of Cleaner Production",
+      "date": "2026-12-08",
+      "url": "https://doi.org/10.1016/j.jclepro.2026.150168",
+      "type": "paper",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "The study builds a disaggregated life-cycle cost model of the full CO2 shipping chain for the Solent cluster (5.41 Mt CO2/yr) shipping 624 km to Humber storage, sizing the fleet at four 32,000 m3 or ten 7,500 m3 carriers. Transport-and-liquefaction chain cost (excluding capture) is £50.1/t CO2 with 32,000 m3 ships and £59.6/t with 7,500 m3 ships, of which shipping alone is £23.6 and £36.6/t; the paper also analyses phased deployment and the crossover volume against pipelines.",
+      "why_it_matters": "Gives explicit cost figures and ship-vs-pipeline crossover volumes that can be used to calibrate mode-choice and fleet-sizing in Nordic CCS network models.",
+      "origin": "candidate",
+      "candidate_id": "9c0f32d919",
+      "authors": "Seyedvahid Vakili, Lindsay-Marie Armstrong, Damon A.H. Teagle, Lewis A.D. Waller, Stephen Turnock",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
+          "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
+          "source": "IEAGHG",
+          "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
+        },
+        {
+          "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
+          "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
+          "source": "ECMI",
+          "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
+        },
+        {
+          "title": "Potential for cost reductions in the CCS value chain (Free Download)",
+          "url": "https://ccsnorway.com/cost-reductions-in-the-ccs-value-chain",
+          "source": "CCS Norway (Gassnova)",
+          "reason": "Gassnova report on where costs can be cut across the CCS chain, drawing on Longship experience."
+        },
+        {
+          "title": "Svitzer targets CO2 shipping with ATBs",
+          "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
+          "source": "Riviera Maritime Media",
+          "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
+        }
+      ]
+    },
+    {
+      "title": "A source–sink matching scheme for onshore carbon capture and offshore storage in Fujian, China",
+      "title_en": null,
+      "source": "International Journal of Greenhouse Gas Control",
+      "date": "2026-12-09",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002707?dgcid=rss_sd_all",
+      "type": "paper",
+      "paywalled": false,
+      "category": "research",
+      "summary": "Paper in International Journal of Greenhouse Gas Control (Volume 158, January 2027 issue) that, as the title indicates, develops a source–sink matching scheme linking onshore capture sites with offshore storage in Fujian province, China. The abstract is not yet available to this run (the publisher page could not be opened); Crossref registered the article (DOI 10.1016/j.ijggc.2026.104838) on 9 December 2026.",
+      "why_it_matters": "Source–sink matching for onshore emitters and offshore sinks is the same network-design problem facing Nordic-Baltic emitters relying on North Sea storage.",
+      "origin": "candidate",
+      "candidate_id": "1a0ddd5043",
+      "authors": "Jianghui Li, Hengnian Dong, Yanni Hou, Fengling Yu, Ziming Wang, Zhi Li",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Unlocking Europe’s CO2 Storage Potential",
+          "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
+          "source": "Clean Air Task Force",
+          "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
+        },
+        {
+          "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
+          "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
+          "source": "Geological Survey of Sweden (SGU)",
+          "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
+        },
+        {
+          "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
+          "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
+          "source": "ECMI",
+          "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
+        }
+      ]
+    },
+    {
+      "title": "Application of Shapley value and risk-sharing contracts to coordinate a sustainable supply chain implementing carbon capture and utilisation",
+      "title_en": null,
+      "source": "Cleaner Logistics and Supply Chain",
+      "date": "2026-12-08",
+      "url": "https://doi.org/10.1016/j.clscn.2026.100388",
+      "type": "paper",
+      "paywalled": false,
+      "category": "research",
+      "summary": "Motivated by a real-world case, the authors study a multi-echelon supply chain of four independent companies producing a low-carbon product using carbon capture and utilisation. They propose coordination mechanisms for two decision phases: investment, using the Shapley value for fair allocation, and operations, using risk-sharing contracts, to improve economic and environmental performance.",
+      "why_it_matters": "Shapley-based cost allocation and risk-sharing contracts are directly transferable to multi-actor CCS chains (emitter, shipper, terminal, storage) where cross-chain risk stalls investment.",
+      "origin": "candidate",
+      "candidate_id": "c2186f9f04",
+      "authors": "Venugopal Ramadasu, Lena Silbermayr, Gerald Reiner",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Connecting Europe through hydrogen: Cost allocation analysis of cross-border pipeline coalitions under varying subsidy policies",
+          "url": "https://unipub.lib.uni-corvinus.hu/13092/",
+          "source": "Energy Policy (Corvinus University repository)",
+          "reason": "Same cooperative game-theory toolbox applied to shared cross-border hydrogen pipelines, testing how subsidy design affects coalition stability."
+        },
+        {
+          "title": "Who carries the risk in Europe’s CCS value chain: DECARBON 2027",
+          "url": "https://www.offshore-technology.com/features/who-carries-the-risk-in-europes-ccs-value-chain-decarbon-2027/",
+          "source": "Offshore Technology",
+          "reason": "Feature on cross-chain risk in European CCS (emitters, pipelines and storage waiting on each other), the coordination problem risk-sharing contracts address."
+        },
+        {
+          "title": "The entire CCS value chain must be considered as one system",
+          "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+          "source": "CCS Norway (Gassnova)",
+          "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
+        }
+      ]
+    },
+    {
+      "title": "Joint letter calling for action on the double burden risk in the CCS value chain",
+      "title_en": null,
+      "source": "Carbon Management Europe",
+      "date": "2026-12-08",
+      "url": "https://carbonmanagementeurope.org/publication/joint-letter-double-burden-risk-ccs/",
+      "type": "report",
+      "paywalled": false,
+      "category": "policy",
+      "summary": "Carbon Management Europe and nine other organisations wrote to EU co-legislators during the EU ETS Directive revision about the 'double burden' risk in the CCS value chain. The letter calls for a European Guarantee Mechanism under the proposed Industrial Decarbonisation Bank to compensate eligible emitters for ETS allowances they must surrender when extraordinary interruptions in CO2 transport or storage prevent permanent storage. The signatories say this would improve the bankability of capture, transport and storage investments.",
+      "why_it_matters": "Who bears ETS costs when a ship, terminal or store is down shapes contract design and the value of redundancy (buffer storage, back-up routes) in CCS chain optimisation.",
+      "origin": "candidate",
+      "candidate_id": "f8edd4cdfd",
+      "authors": "Carbon Management Europe and nine other organisations",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "The double burden: How the ETS revision can address cross-chain risks for carbon capture and storage",
+          "url": "https://www.catf.us/2026/09/the-double-burden-how-the-ets-revision-can-address-cross-chain-risks-for-ccs/",
+          "source": "Clean Air Task Force",
+          "reason": "Explains the same cross-chain ETS liability problem and the state-backed fund idea in more detail."
+        },
+        {
+          "title": "The Industrial Decarbonisation Bank: Recommendations for the EU ETS revision",
+          "url": "https://www.catf.us/resource/ets-industrial-decarbonisation-bank-factsheet/",
+          "source": "Clean Air Task Force",
+          "reason": "Recommendations on the Industrial Decarbonisation Bank, the vehicle the letter proposes for the guarantee mechanism."
+        }
+      ]
+    },
+    {
+      "title": "EU CO2 infrastructure package kicked further into the long grass",
+      "title_en": null,
+      "source": "Carbon Pulse",
+      "date": "2026-12-14",
+      "url": "https://carbon-pulse.com/581493/",
+      "type": "news",
+      "paywalled": true,
+      "category": "policy",
+      "summary": "Carbon Pulse reports that the European Commission's long-anticipated proposal on cross-border CO2 transport may be delayed beyond Q1 2027. Even if it is not, member states are unlikely to engage with it before the second half of 2027. The full article is paywalled; this summary is based on the public teaser only.",
+      "why_it_matters": "A later EU framework for third-party access and cross-border CO2 transport prolongs regulatory uncertainty for Nordic shipping and pipeline network plans that depend on cross-border flows.",
+      "origin": "candidate",
+      "candidate_id": "29fcfe6f93",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Commission launches public consultation on CO2 markets and infrastructure",
+          "url": "https://energy.ec.europa.eu/news/commission-launches-public-consultation-co2-markets-and-infrastructure-2025-10-06_en",
+          "source": "European Commission",
+          "reason": "The 2025 consultation that started the CO2 markets and infrastructure initiative now reported as delayed."
+        },
+        {
+          "title": "Recommendations for the CO₂ markets and transportation infrastructure: Response to the European Commission's questionnaire",
+          "url": "https://carbonmanagementeurope.org/publication/recommendations-co2-markets-transportation-infrastructure",
+          "source": "Carbon Management Europe",
+          "reason": "Industry's asks for the delayed package: third-party access, light-touch rules for CO2 pipelines and storage."
+        },
+        {
+          "title": "CO2 Market and Infrastructure Framework",
+          "url": "https://tracker.carbongap.org/policy/co2-market-and-infrastructure-framework/",
+          "source": "Carbon Gap",
+          "reason": "Policy tracker for the planned framework, arguing the network should also serve carbon removal."
+        }
+      ]
+    },
+    {
+      "title": "Ozona CCS to Anchor Permian Platform with Acquisition of 181-mile CO2 Pipeline System",
+      "title_en": null,
+      "source": "Pipeline Technology Journal",
+      "date": "2026-12-14",
+      "url": "https://www.pipeline-journal.net/news/ozona-ccs-anchor-permian-platform-acquisition-181-mile-co2-pipeline-system",
+      "type": "news",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "Ozona CCS has agreed to buy the Trinity CO2 Pipeline System, about 181 miles of existing CO2 pipeline in West Texas and New Mexico (the 101-mile West Texas, 54-mile Llano and 27-mile Wellman pipelines), subject to approvals and closing conditions. Ozona plans to add gathering lines, compression, laterals and interconnections, linking CO2 sources to enhanced oil recovery and permanent storage, and says reusing the network reduces the need for new construction and permitting risk. Its initial project targets about 1 Mt CO2 per year, with FID targeted for Q1 2027.",
+      "why_it_matters": "A real-world case of building a CO2 network around acquired existing pipe rather than new build, relevant to reuse-versus-new-build choices in network design models.",
+      "origin": "candidate",
+      "candidate_id": "60aacaff2f",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Repurposing existing pipelines for CO2 transport: A techno-economic decision framework",
+          "url": "https://www.pgjonline.com/magazine/2026/november-2026-vol-253-no-11/features/repurposing-existing-pipelines-for-co2-transport-a-techno-economic-decision-framework",
+          "source": "Pipeline & Gas Journal",
+          "reason": "DNV framework for deciding when reusing an existing line beats a new build, the same trade-off Ozona cites."
+        },
+        {
+          "title": "NSTA reports find offshore pipeline reuse could support UK carbon storage projects",
+          "url": "https://www.offshore-mag.com/energy-transition/news/55394792/north-sea-transition-authority-nsta-nsta-reports-find-offshore-pipeline-reuse-could-support-uk-carbon-storage-projects",
+          "source": "Offshore Magazine",
+          "reason": "North Sea view on pipeline reuse for CO2: feasible and cheaper than new build, subject to asset condition."
+        },
+        {
+          "title": "Pipelines May Find New Life Moving Carbon Dioxide",
+          "url": "https://jpt.spe.org/pipelines-may-find-new-life-moving-carbon-dioxide",
+          "source": "Journal of Petroleum Technology",
+          "reason": "European DNV/Carbon Limits screening of oil and gas pipelines that could be reused for CO2."
+        }
+      ]
     }
-   ],
-   "related": [
-    {
-     "title": "What we know about CO2 shipping AiPs",
-     "url": "https://www.rivieramm.com/news-content-hub/what-we-know-about-co2-shipping-aips-88024",
-     "source": "Riviera Maritime Media",
-     "reason": "Overview of class approvals in principle for CO2 carrier and floating storage designs, placing the Shell/Brevik low-pressure AiP among competing concepts."
-    },
-    {
-     "title": "Time to decompress with new tank type",
-     "url": "https://www.lr.org/en/knowledge/insights-articles/time-to-decompress/",
-     "source": "Lloyd's Register",
-     "reason": "A different class society's view of low-pressure LCO2 carriers (22,000 cbm, ~8 bar), useful for comparing tank concepts and sizes."
-    },
-    {
-     "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
-     "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
-     "source": "IEAGHG",
-     "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
-    },
-    {
-     "title": "Svitzer targets CO2 shipping with ATBs",
-     "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
-     "source": "Riviera Maritime Media",
-     "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
-    }
-   ]
-  },
-  {
-   "title": "CCS a priority in Norway’s new energy research strategy",
-   "title_en": null,
-   "source": "gigaCCS (SINTEF-led research centre)",
-   "date": "2026-12-09",
-   "url": "https://gigaccs.no/news/ccs-a-priority-in-norways-new-energy-research-strategy/",
-   "type": "news",
-   "paywalled": false,
-   "category": "research",
-   "summary": "Energi2050, the national strategy body for energy research under the Ministry of Energy, presented Norway's first energy research strategy covering the whole energy field to Energy Minister Terje Aasland on 1 December 2026. CCS is one of ten priority areas, with CO2 management among seven technology areas, and the strategy recommends a predictable multi-year increase in energy research funding.",
-   "why_it_matters": "Sets the direction of Norwegian public research funding for CO2 management, including transport and storage, for the coming years: relevant for SINTEF/NTNU project calls and partners.",
-   "origin": "candidate",
-   "candidate_id": "4e9e0f50ea",
-   "authors": null,
-   "event_date": null,
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "49 millioner kroner til CO2-fangst og -lagring",
-     "url": "https://www.forskningsradet.no/nyheter/2025/49-millioner-kroner-til-co2-fangst-og--lagring/",
-     "source": "Research Council of Norway",
-     "reason": "Recent Research Council funding for five CO2 handling projects: the kind of portfolio the new Energi2050 priorities will steer."
-    },
-    {
-     "title": "The entire CCS value chain must be considered as one system",
-     "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
-     "source": "CCS Norway (Gassnova)",
-     "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
-    },
-    {
-     "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
-     "url": "https://npf.no/konferansen/ccs-2026/",
-     "source": "Norsk Petroleumsforening",
-     "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
-    }
-   ]
-  },
-  {
-   "title": "TCCS-14",
-   "title_en": null,
-   "source": "gigaCCS (SINTEF-led research centre)",
-   "date": "2026-12-06",
-   "url": "https://gigaccs.no/event/tccs-14/",
-   "type": "event",
-   "paywalled": false,
-   "category": "events",
-   "summary": "The 14th Trondheim CCS Conference (TCCS-14), organised by gigaCCS, SINTEF and NTNU, takes place 7–10 June 2027 at NTNU Gløshaugen, Trondheim. The conference site (tccs.no) invites abstracts from across the CCS value chain; the abstract portal opens 1 January 2027 and registration is not yet open.",
-   "why_it_matters": "The main Nordic research conference on CCS, including CO2 transport and value-chain work: a natural venue for presenting supply-chain and network-optimisation results.",
-   "origin": "candidate",
-   "candidate_id": "c3ca3dfd29",
-   "authors": null,
-   "event_date": "2027-06-07",
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
-     "url": "https://npf.no/konferansen/ccs-2026/",
-     "source": "Norsk Petroleumsforening",
-     "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
-    },
-    {
-     "title": "Summer School 2027",
-     "url": "https://offshore.dtu.dk/about/events/summer-school",
-     "source": "DTU Offshore",
-     "reason": "Another 2027 Nordic training event on subsurface storage (7–10 Sept 2027, Lyngby)."
-    },
-    {
-     "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
-     "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
-     "source": "IEAGHG",
-     "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
-    }
-   ]
-  },
-  {
-   "title": "CO2 Conditioning Technologies: Strategies & Cost Consideration for Commercial Deployment",
-   "title_en": null,
-   "source": "IEAGHG",
-   "date": "2026-12-14",
-   "url": "https://ieaghg.org/events/co2-conditioning-technologies-strategies/",
-   "type": "event",
-   "paywalled": false,
-   "category": "events",
-   "summary": "Free IEAGHG webinar on 21 January 2027 (15:00–16:00) presenting an IEAGHG study carried out by Wood on conditioning CO2 to meet quality specifications for transport, storage and utilisation. It covers impurity sources, how impurity loads affect conditioning costs, infrastructure and materials, and four industry examples (CHP, steel blast furnace, oxy-fuel power, bioethanol).",
-   "why_it_matters": "Conditioning cost per source type is a missing parameter in many CO2 network models; spec mismatches between shippers and terminals also shape hub design.",
-   "origin": "candidate",
-   "candidate_id": "a1759284f9",
-   "authors": null,
-   "event_date": "2027-01-21",
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "Northern Lights and DNV collaborate to update the CO₂ Quality specifications for carbon transport and storage",
-     "url": "https://www.dnv.com/article/northern-lights-and-dnv-collaborate-to-update-the-co2-quality-specifications-for-carbon-transport-and-storage/",
-     "source": "DNV",
-     "reason": "The Northern Lights CO2 quality spec that sets the conditioning target for Nordic shippers."
-    },
-    {
-     "title": "CO2 pipelines",
-     "url": "https://www.dnv.com/focus-areas/ccs/carbon-pipelines/",
-     "source": "DNV",
-     "reason": "DNV overview of CO2 pipeline design and operation that lists impurity control as a core challenge."
-    },
-    {
-     "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
-     "url": "https://catf.us/resource/building-future-proof-co2-transport-infrastructure-europe",
-     "source": "Clean Air Task Force",
-     "reason": "Policy brief on regulation, funding, cross-chain risk and CO2 purity standards for a European CO2 transport network."
-    }
-   ]
-  },
-  {
-   "title": "Introduction to fit-for-purpose CO₂ storage reservoir modelling",
-   "title_en": null,
-   "source": "Carbon Management Europe",
-   "date": "2026-12-14",
-   "url": "https://carbonmanagementeurope.org/event/co2-storage-reservoir-modelling-webinar/",
-   "type": "event",
-   "paywalled": false,
-   "category": "events",
-   "summary": "Online webinar on 20 January 2027 (13:00–14:30 UTC) organised by Carbon Management Europe with TNO and SCCS, supported by IEAGHG. Speakers from TNO, SCCS and Carbon Management Europe cover reservoir simulation for capacity, injectivity and pressure build-up, fit-for-purpose model design, and building confidence through uncertainty analysis and history matching.",
-   "why_it_matters": "Storage capacity and injectivity estimates are key sink-side inputs (and uncertainties) in source–sink network optimisation.",
-   "origin": "candidate",
-   "candidate_id": "6827449974",
-   "authors": null,
-   "event_date": "2027-01-20",
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
-     "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
-     "source": "IEAGHG",
-     "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
-    },
-    {
-     "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
-     "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
-     "source": "Geological Survey of Sweden (SGU)",
-     "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
-    },
-    {
-     "title": "Unlocking Europe’s CO2 Storage Potential",
-     "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
-     "source": "Clean Air Task Force",
-     "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
-    }
-   ]
-  },
-  {
-   "title": "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
-   "title_en": null,
-   "source": "Journal of Cleaner Production",
-   "date": "2026-12-08",
-   "url": "https://doi.org/10.1016/j.jclepro.2026.150168",
-   "type": "paper",
-   "paywalled": false,
-   "category": "transport",
-   "summary": "The study builds a disaggregated life-cycle cost model of the full CO2 shipping chain for the Solent cluster (5.41 Mt CO2/yr) shipping 624 km to Humber storage, sizing the fleet at four 32,000 m3 or ten 7,500 m3 carriers. Transport-and-liquefaction chain cost (excluding capture) is £50.1/t CO2 with 32,000 m3 ships and £59.6/t with 7,500 m3 ships, of which shipping alone is £23.6 and £36.6/t; the paper also analyses phased deployment and the crossover volume against pipelines.",
-   "why_it_matters": "Gives explicit cost figures and ship-vs-pipeline crossover volumes that can be used to calibrate mode-choice and fleet-sizing in Nordic CCS network models.",
-   "origin": "candidate",
-   "candidate_id": "9c0f32d919",
-   "authors": "Seyedvahid Vakili, Lindsay-Marie Armstrong, Damon A.H. Teagle, Lewis A.D. Waller, Stephen Turnock",
-   "event_date": null,
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
-     "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
-     "source": "IEAGHG",
-     "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
-    },
-    {
-     "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
-     "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
-     "source": "ECMI",
-     "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
-    },
-    {
-     "title": "Potential for cost reductions in the CCS value chain (Free Download)",
-     "url": "https://ccsnorway.com/cost-reductions-in-the-ccs-value-chain",
-     "source": "CCS Norway (Gassnova)",
-     "reason": "Gassnova report on where costs can be cut across the CCS chain, drawing on Longship experience."
-    },
-    {
-     "title": "Svitzer targets CO2 shipping with ATBs",
-     "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
-     "source": "Riviera Maritime Media",
-     "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
-    }
-   ]
-  },
-  {
-   "title": "A source–sink matching scheme for onshore carbon capture and offshore storage in Fujian, China",
-   "title_en": null,
-   "source": "International Journal of Greenhouse Gas Control",
-   "date": "2026-12-09",
-   "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002707?dgcid=rss_sd_all",
-   "type": "paper",
-   "paywalled": false,
-   "category": "research",
-   "summary": "Paper in International Journal of Greenhouse Gas Control (Volume 158, January 2027 issue) that, as the title indicates, develops a source–sink matching scheme linking onshore capture sites with offshore storage in Fujian province, China. The abstract is not yet available to this run (the publisher page could not be opened); Crossref registered the article (DOI 10.1016/j.ijggc.2026.104838) on 9 December 2026.",
-   "why_it_matters": "Source–sink matching for onshore emitters and offshore sinks is the same network-design problem facing Nordic-Baltic emitters relying on North Sea storage.",
-   "origin": "candidate",
-   "candidate_id": "1a0ddd5043",
-   "authors": "Jianghui Li, Hengnian Dong, Yanni Hou, Fengling Yu, Ziming Wang, Zhi Li",
-   "event_date": null,
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "Unlocking Europe’s CO2 Storage Potential",
-     "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
-     "source": "Clean Air Task Force",
-     "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
-    },
-    {
-     "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
-     "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
-     "source": "Geological Survey of Sweden (SGU)",
-     "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
-    },
-    {
-     "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
-     "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
-     "source": "ECMI",
-     "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
-    }
-   ]
-  },
-  {
-   "title": "Application of Shapley value and risk-sharing contracts to coordinate a sustainable supply chain implementing carbon capture and utilisation",
-   "title_en": null,
-   "source": "Cleaner Logistics and Supply Chain",
-   "date": "2026-12-08",
-   "url": "https://doi.org/10.1016/j.clscn.2026.100388",
-   "type": "paper",
-   "paywalled": false,
-   "category": "research",
-   "summary": "Motivated by a real-world case, the authors study a multi-echelon supply chain of four independent companies producing a low-carbon product using carbon capture and utilisation. They propose coordination mechanisms for two decision phases: investment, using the Shapley value for fair allocation, and operations, using risk-sharing contracts, to improve economic and environmental performance.",
-   "why_it_matters": "Shapley-based cost allocation and risk-sharing contracts are directly transferable to multi-actor CCS chains (emitter, shipper, terminal, storage) where cross-chain risk stalls investment.",
-   "origin": "candidate",
-   "candidate_id": "c2186f9f04",
-   "authors": "Venugopal Ramadasu, Lena Silbermayr, Gerald Reiner",
-   "event_date": null,
-   "also_reported_by": [],
-   "related": [
-    {
-     "title": "Connecting Europe through hydrogen: Cost allocation analysis of cross-border pipeline coalitions under varying subsidy policies",
-     "url": "https://unipub.lib.uni-corvinus.hu/13092/",
-     "source": "Energy Policy (Corvinus University repository)",
-     "reason": "Same cooperative game-theory toolbox applied to shared cross-border hydrogen pipelines, testing how subsidy design affects coalition stability."
-    },
-    {
-     "title": "Who carries the risk in Europe’s CCS value chain: DECARBON 2027",
-     "url": "https://www.offshore-technology.com/features/who-carries-the-risk-in-europes-ccs-value-chain-decarbon-2027/",
-     "source": "Offshore Technology",
-     "reason": "Feature on cross-chain risk in European CCS (emitters, pipelines and storage waiting on each other), the coordination problem risk-sharing contracts address."
-    },
-    {
-     "title": "The entire CCS value chain must be considered as one system",
-     "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
-     "source": "CCS Norway (Gassnova)",
-     "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
-    }
-   ]
-  }
- ],
- "related_updates": []
+  ],
+  "related_updates": []
 }
