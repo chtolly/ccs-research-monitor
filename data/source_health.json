@@ -1,342 +1,342 @@
 {
  "CCUS Norway": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Northern Lights": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Longship / Langskip (ccsnorway.com)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Gassnova": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "CLIMIT": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "NCCS (SINTEF/NTNU research centre)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "gigaCCS (SINTEF-led research centre)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Global CCS Institute": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "IEAGHG": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Carbon Management Europe (formerly ZEP)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Int. Journal of Greenhouse Gas Control": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "SINTEF news": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_day": "2026-12-14"
  },
  "SINTEF blog": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Norwegian SciTech News (NTNU/SINTEF)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "EU Innovation Fund / CINEA": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Danish Energy Agency (Energistyrelsen)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "State of Green (Denmark)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Stockholm Exergi": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Bellona": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Bellona Europa": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Clean Air Task Force (CATF)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "ZERO": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Splash247 (shipping)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Splash247 – CO2 stories": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Splash247 – carbon capture stories": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "E24 energi": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Teknisk Ukeblad (TU.no)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Riviera – Carbon Capture & Storage": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Riviera – Ports & Terminals": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "The Maritime Executive": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Hellenic Shipping News": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "gCaptain": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "MarineLink": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Offshore Engineer (OEDigital)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Seatrade Maritime": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Baird Maritime": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "ShippingWatch": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "LNG Prime": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Pipeline Technology Journal": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Offshore Technology": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Carbon Pulse (headlines; articles paywalled)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Höegh Evi": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Aker BP": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Gassco": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Knutsen OAS Shipping": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "OGCI": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "IOGP": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "IEAGHG – technical reports": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "CATF – reports & papers": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Energy Transitions Commission": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Clarksons Research – insights": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "European Commission – DG CLIMA": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Equinor": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Project Greensand": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "NTNU": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "DK Havenergi – CCS news (Denmark)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Upstream – carbon capture (paywalled)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Aramis CCS (Netherlands)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Porthos CO2 (Netherlands)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Port of Rotterdam – news": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Port Esbjerg – news": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "DNV – news": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Wärtsilä – news": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "IEAGHG – news & insights": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "North Sea Transition Authority (UK)": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "DNV – publications": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Carbon Management Europe – publications": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  },
  "Rystad Energy – newsroom": {
   "fails": 0,
-  "last_ok": "2026-12-07",
-  "last_day": "2026-12-07"
+  "last_ok": "2026-12-14",
+  "last_day": "2026-12-14"
  }
 }
