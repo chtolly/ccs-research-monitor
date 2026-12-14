@@ -1,8 +1,8 @@
 {
  "date": "2026-12-14",
- "processed_at": "2026-12-14T06:14:58+01:00",
+ "processed_at": "2026-12-14T22:29:27+01:00",
  "searches_used": 40,
- "notes": "collector run in sandbox (FRESH, 39 candidates, since 2026-12-04); 8 of 39 kept (3 others were already sent to review on 2026-12-07); 0 items from web search (40 searches; nothing new dated since 2026-12-04 beyond candidates); claude_checks: Energimyndigheten (newest 13 Nov) and Carbon Herald (no Nordic/transport items) opened; IEA, Sodir, OIES 403 -> site searches found nothing new; offshore-energy.biz site search found nothing new; 4 related searches; 26 related links",
+ "notes": "collector run in sandbox (FRESH, 39 candidates, since 2026-12-04); 8 of 39 kept (3 others were already sent to review on 2026-12-07); 0 items from web search (40 searches; nothing new dated since 2026-12-04 beyond candidates); claude_checks: Energimyndigheten (newest 13 Nov) and Carbon Herald (no Nordic/transport items) opened; IEA, Sodir, OIES 403 -> site searches found nothing new; offshore-energy.biz site search found nothing new; 4 related searches; 26 related links | TOP-UP 2026-12-14 evening: 10 new candidates screened, 3 kept (CME double-burden letter, Carbon Pulse EU CO2 infrastructure delay, Ozona pipeline acquisition); DK ETS and Greenpeace/Equinor pages showed no CCS content; Cowi item pre-dates since; solid-looping event, onboard capture AiP, Pathways interview and legacy-well paper out of scope; 4 related searches; 8 related links",
  "sent_to_review": [
   {
    "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
@@ -341,16 +341,136 @@
    "found_by": "candidate",
    "run_date": "2026-12-14",
    "doi": "10.1016/j.clscn.2026.100388"
+  },
+  {
+   "title": "EU CO2 infrastructure package kicked further into the long grass",
+   "title_en": null,
+   "source": "Carbon Pulse",
+   "date": "2026-12-14",
+   "url": "https://carbon-pulse.com/581493/",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "Carbon Pulse reports that the European Commission's long-anticipated proposal on cross-border CO2 transport may be delayed beyond Q1 2027. Even if it is not, member states are unlikely to engage with it before the second half of 2027. The full article is paywalled; this summary is based on the public teaser only.",
+   "why_it_matters": "A later EU framework for third-party access and cross-border CO2 transport prolongs regulatory uncertainty for Nordic shipping and pipeline network plans that depend on cross-border flows.",
+   "candidate_id": "29fcfe6f93",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Commission launches public consultation on CO2 markets and infrastructure",
+     "url": "https://energy.ec.europa.eu/news/commission-launches-public-consultation-co2-markets-and-infrastructure-2025-10-06_en",
+     "source": "European Commission",
+     "reason": "The 2025 consultation that started the CO2 markets and infrastructure initiative now reported as delayed."
+    },
+    {
+     "title": "Recommendations for the CO₂ markets and transportation infrastructure: Response to the European Commission's questionnaire",
+     "url": "https://carbonmanagementeurope.org/publication/recommendations-co2-markets-transportation-infrastructure",
+     "source": "Carbon Management Europe",
+     "reason": "Industry's asks for the delayed package: third-party access, light-touch rules for CO2 pipelines and storage."
+    }
+   ],
+   "related_dropped": [
+    {
+     "title": "CO2 Market and Infrastructure Framework",
+     "url": "https://tracker.carbongap.org/policy/co2-market-and-infrastructure-framework/",
+     "source": "Carbon Gap",
+     "reason": "Policy tracker for the planned framework, arguing the network should also serve carbon removal.",
+     "reason_dropped": "link broken (HTTP 520)"
+    }
+   ],
+   "id": "29fcfe6f93",
+   "found_by": "candidate",
+   "run_date": "2026-12-14"
+  },
+  {
+   "title": "Ozona CCS to Anchor Permian Platform with Acquisition of 181-mile CO2 Pipeline System",
+   "title_en": null,
+   "source": "Pipeline Technology Journal",
+   "date": "2026-12-14",
+   "url": "https://www.pipeline-journal.net/news/ozona-ccs-anchor-permian-platform-acquisition-181-mile-co2-pipeline-system",
+   "type": "news",
+   "paywalled": false,
+   "category": "transport",
+   "summary": "Ozona CCS has agreed to buy the Trinity CO2 Pipeline System, about 181 miles of existing CO2 pipeline in West Texas and New Mexico (the 101-mile West Texas, 54-mile Llano and 27-mile Wellman pipelines), subject to approvals and closing conditions. Ozona plans to add gathering lines, compression, laterals and interconnections, linking CO2 sources to enhanced oil recovery and permanent storage, and says reusing the network reduces the need for new construction and permitting risk. Its initial project targets about 1 Mt CO2 per year, with FID targeted for Q1 2027.",
+   "why_it_matters": "A real-world case of building a CO2 network around acquired existing pipe rather than new build, relevant to reuse-versus-new-build choices in network design models.",
+   "candidate_id": "60aacaff2f",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Repurposing existing pipelines for CO2 transport: A techno-economic decision framework",
+     "url": "https://www.pgjonline.com/magazine/2026/november-2026-vol-253-no-11/features/repurposing-existing-pipelines-for-co2-transport-a-techno-economic-decision-framework",
+     "source": "Pipeline & Gas Journal",
+     "reason": "DNV framework for deciding when reusing an existing line beats a new build, the same trade-off Ozona cites."
+    },
+    {
+     "title": "NSTA reports find offshore pipeline reuse could support UK carbon storage projects",
+     "url": "https://www.offshore-mag.com/energy-transition/news/55394792/north-sea-transition-authority-nsta-nsta-reports-find-offshore-pipeline-reuse-could-support-uk-carbon-storage-projects",
+     "source": "Offshore Magazine",
+     "reason": "North Sea view on pipeline reuse for CO2: feasible and cheaper than new build, subject to asset condition."
+    },
+    {
+     "title": "Pipelines May Find New Life Moving Carbon Dioxide",
+     "url": "https://jpt.spe.org/pipelines-may-find-new-life-moving-carbon-dioxide",
+     "source": "Journal of Petroleum Technology",
+     "reason": "European DNV/Carbon Limits screening of oil and gas pipelines that could be reused for CO2."
+    }
+   ],
+   "id": "60aacaff2f",
+   "found_by": "candidate",
+   "run_date": "2026-12-14"
   }
  ],
  "related_updates": [],
- "dropped": [],
+ "dropped": [
+  {
+   "title": "Joint letter calling for action on the double burden risk in the CCS value chain",
+   "url": "https://carbonmanagementeurope.org/publication/joint-letter-double-burden-risk-ccs/",
+   "reason": "title differs from the collected candidate"
+  }
+ ],
  "review_queue_result": {
   "ok": true,
-  "added": 8,
-  "skipped": [],
+  "added": 2,
+  "skipped": [
+   {
+    "id": "be209a9cef",
+    "why": "already pending"
+   },
+   {
+    "id": "4e9e0f50ea",
+    "why": "already pending"
+   },
+   {
+    "id": "c3ca3dfd29",
+    "why": "already pending"
+   },
+   {
+    "id": "a1759284f9",
+    "why": "already pending"
+   },
+   {
+    "id": "6827449974",
+    "why": "already pending"
+   },
+   {
+    "id": "9c0f32d919",
+    "why": "already pending"
+   },
+   {
+    "id": "1a0ddd5043",
+    "why": "already pending"
+   },
+   {
+    "id": "c2186f9f04",
+    "why": "already pending"
+   }
+  ],
   "related_added": 0
  },
- "candidates_seen": 39,
+ "candidates_seen": 49,
  "candidates_date": "2026-12-14"
 }
