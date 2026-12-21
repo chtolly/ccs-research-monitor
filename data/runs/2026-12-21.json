@@ -1,8 +1,8 @@
 {
  "date": "2026-12-21",
- "processed_at": "2026-12-21T06:14:54+01:00",
+ "processed_at": "2026-12-21T13:14:49+01:00",
  "searches_used": 43,
- "notes": "collector run in sandbox (GitHub list stale); 4 of 31 candidates kept; 1 item from web search (40 searches + 3 related searches, mostly no new Dec 11-21 items); IEA, Sodir, OIES, Carbon Herald, Offshore Energy blocked so site searches used; 14 related links",
+ "notes": "collector run in sandbox (GitHub list stale); 4 of 31 candidates kept; 1 item from web search (40 searches + 3 related searches, mostly no new Dec 11-21 items); IEA, Sodir, OIES, Carbon Herald, Offshore Energy blocked so site searches used; 14 related links; TOP-UP 13:13: 3 new candidates screened (Eurowind Hobro biogas plant – doi.dk body not readable, no CCS facts; SINTEF 'Bridging Scales in Human Cognition' event – off-topic; Carbon Pulse Australian CDR modelling roadmap – off-scope), none kept",
  "sent_to_review": [
   {
    "title": "Porthos, Gasunie and EBN set out agreements regarding the operational phase",
@@ -137,10 +137,23 @@
  ],
  "review_queue_result": {
   "ok": true,
-  "added": 3,
-  "skipped": [],
+  "added": 0,
+  "skipped": [
+   {
+    "id": "6020b15a79",
+    "why": "already pending"
+   },
+   {
+    "id": "d13d43a166",
+    "why": "already pending"
+   },
+   {
+    "id": "754a5a33b0",
+    "why": "already pending"
+   }
+  ],
   "related_added": 0
  },
- "candidates_seen": 31,
+ "candidates_seen": 34,
  "candidates_date": "2026-12-21"
 }
