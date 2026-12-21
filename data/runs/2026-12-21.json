@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-21",
+ "processed_at": "2026-12-21T06:14:54+01:00",
+ "searches_used": 43,
+ "notes": "collector run in sandbox (GitHub list stale); 4 of 31 candidates kept; 1 item from web search (40 searches + 3 related searches, mostly no new Dec 11-21 items); IEA, Sodir, OIES, Carbon Herald, Offshore Energy blocked so site searches used; 14 related links",
+ "sent_to_review": [
+  {
+   "title": "Porthos, Gasunie and EBN set out agreements regarding the operational phase",
+   "title_en": null,
+   "source": "Porthos CO2 Transport and Storage",
+   "date": "2026-12-15",
+   "url": "https://www.porthosco2.nl/en/porthos-gasunie-and-ebn-set-out-agreements-regarding-the-operational-phase/",
+   "type": "news",
+   "paywalled": false,
+   "category": "research",
+   "summary": "In November 2026 Porthos signed service agreements with Gasunie and EBN for the operational phase of its CO2 transport and storage system in Rotterdam. After commissioning, the Porthos System Operator will run day-to-day operations and maintenance from customer connections in Pernis to storage under the North Sea; Gasunie contributes transport-infrastructure operating systems adapted for CO2, and EBN contributes subsurface expertise and monitoring of wells and reservoirs. The agreements are being implemented in stages as the compressor station and offshore platform conversion progress; no contract values or durations are given.",
+   "why_it_matters": "Shows how an open-access CO2 transport-and-storage operator splits pipeline/compression and reservoir operations between state-backed partners, a reference model for operating Nordic shared CO2 networks and hubs.",
+   "candidate_id": "6020b15a79",
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Aramis takes next step towards investment decision",
+     "url": "https://www.gasunie.nl/en/news/aramis-takes-next-step-towards-investment-decision",
+     "source": "Gasunie",
+     "reason": "Same two state companies (Gasunie, EBN) taking control of the larger Aramis CO2 trunkline: shows how the Porthos operating model may extend to the next Dutch network."
+    },
+    {
+     "title": "ACM publishes market report on hydrogen transport tariffs",
+     "url": "https://www.acm.nl/en/node/28018",
+     "source": "ACM (Netherlands Authority for Consumers and Markets)",
+     "reason": "Gasunie's hydrogen network faces the same low-uptake, high-cost tariff risk that new CO2 networks face; the regulator's remedies (spreading costs over time) are transferable."
+    },
+    {
+     "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+     "url": "https://www.catf.us/de/resource/building-future-proof-co2-transport-infrastructure-europe",
+     "source": "Clean Air Task Force",
+     "reason": "Policy brief on access, sizing and financing rules for natural-monopoly CO2 networks, the regulatory context for operator arrangements like Porthos'."
+    }
+   ],
+   "id": "6020b15a79",
+   "found_by": "candidate",
+   "run_date": "2026-12-21"
+  },
+  {
+   "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
+   "title_en": null,
+   "source": "Journal of Pipeline Science and Engineering",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1016/j.jpse.2026.100668",
+   "type": "paper",
+   "paywalled": false,
+   "category": "transport",
+   "summary": "Transient simulations of CO2 pipeline depressurisation usually look up thermodynamic properties in tables sampled from a reference equation of state, because direct evaluation costs about 500 times more per state. The paper reports that such tables can be badly wrong and proposes trajectory-based verification of the tables, equation-of-state auditing and a saturation-curve quality solver.",
+   "why_it_matters": "Depressurisation modelling sets safety distances, valve spacing and design pressures for CO2 pipelines, which feed into pipeline cost assumptions in network optimisation models.",
+   "candidate_id": "d13d43a166",
+   "authors": "Richard C. Aiken",
+   "event_date": null,
+   "also_reported_by": [],
+   "related": [
+    {
+     "title": "Effects of Flow Velocity on Transient Behaviour of Liquid CO2 Decompression during Pipeline Transportation",
+     "url": "https://www.mdpi.com/2227-9717/9/2/192",
+     "source": "Processes (MDPI)",
+     "reason": "Open-access CFD study of liquid CO2 decompression validated on a shock-tube test: the physical behaviour the thermodynamic tables must capture."
+    },
+    {
+     "title": "Systematic methods for smart management of CO2 transport and injection systems - SUBPRO-Zero - NTNU",
+     "url": "https://www.ntnu.edu/subpro-zero/systematic-methods-for-smart-management-of-co2-transport-and-injection-systems",
+     "source": "NTNU",
+     "reason": "NTNU project on decision tools for operating CO2 gathering, pipeline and shipping networks, where transient pipeline models are an input."
+    }
+   ],
+   "id": "d13d43a166",
+   "found_by": "candidate",
+   "run_date": "2026-12-21",
+   "doi": "10.1016/j.jpse.2026.100668"
+  },
+  {
+   "title": "UK Rolls Back Net Zero With Carbon Capture Cuts to Fund Houses",
+   "title_en": null,
+   "source": "Bloomberg (via Energy Connects)",
+   "date": "2026-12-18",
+   "url": "https://www.energyconnects.com/news/renewables/2026/december/uk-rolls-back-net-zero-with-carbon-capture-cuts-to-fund-houses/",
+   "type": "news",
+   "paywalled": false,
+   "category": "policy",
+   "summary": "The UK government will divert £20 billion planned for carbon capture and storage over the next decade to social housing, according to its 10-year economic plan; future CCS projects will no longer be financed from the government's balance sheet, while existing contractual commitments are unaffected. The government said it will seek alternative funding models for Harbour Energy's Viking and Storegga's Acorn projects. The CCSA called the change disappointing.",
+   "why_it_matters": "Acorn and Viking were planned North Sea CO2 transport-and-storage hubs; reduced UK public support changes the competitive landscape for Norwegian and Danish storage capacity and cross-border CO2 shipping demand.",
+   "candidate_id": null,
+   "authors": null,
+   "event_date": null,
+   "also_reported_by": [
+    {
+     "source": "Upstream (paywalled)",
+     "url": "https://www.upstreamonline.com/carbon-capture/uk-cuts-funding-for-ccs-projects/2-1-2090417"
+    }
+   ],
+   "related": [
+    {
+     "title": "Funding secured for Britain's industrial future",
+     "url": "https://www.gov.uk/government/news/funding-secured-for-britains-industrial-future",
+     "source": "UK Government (DESNZ)",
+     "reason": "The June 2025 Spending Review release committing £9.4bn to CCS and development funding for Acorn and Viking, the baseline that is now being cut."
+    },
+    {
+     "title": "UK Carbon Capture Keeps Advancing Despite Critics",
+     "url": "https://oilprice.com/Energy/Energy-General/UK-Carbon-Capture-Keeps-Advancing-Despite-Critics.html",
+     "source": "OilPrice.com",
+     "reason": "Status of the already-funded Endurance store off Teesside, which is unaffected by the cut."
+    },
+    {
+     "title": "Pipeline studies will help carbon storage industry",
+     "url": "https://www.nstauthority.co.uk/news-publications/pipeline-studies-will-help-carbon-storage-industry/",
+     "source": "North Sea Transition Authority",
+     "reason": "UK studies on reusing oil and gas pipelines for CO2, relevant to Acorn's planned pipeline reuse."
+    }
+   ],
+   "id": "754a5a33b0",
+   "found_by": "web_search",
+   "run_date": "2026-12-21"
+  }
+ ],
+ "related_updates": [],
+ "dropped": [
+  {
+   "title": "Addressing the challenge",
+   "url": "https://www.dnv.com/publications/addressing-the-challenge/",
+   "reason": "title differs from the collected candidate"
+  },
+  {
+   "title": "Standardised CDR project information template",
+   "url": "https://carbonmanagementeurope.org/publication/standardised-cdr-project-information-template/",
+   "reason": "title differs from the collected candidate"
+  }
+ ],
+ "review_queue_result": {
+  "ok": true,
+  "added": 3,
+  "skipped": [],
+  "related_added": 0
+ },
+ "candidates_seen": 31,
+ "candidates_date": "2026-12-21"
+}
