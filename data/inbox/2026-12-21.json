@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-21",
+  "searches_used": 43,
+  "notes": "collector run in sandbox (GitHub list stale); 4 of 31 candidates kept; 1 item from web search (40 searches + 3 related searches, mostly no new Dec 11-21 items); IEA, Sodir, OIES, Carbon Herald, Offshore Energy blocked so site searches used; 14 related links",
+  "items": [
+    {
+      "title": "Porthos, Gasunie and EBN set out agreements regarding the operational phase",
+      "title_en": null,
+      "source": "Porthos CO2 Transport and Storage",
+      "date": "2026-12-15",
+      "url": "https://www.porthosco2.nl/en/porthos-gasunie-and-ebn-set-out-agreements-regarding-the-operational-phase/",
+      "type": "news",
+      "paywalled": false,
+      "category": "research",
+      "summary": "In November 2026 Porthos signed service agreements with Gasunie and EBN for the operational phase of its CO2 transport and storage system in Rotterdam. After commissioning, the Porthos System Operator will run day-to-day operations and maintenance from customer connections in Pernis to storage under the North Sea; Gasunie contributes transport-infrastructure operating systems adapted for CO2, and EBN contributes subsurface expertise and monitoring of wells and reservoirs. The agreements are being implemented in stages as the compressor station and offshore platform conversion progress; no contract values or durations are given.",
+      "why_it_matters": "Shows how an open-access CO2 transport-and-storage operator splits pipeline/compression and reservoir operations between state-backed partners, a reference model for operating Nordic shared CO2 networks and hubs.",
+      "origin": "candidate",
+      "candidate_id": "6020b15a79",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Aramis takes next step towards investment decision",
+          "url": "https://www.gasunie.nl/en/news/aramis-takes-next-step-towards-investment-decision",
+          "source": "Gasunie",
+          "reason": "Same two state companies (Gasunie, EBN) taking control of the larger Aramis CO2 trunkline: shows how the Porthos operating model may extend to the next Dutch network."
+        },
+        {
+          "title": "ACM publishes market report on hydrogen transport tariffs",
+          "url": "https://www.acm.nl/en/node/28018",
+          "source": "ACM (Netherlands Authority for Consumers and Markets)",
+          "reason": "Gasunie's hydrogen network faces the same low-uptake, high-cost tariff risk that new CO2 networks face; the regulator's remedies (spreading costs over time) are transferable."
+        },
+        {
+          "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+          "url": "https://www.catf.us/de/resource/building-future-proof-co2-transport-infrastructure-europe",
+          "source": "Clean Air Task Force",
+          "reason": "Policy brief on access, sizing and financing rules for natural-monopoly CO2 networks, the regulatory context for operator arrangements like Porthos'."
+        }
+      ]
+    },
+    {
+      "title": "Addressing the challenge",
+      "title_en": null,
+      "source": "DNV",
+      "date": "2026-12-15",
+      "url": "https://www.dnv.com/publications/addressing-the-challenge/",
+      "type": "report",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "DNV article by Ali Alani, Head of Asset Integrity for the UK and Ireland, on integrity and inspection challenges for pipelines carrying hydrogen and CO2. The public page gives only this description and a PDF download link; its detailed content was not readable.",
+      "why_it_matters": "Integrity and inspection requirements for new and repurposed CO2 pipelines drive operating costs and reuse decisions in pipeline-versus-ship network design.",
+      "origin": "candidate",
+      "candidate_id": "d090a9fae7",
+      "authors": "Ali Alani",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Repurposing your pipelines for new service",
+          "url": "https://www.dnv.com/article/repurposing-your-pipelines-for-new-service/",
+          "source": "DNV",
+          "reason": "DNV's process for converting existing pipelines to hydrogen or CO2 service, the practical counterpart to the integrity challenges discussed."
+        },
+        {
+          "title": "Determining the Required Modifications to Safely Repurpose Existing Pipelines to Transport Pure Hydrogen and Hydrogen-Blends",
+          "url": "https://primis.phmsa.dot.gov/rd/projects/978",
+          "source": "PHMSA (US DOT)",
+          "reason": "US regulator research on modifying gas pipelines for hydrogen: a parallel case of repurposing assets for a new fluid."
+        },
+        {
+          "title": "Pipeline studies will help carbon storage industry",
+          "url": "https://www.nstauthority.co.uk/news-publications/pipeline-studies-will-help-carbon-storage-industry/",
+          "source": "North Sea Transition Authority",
+          "reason": "Penspen and DNV studies on new versus repurposed offshore CO2 pipelines in the UK North Sea."
+        }
+      ]
+    },
+    {
+      "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
+      "title_en": null,
+      "source": "Journal of Pipeline Science and Engineering",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1016/j.jpse.2026.100668",
+      "type": "paper",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "Transient simulations of CO2 pipeline depressurisation usually look up thermodynamic properties in tables sampled from a reference equation of state, because direct evaluation costs about 500 times more per state. The paper reports that such tables can be badly wrong and proposes trajectory-based verification of the tables, equation-of-state auditing and a saturation-curve quality solver.",
+      "why_it_matters": "Depressurisation modelling sets safety distances, valve spacing and design pressures for CO2 pipelines, which feed into pipeline cost assumptions in network optimisation models.",
+      "origin": "candidate",
+      "candidate_id": "d13d43a166",
+      "authors": "Richard C. Aiken",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Effects of Flow Velocity on Transient Behaviour of Liquid CO2 Decompression during Pipeline Transportation",
+          "url": "https://www.mdpi.com/2227-9717/9/2/192",
+          "source": "Processes (MDPI)",
+          "reason": "Open-access CFD study of liquid CO2 decompression validated on a shock-tube test: the physical behaviour the thermodynamic tables must capture."
+        },
+        {
+          "title": "Systematic methods for smart management of CO2 transport and injection systems - SUBPRO-Zero - NTNU",
+          "url": "https://www.ntnu.edu/subpro-zero/systematic-methods-for-smart-management-of-co2-transport-and-injection-systems",
+          "source": "NTNU",
+          "reason": "NTNU project on decision tools for operating CO2 gathering, pipeline and shipping networks, where transient pipeline models are an input."
+        }
+      ]
+    },
+    {
+      "title": "Standardised CDR project information template",
+      "title_en": null,
+      "source": "Carbon Management Europe",
+      "date": "2026-12-17",
+      "url": "https://carbonmanagementeurope.org/publication/standardised-cdr-project-information-template/",
+      "type": "report",
+      "paywalled": false,
+      "category": "policy",
+      "summary": "Carbon Management Europe published a downloadable project information template for carbon dioxide removal (CDR) developers and suppliers, linked to the EU CRCF Buyers Club. It is meant as a standardised basis for collecting project data (characteristics, technology pathway, maturity, delivery timelines) and could support a European CDR project database. It sets no eligibility criteria and is not a procurement process or offtake commitment.",
+      "why_it_matters": "Standard project data on BECCS and DACCS removals (volumes, timelines) is what buyers and network planners need to forecast biogenic CO2 flows into Nordic transport and storage chains.",
+      "origin": "candidate",
+      "candidate_id": "96fa9f4dc2",
+      "authors": "Aymeric Amand; Zişan Özdemir",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "EU sets world's first voluntary standard for permanent carbon removals",
+          "url": "https://climate.ec.europa.eu/news-other-reads/news/eu-sets-worlds-first-voluntary-standard-permanent-carbon-removals-2026-02-03_en",
+          "source": "European Commission – DG CLIMA",
+          "reason": "The CRCF certification methodologies (DACCS, BioCCS, biochar) that projects using the template would be certified under."
+        },
+        {
+          "title": "EU Emissions Trading System: Domestic Permanent Carbon Removals",
+          "url": "https://www.catf.us/resource/eu-emissions-trading-system-domestic-permanent-carbon-removals",
+          "source": "Clean Air Task Force",
+          "reason": "Analysis of the Commission proposal to buy 250 Mt of permanent removals through the ETS, the main future demand for CRCF-certified CDR."
+        },
+        {
+          "title": "Integrating Carbon Dioxide Removal into the EU Emissions Trading System",
+          "url": "https://www.swp-berlin.org/10.18449/2026C49/",
+          "source": "SWP (German Institute for International and Security Affairs)",
+          "reason": "Argues the ETS removals proposal may not give enough incentive to scale CDR in time and calls for supply-side support."
+        }
+      ]
+    },
+    {
+      "title": "UK Rolls Back Net Zero With Carbon Capture Cuts to Fund Houses",
+      "title_en": null,
+      "source": "Bloomberg (via Energy Connects)",
+      "date": "2026-12-17",
+      "url": "https://www.energyconnects.com/news/renewables/2026/december/uk-rolls-back-net-zero-with-carbon-capture-cuts-to-fund-houses/",
+      "type": "news",
+      "paywalled": false,
+      "category": "policy",
+      "summary": "The UK government will divert £20 billion planned for carbon capture and storage over the next decade to social housing, according to its 10-year economic plan; future CCS projects will no longer be financed from the government's balance sheet, while existing contractual commitments are unaffected. The government said it will seek alternative funding models for Harbour Energy's Viking and Storegga's Acorn projects. The CCSA called the change disappointing.",
+      "why_it_matters": "Acorn and Viking were planned North Sea CO2 transport-and-storage hubs; reduced UK public support changes the competitive landscape for Norwegian and Danish storage capacity and cross-border CO2 shipping demand.",
+      "origin": "web_search",
+      "candidate_id": null,
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [
+        {
+          "source": "Upstream (paywalled)",
+          "url": "https://www.upstreamonline.com/carbon-capture/uk-cuts-funding-for-ccs-projects/2-1-2090417"
+        }
+      ],
+      "related": [
+        {
+          "title": "Funding secured for Britain's industrial future",
+          "url": "https://www.gov.uk/government/news/funding-secured-for-britains-industrial-future",
+          "source": "UK Government (DESNZ)",
+          "reason": "The June 2025 Spending Review release committing £9.4bn to CCS and development funding for Acorn and Viking, the baseline that is now being cut."
+        },
+        {
+          "title": "UK Carbon Capture Keeps Advancing Despite Critics",
+          "url": "https://oilprice.com/Energy/Energy-General/UK-Carbon-Capture-Keeps-Advancing-Despite-Critics.html",
+          "source": "OilPrice.com",
+          "reason": "Status of the already-funded Endurance store off Teesside, which is unaffected by the cut."
+        },
+        {
+          "title": "Pipeline studies will help carbon storage industry",
+          "url": "https://www.nstauthority.co.uk/news-publications/pipeline-studies-will-help-carbon-storage-industry/",
+          "source": "North Sea Transition Authority",
+          "reason": "UK studies on reusing oil and gas pipelines for CO2, relevant to Acorn's planned pipeline reuse."
+        }
+      ]
+    }
+  ],
+  "related_updates": []
+}
