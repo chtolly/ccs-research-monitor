@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T06:10:38+01:00",
- "collected_by": "routine",
+ "generated_at": "2026-12-28T14:37:09+01:00",
+ "collected_by": "github",
  "digest_date": "2026-12-28",
  "since": "2026-12-18",
  "first_run": false,
@@ -19,13 +19,292 @@
  "max_related_searches": 20,
  "related_links_per_item": 5,
  "needs_related": [],
- "pending_in_review": [],
+ "pending_in_review": [
+  {
+   "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en"
+  },
+  {
+   "title": "CO₂-terminalprojekt i Aalborg skifter hænder",
+   "url": "https://www.doi.dk/en/ccs/artikel/co-terminalprojekt-i-aalborg-skifter-haender"
+  },
+  {
+   "title": "Five awards in second carbon storage licensing round",
+   "url": "https://www.nstauthority.co.uk/news-publications/five-awards-in-second-carbon-storage-licensing-round/"
+  },
+  {
+   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
+  },
+  {
+   "title": "Germany’s offshore carbon storage legislation faces legal challenge",
+   "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/"
+  },
+  {
+   "title": "The role of European ports in carbon capture, utilization, and storage systems",
+   "url": "https://doi.org/10.1080/03088839.2026.2769465"
+  },
+  {
+   "title": "Virtual book launch: “Legal Frameworks for Carbon Capture and Storage (CCS) and Carbon Dioxide Removal (CDR)”",
+   "url": "https://gigaccs.no/event/webinar/virtual-book-launch-legal-frameworks-for-carbon-capture-and-storage-ccs-and-carbon-dioxide-removal-cdr/"
+  },
+  {
+   "title": "GHGT-18 Panel 6: The Role of Insurance in Scaling Up CCS",
+   "url": "https://ieaghg.org/news/ghgt-18-panel-6-the-role-of-insurance-in-scaling-up-ccs/"
+  },
+  {
+   "title": "Article 23 progress reports under scrutiny: Obligated entities indicate strong growth in the storage project pipeline, despite uneven commitment",
+   "url": "https://www.catf.us/2026/12/article-23-progress-reports-under-scrutiny/"
+  },
+  {
+   "title": "Cheaper bioCCS will dominate EU’s carbon removal buying up to 2040 -study",
+   "url": "https://carbon-pulse.com/579000/"
+  },
+  {
+   "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
+   "url": "https://www.hellenicshippingnews.com/from-validation-to-scale-advancing-low-pressure-co%e2%82%82-shipping-for-the-next-generation-of-ccs/"
+  },
+  {
+   "title": "CCS a priority in Norway’s new energy research strategy",
+   "url": "https://gigaccs.no/news/ccs-a-priority-in-norways-new-energy-research-strategy/"
+  },
+  {
+   "title": "TCCS-14",
+   "url": "https://gigaccs.no/event/tccs-14/"
+  },
+  {
+   "title": "CO2 Conditioning Technologies: Strategies & Cost Consideration for Commercial Deployment",
+   "url": "https://ieaghg.org/events/co2-conditioning-technologies-strategies/"
+  },
+  {
+   "title": "Introduction to fit-for-purpose CO₂ storage reservoir modelling",
+   "url": "https://carbonmanagementeurope.org/event/co2-storage-reservoir-modelling-webinar/"
+  },
+  {
+   "title": "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
+   "url": "https://doi.org/10.1016/j.jclepro.2026.150168"
+  },
+  {
+   "title": "A source–sink matching scheme for onshore carbon capture and offshore storage in Fujian, China",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002707?dgcid=rss_sd_all"
+  },
+  {
+   "title": "Application of Shapley value and risk-sharing contracts to coordinate a sustainable supply chain implementing carbon capture and utilisation",
+   "url": "https://doi.org/10.1016/j.clscn.2026.100388"
+  },
+  {
+   "title": "EU CO2 infrastructure package kicked further into the long grass",
+   "url": "https://carbon-pulse.com/581493/"
+  },
+  {
+   "title": "Ozona CCS to Anchor Permian Platform with Acquisition of 181-mile CO2 Pipeline System",
+   "url": "https://www.pipeline-journal.net/news/ozona-ccs-anchor-permian-platform-acquisition-181-mile-co2-pipeline-system"
+  },
+  {
+   "title": "Porthos, Gasunie and EBN set out agreements regarding the operational phase",
+   "url": "https://www.porthosco2.nl/en/porthos-gasunie-and-ebn-set-out-agreements-regarding-the-operational-phase/"
+  },
+  {
+   "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
+   "url": "https://doi.org/10.1016/j.jpse.2026.100668"
+  },
+  {
+   "title": "UK Rolls Back Net Zero With Carbon Capture Cuts to Fund Houses",
+   "url": "https://www.energyconnects.com/news/renewables/2026/december/uk-rolls-back-net-zero-with-carbon-capture-cuts-to-fund-houses/"
+  },
+  {
+   "title": "Infrastrukturprojekt ska möjliggöra transport av avskild koldioxid från Sverige",
+   "url": "https://www.sgu.se/om-sgu/nyheter/2026/december/infrastrukturprojekt-ska-mojliggora-transport-av-avskild-koldioxid-fran-sverige/"
+  },
+  {
+   "title": "Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses",
+   "url": "https://norlights.com/news/nine-new-co%e2%82%82-storage-tanks-installed-as-northern-lights-phase-2-expansion-progresses/"
+  },
+  {
+   "title": "Eni wins Dutch approval for offshore carbon capture project",
+   "url": "https://www.upstreamonline.com/carbon-capture/eni-wins-dutch-approval-for-offshore-carbon-capture-project/2-1-2092265"
+  },
+  {
+   "title": "The Costs and Benefits of Independent Regulation of Carbon Capture and Storage Transport Networks: Prices, Entry, and Access",
+   "url": "https://doi.org/10.30573/ks--2026-rt04"
+  },
+  {
+   "title": "Markedsrapport om CO₂-håndtering",
+   "url": "https://gassnova.no/nyheter/markedsrapport-om-co%e2%82%82-handtering"
+  },
+  {
+   "title": "Assessing CCUS deployment readiness and phased cluster pathways for coal-fired power plants in northern Anhui, China",
+   "url": "https://doi.org/10.1016/j.seta.2026.105763"
+  }
+ ],
  "counts": {
-  "news": 10,
-  "papers": 12,
-  "already_published_skipped": 0
+  "news": 2,
+  "papers": 13,
+  "already_published_skipped": 11
  },
  "items": [
+  {
+   "kind": "news",
+   "source": "Carbon Pulse (headlines; articles paywalled)",
+   "title": "FEATURE: US federal permitting reform could bring greater CCUS project certainty, but state hurdles persist",
+   "url": "https://carbon-pulse.com/584692/",
+   "date": "2026-12-24",
+   "summary": "The new US permitting reform law could bolster the extent to which carbon capture, utilisation, and storage (CCUS) developers can challenge federal permitting delays, but hurdles are likely to persist at the state level, experts told Carbon Pulse.",
+   "paywalled_source": true,
+   "id": "c8c7a9fb31"
+  },
+  {
+   "kind": "news",
+   "source": "Riviera – Carbon Capture & Storage",
+   "title": "The future LNG carrier: the case for energy circularity and integrated efficiency",
+   "url": "https://www.rivieramm.com/news-content-hub/the-future-lng-carrier-the-case-for-energy-circularity-and-integrated-efficiency-90890",
+   "date": "2026-12-18",
+   "summary": "ABS study suggests that unused waste heat could be used as a meaningful energy resource to improve the efficiency of LNG carriers, write Aditya Bose and Ilias Soultanias, Global Sustainability Center, ABS, Singapore",
+   "id": "e55745348a"
+  },
+  {
+   "kind": "paper",
+   "source": "Energy & Fuels",
+   "title": "Optimization of CO2 Capture, Transport, and Storage Networks with Integrated Technology Selection",
+   "url": "https://doi.org/10.1021/acs.energyfuels.6c04776",
+   "doi": "10.1021/acs.energyfuels.6c04776",
+   "date": "2026-12-28",
+   "authors": "Mohammad Kooshki, Sayed Alireza Hosseinzadeh Hejazi, Bahram Nasernejad",
+   "summary": "Abstract This work introduces a two-stage mixed-integer linear programming (MILP) approach for the optimization of post-combustion CO2 capture, transport, and storage networks, integrating three capture technologies—MEA absorption, vacuum swing adsorption (VSA), and pressure swing adsorption (PSA). The first stage maximizes net CO2 removal over a 25-year horizon, accounting for indirect emissions from capture and transport, while the second stage minimizes network cost subject to the capture target. The framework is applied to a small-scale network (7 sources, 5 reservoirs) under four storage capacity scenarios (100−500 Mt) and to a large-scale network (80 sources, 5 reservoirs). Results…",
+   "id": "ea9ac0de3e"
+  },
+  {
+   "kind": "paper",
+   "source": "Applied Thermal Engineering",
+   "title": "Exergo-economic optimization of source-to-sink CO2 transport through a decommissioned pipeline",
+   "url": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+   "doi": "10.1016/j.applthermaleng.2026.134511",
+   "date": "2026-12-28",
+   "authors": "Allan de Bastos Falcão, Marcus Vinícius P. Carneiro, Jaime A. Lozano, Jader R. Barbosa, Alexandre K. da Silva",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "587f5af75b"
+  },
+  {
+   "kind": "paper",
+   "source": "Energy Use",
+   "title": "Rural Public Charging Infrastructure: Governance Pathways for Low-Carbon Transport Energy Transition",
+   "url": "https://doi.org/10.59717/ipj.energy-use.2026.100082",
+   "doi": "10.59717/ipj.energy-use.2026.100082",
+   "date": "2026-12-28",
+   "authors": "Qiurui Wang, Zhouhe Zhang, Haochen Hua, Thilo Sauter",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "2e200c9aab"
+  },
+  {
+   "kind": "paper",
+   "source": "New & Renewable Energy",
+   "title": "Developing a Standardized Geological Storage Framework for South Korea: Lessons from EU and US Carbon Capture and Storage Regulatory Frameworks",
+   "url": "https://doi.org/10.7849/ksnre.2026.0030",
+   "doi": "10.7849/ksnre.2026.0030",
+   "date": "2026-12-28",
+   "authors": "Seungpil Jung, Myung Jin Nam",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "d2eb51c602"
+  },
+  {
+   "kind": "paper",
+   "source": "Horticulture Research",
+   "title": "Regulation of Phloem Unloading: Mechanisms and Research Progress in Resource Trade-Off Strategies",
+   "url": "https://doi.org/10.1093/hr/uhag547",
+   "doi": "10.1093/hr/uhag547",
+   "date": "2026-12-25",
+   "authors": "Zhuolin Liu, Zhengyang Li, Mingyue Li, Meiru Zhu, Yutao Wang, Yu Wang et al.",
+   "summary": "Resource trade-off is a fundamental adaptive strategy by which plants allocate limited photoassimilates among vegetative growth, reproduction, stress responses, and long term carbon storage, relying on precise source-flow-sink regulation. Recent advances have substantially clarified the pivotal role of the phloem in orchestrating source-sink relationships and trade-off strategies. Current research on carbon allocation and phloem regulation predominantly focuses on herbaceous species. Perennial woody plants possess distinctive life history traits and anatomical structures, leading to more sophisticated resource trade-off strategies, while their underlying regulatory mechanisms remain poorly…",
+   "id": "d7b2bf0de3"
+  },
+  {
+   "kind": "paper",
+   "source": "Carbon Footprints",
+   "title": "Financial viability and policy dependence of carbon capture retrofits for blue hydrogen production in Canada",
+   "url": "https://doi.org/10.20517/cf.2026.107",
+   "doi": "10.20517/cf.2026.107",
+   "date": "2026-12-24",
+   "authors": "Shabana Kamal, Sama Hosseini Androod, Sharfuddin Ahmed Khan, Saqib Khan, Noha Razek, Maham Sohail",
+   "summary": "Carbon capture, utilization, and storage (CCUS) is central to low-carbon (blue) hydrogen, yet its viability is uncertain because of high costs and strong policy dependence. This study evaluates the incremental economics of a CCUS retrofit for blue hydrogen in Canada using a cost-benefit analysis (CBA) based on Shell Quest project data. The boundary covers CO2 capture, transport, and storage; hydrogen production is excluded. Three pathways are assessed: market-only (100% enhanced oil recovery, EOR), policy-only (100% geological storage valued at the carbon price), and combined (50% storage, 50% EOR). Net present value (NPV), internal rate of return (IRR), and levelized cost of capture…",
+   "id": "060d01fda3"
+  },
+  {
+   "kind": "paper",
+   "source": "Research Square",
+   "title": "Leveraging Europe’s petrochemical infrastructure to mitigate carbon emissions and enhance strategic autonomy",
+   "url": "https://doi.org/10.21203/rs.3.rs-12063018/v1",
+   "doi": "10.21203/rs.3.rs-12063018/v1",
+   "date": "2026-12-24",
+   "authors": "Gonzalo Guillén‐Gosálbez, Hidde Kolmeijer, Aska Fontanez, Abhinandan Nabera, Javier Fernández-González, Juan D. Medrano‐García",
+   "summary": "Urgent defossilization of chemical production is mandatory to mitigate climate change, yet transitioning to renewable feedstocks typically requires massive capital investments. Simultaneously, high energy costs and global competition are accelerating the premature closure of Europe’s capital-intensive fossil infrastructure before sustainable alternatives are ready. Here, we evaluate repurposing existing European fossil assets to produce ethylene from biogas and atmospheric CO 2 via high-temperature Fischer–Tropsch (HTFT) synthesis, benchmarking it against a mature greenfield alternative, methanol-to-olefins (MTO). Leveraging existing infrastructure could yield CO 2 abatement costs of about…",
+   "id": "a66de8bf89"
+  },
+  {
+   "kind": "paper",
+   "source": "Journal of CO2 Utilization",
+   "title": "Optimization and exergy analysis of NGCC CO2 capture: Fortran–RateSep coupling and dual HICP/CEPCI 2025 cost escalation correlations",
+   "url": "https://doi.org/10.1016/j.jcou.2026.103667",
+   "doi": "10.1016/j.jcou.2026.103667",
+   "date": "2026-12-23",
+   "authors": "Yindi Zhang, Shadrack Adjei Takyi, Jianrong LV, Haoqin Zhuang, Wufeng Jiang, Paitoon Tontiwachwuthikuld et al.",
+   "summary": "This study presents a novel and comprehensive modelling, optimization, and thermodynamic assessment framework for a large-scale MEA-based post-combustion CO 2 capture (PCC) system integrated with a 500 MWe natural-gas combined-cycle (NGCC) plant. A fully rate-based model of the absorber–stripper process was first validated using pilot-scale data and subsequently scaled to industrial capacity using GPDC-derived hydraulic design limits. A CO 2 capture calculation was developed in Fortran and coupled to simulation software, enabling automated evaluation of cyclic parameters within each optimization cycle. To modernize cost representation, two escalation correlations based on Harmonized Index…",
+   "id": "774a3464bf"
+  },
+  {
+   "kind": "paper",
+   "source": "Energy Conversion and Management: X",
+   "title": "Optimal design and operation of a low-carbon hydrogen energy hub under carbon taxation",
+   "url": "https://doi.org/10.1016/j.ecmx.2026.102548",
+   "doi": "10.1016/j.ecmx.2026.102548",
+   "date": "2026-12-22",
+   "authors": "Hamed Maleki, Mohammad Sadegh Sepasian, Mohammad Reza Aghamohammadi, Mousa Marzband",
+   "summary": "This study optimizes the design and operation of a grid-connected low-carbon hydrogen energy hub integrating photovoltaic (PV) generation, power-to-hydrogen (P2H), steam methane reforming (SMR), SMR with carbon capture and storage (SMR–CCS), hydrogen storage (HS), battery storage (BS), and electricity, natural-gas, and water networks. A two-stage stochastic mixed-integer linear programming model, solved with CBC, determines first-stage investments and second-stage hourly operation under ten scenarios reduced from 1000 Monte Carlo samples of demands, electricity prices, irradiance, and temperature. Constant carbon taxes of 0–250 $/ton CO 2 and linear and exponential tax paths are evaluated.…",
+   "id": "2b2ab58a61"
+  },
+  {
+   "kind": "paper",
+   "source": "Journal of Hydrology",
+   "title": "Time-dependent fracture control on density-driven dissolved-CO2 transport: insights from isolated fractures to field-scale networks",
+   "url": "https://doi.org/10.1016/j.jhydrol.2026.137041",
+   "doi": "10.1016/j.jhydrol.2026.137041",
+   "date": "2026-12-19",
+   "authors": "Aohan Jin, Quanrong Wang, Eungyu Park, Hongbin Zhan, Wenguang Shi",
+   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
+   "id": "b53d9e2451"
+  },
+  {
+   "kind": "paper",
+   "source": "Sustainability",
+   "title": "Beyond Tree Planting: Transport CO2 Growth, Forest Carbon Sinks, and the Limits of Carbon Offsetting for Sustainable Low-Carbon Development in the Maghreb",
+   "url": "https://doi.org/10.3390/su182412987",
+   "doi": "10.3390/su182412987",
+   "date": "2026-12-18",
+   "authors": "Mohamed Amine Frikha, Wissem Mnif",
+   "summary": "Reconciling economic growth with climate goals is central to sustainable development. Transport generates more than a quarter of fossil CO2 in Tunisia, Algeria and Morocco, while all three countries promote tree planting as a climate response. Using observed open data only (EDGAR 2025, World Bank, United Nations, FAO), this study compares the growth of transport CO2 over 1990–2024 with the carbon removal that forests actually provide. Country-level ARDL bounds tests with simulated small-sample critical values, pooled estimators, LMDI decomposition and Tapio decoupling indices characterise the emission side; reported land-use fluxes, forest-area change, reported planting and measured…",
+   "id": "ec6aaeeea0"
+  },
+  {
+   "kind": "paper",
+   "source": "Regional Science and Environmental Economics",
+   "title": "Uncovering Low-Carbon Policy Pathways for the Transport Sector in China’s National Urban Agglomerations Using the GDIM-EFAST Framework",
+   "url": "https://doi.org/10.3390/rsee3040020",
+   "doi": "10.3390/rsee3040020",
+   "date": "2026-12-18",
+   "authors": "Chenyang Lee, Seiichi Ogata",
+   "summary": "Transportation is a critical sector for mitigating carbon emissions amid intensifying climate governance. While traditional decomposition methods trace historical emission drivers, they fail to capture forward-looking responsiveness or nonlinear interactions among influencing factors. To address this limitation, this study integrates the generalized Divisia index method (GDIM) with the extended Fourier amplitude sensitivity test (EFAST) to jointly evaluate historical driving forces and the marginal sensitivity of future emissions. Using city-level panel data from 2005 to 2021, we examine transport carbon emissions across five national urban agglomerations in China—the Triangle of Central…",
+   "id": "f1139c0765"
+  },
+  {
+   "kind": "paper",
+   "source": "Energy Engineering",
+   "title": "Uncertainty Quantification of Energy Extraction in a Process of Carbon Sequestration in Fractured Reservoirs: A Coupled Heat Transfer Phase Transport Study",
+   "url": "https://doi.org/10.32604/ee.2026.086009",
+   "doi": "10.32604/ee.2026.086009",
+   "date": "2026-10-12",
+   "authors": "Ali Bozorgpour, Behshad Koohbor",
+   "summary": "Injecting CO2 into depleted oil and gas reservoirs is a cost-effective method for geological CO2 sequestration as these reservoirs commonly possess proven capacity and sealing structures, and require lower exploration costs. The extracted brine can also be utilized for various thermal purposes. The presence of both natural and induced fractures in depleted oil and gas reservoirs can significantly impact their capacity for CO2 sequestration and thermal exploitation. Accurate simulation of the multi-phase transport and heat transfer resulting from CO2 injection requires a clear definition of properties for both the fracture and porous media. However, estimation of these properties,…",
+   "id": "d04dd9b6cb"
+  },
   {
    "kind": "news",
    "source": "DK Havenergi – CCS news (Denmark)",
@@ -92,75 +371,12 @@
   },
   {
    "kind": "news",
-   "source": "Carbon Pulse (headlines; articles paywalled)",
-   "title": "FEATURE: US federal permitting reform could bring greater CCUS project certainty, but state hurdles persist",
-   "url": "https://carbon-pulse.com/584692/",
-   "date": "2026-12-24",
-   "summary": "The new US permitting reform law could bolster the extent to which carbon capture, utilisation, and storage (CCUS) developers can challenge federal permitting delays, but hurdles are likely to persist at the state level, experts told Carbon Pulse.",
-   "paywalled_source": true,
-   "id": "c8c7a9fb31"
-  },
-  {
-   "kind": "news",
    "source": "Northern Lights",
    "title": "Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses",
    "url": "https://norlights.com/news/nine-new-co%e2%82%82-storage-tanks-installed-as-northern-lights-phase-2-expansion-progresses/",
    "date": "2026-12-22",
    "summary": "Northern Lights has completed the installation of nine new CO₂ storage tanks at its receiving terminal in Øygarden as part of the Phase 2 expansion. The post Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses appeared first on Northern Lights .",
    "id": "4465cd8f21"
-  },
-  {
-   "kind": "news",
-   "source": "Riviera – Carbon Capture & Storage",
-   "title": "The future LNG carrier: the case for energy circularity and integrated efficiency",
-   "url": "https://www.rivieramm.com/news-content-hub/the-future-lng-carrier-the-case-for-energy-circularity-and-integrated-efficiency-90890",
-   "date": "2026-12-18",
-   "summary": "ABS study suggests that unused waste heat could be used as a meaningful energy resource to improve the efficiency of LNG carriers, write Aditya Bose and Ilias Soultanias, Global Sustainability Center, ABS, Singapore",
-   "id": "e55745348a"
-  },
-  {
-   "kind": "paper",
-   "source": "Horticulture Research",
-   "title": "Regulation of Phloem Unloading: Mechanisms and Research Progress in Resource Trade-Off Strategies",
-   "url": "https://doi.org/10.1093/hr/uhag547",
-   "doi": "10.1093/hr/uhag547",
-   "date": "2026-12-25",
-   "authors": "Zhuolin Liu, Zhengyang Li, Mingyue Li, Meiru Zhu, Yutao Wang, Yu Wang et al.",
-   "summary": "Resource trade-off is a fundamental adaptive strategy by which plants allocate limited photoassimilates among vegetative growth, reproduction, stress responses, and long term carbon storage, relying on precise source-flow-sink regulation. Recent advances have substantially clarified the pivotal role of the phloem in orchestrating source-sink relationships and trade-off strategies. Current research on carbon allocation and phloem regulation predominantly focuses on herbaceous species. Perennial woody plants possess distinctive life history traits and anatomical structures, leading to more sophisticated resource trade-off strategies, while their underlying regulatory mechanisms remain poorly…",
-   "id": "d7b2bf0de3"
-  },
-  {
-   "kind": "paper",
-   "source": "Carbon Footprints",
-   "title": "Financial viability and policy dependence of carbon capture retrofits for blue hydrogen production in Canada",
-   "url": "https://doi.org/10.20517/cf.2026.107",
-   "doi": "10.20517/cf.2026.107",
-   "date": "2026-12-24",
-   "authors": "Shabana Kamal, Sama Hosseini Androod, Sharfuddin Ahmed Khan, Saqib Khan, Noha Razek, Maham Sohail",
-   "summary": "Carbon capture, utilization, and storage (CCUS) is central to low-carbon (blue) hydrogen, yet its viability is uncertain because of high costs and strong policy dependence. This study evaluates the incremental economics of a CCUS retrofit for blue hydrogen in Canada using a cost-benefit analysis (CBA) based on Shell Quest project data. The boundary covers CO2 capture, transport, and storage; hydrogen production is excluded. Three pathways are assessed: market-only (100% enhanced oil recovery, EOR), policy-only (100% geological storage valued at the carbon price), and combined (50% storage, 50% EOR). Net present value (NPV), internal rate of return (IRR), and levelized cost of capture…",
-   "id": "060d01fda3"
-  },
-  {
-   "kind": "paper",
-   "source": "Research Square",
-   "title": "Leveraging Europe’s petrochemical infrastructure to mitigate carbon emissions and enhance strategic autonomy",
-   "url": "https://doi.org/10.21203/rs.3.rs-12063018/v1",
-   "doi": "10.21203/rs.3.rs-12063018/v1",
-   "date": "2026-12-24",
-   "authors": "Gonzalo Guillén‐Gosálbez, Hidde Kolmeijer, Aska Fontanez, Abhinandan Nabera, Javier Fernández-González, Juan D. Medrano‐García",
-   "summary": "Urgent defossilization of chemical production is mandatory to mitigate climate change, yet transitioning to renewable feedstocks typically requires massive capital investments. Simultaneously, high energy costs and global competition are accelerating the premature closure of Europe’s capital-intensive fossil infrastructure before sustainable alternatives are ready. Here, we evaluate repurposing existing European fossil assets to produce ethylene from biogas and atmospheric CO 2 via high-temperature Fischer–Tropsch (HTFT) synthesis, benchmarking it against a mature greenfield alternative, methanol-to-olefins (MTO). Leveraging existing infrastructure could yield CO 2 abatement costs of about…",
-   "id": "a66de8bf89"
-  },
-  {
-   "kind": "paper",
-   "source": "Journal of CO2 Utilization",
-   "title": "Optimization and exergy analysis of NGCC CO2 capture: Fortran–RateSep coupling and dual HICP/CEPCI 2025 cost escalation correlations",
-   "url": "https://doi.org/10.1016/j.jcou.2026.103667",
-   "doi": "10.1016/j.jcou.2026.103667",
-   "date": "2026-12-23",
-   "authors": "Yindi Zhang, Shadrack Adjei Takyi, Jianrong LV, Haoqin Zhuang, Wufeng Jiang, Paitoon Tontiwachwuthikuld et al.",
-   "summary": "This study presents a novel and comprehensive modelling, optimization, and thermodynamic assessment framework for a large-scale MEA-based post-combustion CO 2 capture (PCC) system integrated with a 500 MWe natural-gas combined-cycle (NGCC) plant. A fully rate-based model of the absorber–stripper process was first validated using pilot-scale data and subsequently scaled to industrial capacity using GPDC-derived hydraulic design limits. A CO 2 capture calculation was developed in Fortran and coupled to simulation software, enabling automated evaluation of cyclic parameters within each optimization cycle. To modernize cost representation, two escalation correlations based on Harmonized Index…",
-   "id": "774a3464bf"
   },
   {
    "kind": "paper",
@@ -175,17 +391,6 @@
   },
   {
    "kind": "paper",
-   "source": "Energy Conversion and Management: X",
-   "title": "Optimal design and operation of a low-carbon hydrogen energy hub under carbon taxation",
-   "url": "https://doi.org/10.1016/j.ecmx.2026.102548",
-   "doi": "10.1016/j.ecmx.2026.102548",
-   "date": "2026-12-22",
-   "authors": "Hamed Maleki, Mohammad Sadegh Sepasian, Mohammad Reza Aghamohammadi, Mousa Marzband",
-   "summary": "This study optimizes the design and operation of a grid-connected low-carbon hydrogen energy hub integrating photovoltaic (PV) generation, power-to-hydrogen (P2H), steam methane reforming (SMR), SMR with carbon capture and storage (SMR–CCS), hydrogen storage (HS), battery storage (BS), and electricity, natural-gas, and water networks. A two-stage stochastic mixed-integer linear programming model, solved with CBC, determines first-stage investments and second-stage hourly operation under ten scenarios reduced from 1000 Monte Carlo samples of demands, electricity prices, irradiance, and temperature. Constant carbon taxes of 0–250 $/ton CO 2 and linear and exponential tax paths are evaluated.…",
-   "id": "2b2ab58a61"
-  },
-  {
-   "kind": "paper",
    "source": "OpenAlex",
    "title": "The Costs and Benefits of Independent Regulation of Carbon Capture and Storage Transport Networks: Prices, Entry, and Access",
    "url": "https://doi.org/10.30573/ks--2026-rt04",
@@ -197,28 +402,6 @@
   },
   {
    "kind": "paper",
-   "source": "Journal of Hydrology",
-   "title": "Time-dependent fracture control on density-driven dissolved-CO2 transport: insights from isolated fractures to field-scale networks",
-   "url": "https://doi.org/10.1016/j.jhydrol.2026.137041",
-   "doi": "10.1016/j.jhydrol.2026.137041",
-   "date": "2026-12-19",
-   "authors": "Aohan Jin, Quanrong Wang, Eungyu Park, Hongbin Zhan, Wenguang Shi",
-   "summary": "(No abstract available yet from Crossref, OpenAlex or Semantic Scholar.)",
-   "id": "b53d9e2451"
-  },
-  {
-   "kind": "paper",
-   "source": "Sustainability",
-   "title": "Beyond Tree Planting: Transport CO2 Growth, Forest Carbon Sinks, and the Limits of Carbon Offsetting for Sustainable Low-Carbon Development in the Maghreb",
-   "url": "https://doi.org/10.3390/su182412987",
-   "doi": "10.3390/su182412987",
-   "date": "2026-12-18",
-   "authors": "Mohamed Amine Frikha, Wissem Mnif",
-   "summary": "Reconciling economic growth with climate goals is central to sustainable development. Transport generates more than a quarter of fossil CO2 in Tunisia, Algeria and Morocco, while all three countries promote tree planting as a climate response. Using observed open data only (EDGAR 2025, World Bank, United Nations, FAO), this study compares the growth of transport CO2 over 1990–2024 with the carbon removal that forests actually provide. Country-level ARDL bounds tests with simulated small-sample critical values, pooled estimators, LMDI decomposition and Tapio decoupling indices characterise the emission side; reported land-use fluxes, forest-area change, reported planting and measured…",
-   "id": "ec6aaeeea0"
-  },
-  {
-   "kind": "paper",
    "source": "Journal of Pipeline Science and Engineering",
    "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
    "url": "https://doi.org/10.1016/j.jpse.2026.100668",
@@ -227,113 +410,92 @@
    "authors": "Richard C. Aiken",
    "summary": "Transient simulation of CO₂ pipeline depressurization for carbon capture and storage evaluates thermodynamic properties millions of times per run, usually through tables sampled from a reference equation of state: from the variables a conservative formulation transports, direct evaluation costs some 500 times more per state than a lookup. This work reports that such tables can be badly wrong while an aggregate pressure comparison against measurement remains deceptively acceptable. A re-gridding choice made pressure and temperature functions of density alone — a 52 % pressure error — yet the resulting surface still matched facility pressures to 3.2–5.5 % RMS. Repairing it, with no parameter…",
    "id": "d13d43a166"
-  },
-  {
-   "kind": "paper",
-   "source": "Regional Science and Environmental Economics",
-   "title": "Uncovering Low-Carbon Policy Pathways for the Transport Sector in China’s National Urban Agglomerations Using the GDIM-EFAST Framework",
-   "url": "https://doi.org/10.3390/rsee3040020",
-   "doi": "10.3390/rsee3040020",
-   "date": "2026-12-18",
-   "authors": "Chenyang Lee, Seiichi Ogata",
-   "summary": "Transportation is a critical sector for mitigating carbon emissions amid intensifying climate governance. While traditional decomposition methods trace historical emission drivers, they fail to capture forward-looking responsiveness or nonlinear interactions among influencing factors. To address this limitation, this study integrates the generalized Divisia index method (GDIM) with the extended Fourier amplitude sensitivity test (EFAST) to jointly evaluate historical driving forces and the marginal sensitivity of future emissions. Using city-level panel data from 2005 to 2021, we examine transport carbon emissions across five national urban agglomerations in China—the Triangle of Central…",
-   "id": "f1139c0765"
-  },
-  {
-   "kind": "paper",
-   "source": "Energy Engineering",
-   "title": "Uncertainty Quantification of Energy Extraction in a Process of Carbon Sequestration in Fractured Reservoirs: A Coupled Heat Transfer Phase Transport Study",
-   "url": "https://doi.org/10.32604/ee.2026.086009",
-   "doi": "10.32604/ee.2026.086009",
-   "date": "2026-10-12",
-   "authors": "Ali Bozorgpour, Behshad Koohbor",
-   "summary": "Injecting CO2 into depleted oil and gas reservoirs is a cost-effective method for geological CO2 sequestration as these reservoirs commonly possess proven capacity and sealing structures, and require lower exploration costs. The extracted brine can also be utilized for various thermal purposes. The presence of both natural and induced fractures in depleted oil and gas reservoirs can significantly impact their capacity for CO2 sequestration and thermal exploitation. Accurate simulation of the multi-phase transport and heat transfer resulting from CO2 injection requires a clear definition of properties for both the fracture and porous media. However, estimation of these properties,…",
-   "id": "d04dd9b6cb"
   }
  ],
  "log": [
+  "Today's list was collected by the Claude routine; topping it up with sources it could not reach.",
   "Collecting for 2026-12-28 (items since 2026-12-18; first run: False)",
-  "  ✓ feed CCUS Norway: 20 entries, 0 new & relevant",
   "  ✓ feed Global CCS Institute: 12 entries, 0 new & relevant",
   "  ✓ feed Northern Lights: 10 entries, 1 new & relevant",
-  "  ✓ feed gigaCCS (SINTEF-led research centre): 10 entries, 0 new & relevant",
-  "  ✓ feed Int. Journal of Greenhouse Gas Control: 29 entries, 0 new & relevant",
   "  ✓ feed IEAGHG: 12 entries, 0 new & relevant",
-  "  ✓ feed CLIMIT: 10 entries, 0 new & relevant",
-  "  ✗ feed SINTEF news: HTTP 403",
+  "  ✓ feed Int. Journal of Greenhouse Gas Control: 29 entries, 0 new & relevant",
+  "  ✓ feed gigaCCS (SINTEF-led research centre): 10 entries, 0 new & relevant",
   "  ✓ feed Longship / Langskip (ccsnorway.com): 10 entries, 0 new & relevant",
-  "  ✓ feed Gassnova: 10 entries, 0 new & relevant",
+  "  ✓ feed CCUS Norway: 20 entries, 0 new & relevant",
+  "  ✓ feed CLIMIT: 10 entries, 0 new & relevant",
   "  ✓ feed Norwegian SciTech News (NTNU/SINTEF): 10 entries, 0 new & relevant",
-  "  ✓ feed Danish Energy Agency (Energistyrelsen): 25 entries, 0 new & relevant",
+  "  ✓ feed Gassnova: 10 entries, 0 new & relevant",
+  "  ✓ feed SINTEF news: 20 entries, 0 new & relevant",
   "  ✓ feed Carbon Management Europe (formerly ZEP): 10 entries, 0 new & relevant",
-  "  ✓ feed EU Innovation Fund / CINEA: 30 entries, 0 new & relevant",
+  "  ✓ feed Danish Energy Agency (Energistyrelsen): 25 entries, 0 new & relevant",
   "  ✓ feed Clean Air Task Force (CATF): 8 entries, 0 new & relevant",
-  "  ✓ feed NCCS (SINTEF/NTNU research centre): 10 entries, 0 new & relevant",
+  "  ✓ feed EU Innovation Fund / CINEA: 30 entries, 0 new & relevant",
   "  ✓ feed Splash247 (shipping): 10 entries, 0 new & relevant",
-  "  ✓ feed State of Green (Denmark): 100 entries, 0 new & relevant",
+  "  ✓ feed NCCS (SINTEF/NTNU research centre): 10 entries, 0 new & relevant",
   "  ✓ feed SINTEF blog: 10 entries, 0 new & relevant",
-  "  ✓ feed ZERO: 10 entries, 0 new & relevant",
   "  ✓ feed Bellona: 20 entries, 0 new & relevant",
   "  ✓ feed Bellona Europa: 10 entries, 0 new & relevant",
-  "  ✓ feed Stockholm Exergi: 10 entries, 0 new & relevant",
-  "  ✓ feed Hellenic Shipping News: 20 entries, 0 new & relevant",
+  "  ✓ feed ZERO: 10 entries, 0 new & relevant",
   "  ✓ feed E24 energi: 39 entries, 0 new & relevant",
+  "  ✓ feed Stockholm Exergi: 10 entries, 0 new & relevant",
+  "  ✓ feed State of Green (Denmark): 100 entries, 0 new & relevant",
   "  ✓ feed Riviera – Carbon Capture & Storage: 20 entries, 1 new & relevant",
-  "  ✓ feed The Maritime Executive: 53 entries, 0 new & relevant",
-  "  ✓ feed gCaptain: 12 entries, 0 new & relevant",
   "  ✓ feed Riviera – Ports & Terminals: 30 entries, 0 new & relevant",
-  "  ✓ feed MarineLink: 10 entries, 0 new & relevant",
-  "  ✓ feed Offshore Engineer (OEDigital): 15 entries, 0 new & relevant",
-  "  ✓ feed Teknisk Ukeblad (TU.no): 237 entries, 0 new & relevant",
-  "  ✓ feed Baird Maritime: 8 entries, 0 new & relevant",
+  "  ✓ feed Hellenic Shipping News: 20 entries, 0 new & relevant",
+  "  ✓ feed gCaptain: 12 entries, 0 new & relevant",
+  "  ✓ feed The Maritime Executive: 60 entries, 0 new & relevant",
+  "  ✓ feed Teknisk Ukeblad (TU.no): 243 entries, 0 new & relevant",
+  "  ✓ feed Baird Maritime: 7 entries, 0 new & relevant",
   "  ✓ feed Seatrade Maritime: 50 entries, 0 new & relevant",
-  "  ✓ feed LNG Prime: 10 entries, 0 new & relevant",
   "  ✓ feed Offshore Technology: 10 entries, 0 new & relevant",
+  "  ✓ feed LNG Prime: 10 entries, 0 new & relevant",
   "  ✓ feed ShippingWatch: 30 entries, 0 new & relevant",
   "  ✓ feed Pipeline Technology Journal: 10 entries, 0 new & relevant",
   "  ✓ feed Carbon Pulse (headlines; articles paywalled): 10 entries, 1 new & relevant",
+  "  ✓ feed Höegh Evi: 12 entries, 0 new & relevant",
   "  ✓ feed Aker BP: 10 entries, 0 new & relevant",
   "  ✓ feed OGCI: 10 entries, 0 new & relevant",
-  "  ✓ feed IOGP: 10 entries, 0 new & relevant",
-  "  ✓ feed Höegh Evi: 12 entries, 0 new & relevant",
-  "  ✓ feed Clarksons Research – insights: 10 entries, 0 new & relevant",
+  "  ✓ feed Gassco: 10 entries, 0 new & relevant",
   "  ✓ feed Knutsen OAS Shipping: 10 entries, 0 new & relevant",
   "  ✓ feed IEAGHG – technical reports: 12 entries, 0 new & relevant",
-  "  ✓ feed Splash247 – CO2 stories: 10 entries, 0 new & relevant",
-  "  ✓ feed Energy Transitions Commission: 10 entries, 0 new & relevant",
-  "  ✓ feed Gassco: 10 entries, 0 new & relevant",
+  "  ✓ feed IOGP: 10 entries, 0 new & relevant",
   "  ✓ feed CATF – reports & papers: 8 entries, 0 new & relevant",
+  "  ✓ feed Clarksons Research – insights: 10 entries, 0 new & relevant",
+  "  ✓ feed Energy Transitions Commission: 10 entries, 0 new & relevant",
+  "  ✓ feed Splash247 – CO2 stories: 10 entries, 0 new & relevant",
   "  ✓ feed Splash247 – carbon capture stories: 10 entries, 0 new & relevant",
+  "  ✓ feed MarineLink: 10 entries, 0 new & relevant",
+  "  ✓ feed Offshore Engineer (OEDigital): 15 entries, 0 new & relevant",
   "  ✓ page European Commission – DG CLIMA: 12 news links, 0 new",
-  "  ✓ page DK Havenergi – CCS news (Denmark): 12 news links, 5 new",
-  "  ✓ page Porthos CO2 (Netherlands): 3 news links, 1 new",
-  "  ✓ page Project Greensand: 45 news links, 0 new",
+  "  ✓ page Porthos CO2 (Netherlands): 3 news links, 0 new",
+  "  ✓ page DK Havenergi – CCS news (Denmark): 10 news links, 0 new",
   "  ✓ page Equinor: 45 news links, 0 new",
   "  ✓ page Port of Rotterdam – news: 10 news links, 0 new",
-  "  ✓ page Aramis CCS (Netherlands): 65 news links, 0 new",
-  "  ✓ page Upstream – carbon capture (paywalled): 13 news links, 1 new",
-  "  ✓ page Wärtsilä – news: 20 news links, 0 new",
+  "  ✓ page Project Greensand: 45 news links, 0 new",
   "  ✓ page IEAGHG – news & insights: 11 news links, 0 new",
-  "  ✓ page DNV – publications: 9 news links, 0 new",
-  "  ✓ page Rystad Energy – newsroom: 15 news links, 0 new",
-  "  ✓ page North Sea Transition Authority (UK): 16 news links, 0 new",
+  "  ✓ page Upstream – carbon capture (paywalled): 13 news links, 0 new",
+  "  ✓ page Aramis CCS (Netherlands): 65 news links, 0 new",
   "  ✓ page DNV – news: 19 news links, 0 new",
+  "  ✓ page North Sea Transition Authority (UK): 16 news links, 0 new",
+  "  ✓ page Port Esbjerg – news: 6 news links, 0 new",
+  "  ✓ page Rystad Energy – newsroom: 15 news links, 0 new",
+  "  ✓ page DNV – publications: 9 news links, 0 new",
   "  ✓ page NTNU: 10 news links, 0 new",
   "  ✓ page Carbon Management Europe – publications: 9 news links, 0 new",
-  "  ✓ page Port Esbjerg – news: 6 news links, 0 new",
-  "  ✗ page SINTEF – events and courses: HTTP 403",
+  "  ✓ page Wärtsilä – news: 20 news links, 0 new",
   "  ✓ events IEAGHG – events (GHGT, summer school, workshops): 12 event links, 0 new",
-  "  ✓ events Carbon Management Europe / ZEP – events: 7 event links, 0 new",
+  "  ✓ events SINTEF – events and courses: 5 event links, 0 new",
   "  ✓ events gigaCCS – events: 8 event links, 0 new",
+  "  ✓ events Carbon Management Europe / ZEP – events: 7 event links, 0 new",
   "  ✓ events NCCS – events: 6 event links, 0 new",
-  "  ✓ Crossref 'CO2 transport network optimization': 3 relevant",
+  "  ✓ Crossref 'CO2 transport network optimization': 5 relevant",
   "  ✓ Crossref 'CCS supply chain optimization': 0 relevant",
   "  ✓ Crossref 'CO2 shipping': 1 relevant",
-  "  ✓ Crossref 'carbon capture transport infrastructure': 1 relevant",
-  "  ✓ Crossref 'CO2 pipeline network design': 1 relevant",
+  "  ✓ Crossref 'carbon capture transport infrastructure': 2 relevant",
+  "  ✓ Crossref 'CO2 pipeline network design': 2 relevant",
   "  ✓ Crossref 'CCS hub cluster': 0 relevant",
-  "  ✓ Crossref 'CO2 intermediate storage terminal': 0 relevant",
-  "  ✓ Crossref 'carbon capture and storage Nordic': 1 relevant",
+  "  ✓ Crossref 'CO2 intermediate storage terminal': 1 relevant",
+  "  ✓ Crossref 'carbon capture and storage Nordic': 3 relevant",
   "  ✓ OpenAlex 'CO2 transport network optimization': 1 relevant",
   "  ✓ OpenAlex 'CCS supply chain optimization': 2 relevant",
   "  ✓ OpenAlex 'CO2 shipping': 1 relevant",
@@ -342,6 +504,7 @@
   "  ✓ OpenAlex 'CCS hub cluster': 3 relevant",
   "  ✓ OpenAlex 'CO2 intermediate storage terminal': 1 relevant",
   "  ✓ OpenAlex 'carbon capture and storage Nordic': 0 relevant",
-  "  ✓ abstracts found for 2 of 4 papers that lacked one"
+  "  ✓ abstracts found for 1 of 5 papers that lacked one",
+  "Top-up: 4 new candidates added to today's list."
  ]
 }
