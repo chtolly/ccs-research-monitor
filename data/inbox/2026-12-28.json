@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "searches_used": 43,
-  "notes": "collector run in sandbox (FRESH); 4 of 22 candidates kept; 4 items from web search; 40 searches + 3 related searches (Christmas week, few new items); Sodir, IEA, OIES blocked so site searches used; Eastern Lights academy skipped (application deadline 23 Dec passed); 20 related links",
+  "searches_used": 46,
+  "notes": "collector run in sandbox (FRESH); 4 of 22 candidates kept; 4 items from web search; 40 searches + 3 related searches (Christmas week, few new items); Sodir, IEA, OIES blocked so site searches used; Eastern Lights academy skipped (application deadline 23 Dec passed); 20 related links; TOP-UP: 4 new candidates screened (all papers), 2 kept (Energy & Fuels MILP network paper, decommissioned-pipeline paper), Korean storage-regulation and rural EV-charging papers left out; 3 related searches, 5 related links; publisher pages returned 403, so summaries use candidate text only",
   "items": [
     {
       "title": "Infrastrukturprojekt ska möjliggöra transport av avskild koldioxid från Sverige",
@@ -278,6 +278,74 @@
       "event_date": null,
       "also_reported_by": [],
       "related": []
+    },
+    {
+      "title": "Optimization of CO2 Capture, Transport, and Storage Networks with Integrated Technology Selection",
+      "title_en": null,
+      "source": "Energy & Fuels",
+      "date": "2026-12-28",
+      "url": "https://doi.org/10.1021/acs.energyfuels.6c04776",
+      "type": "paper",
+      "paywalled": false,
+      "category": "research",
+      "summary": "The paper presents a two-stage mixed-integer linear programming (MILP) model for designing post-combustion CO2 capture, transport and storage networks, choosing between three capture technologies (MEA absorption, vacuum swing adsorption and pressure swing adsorption). The first stage maximises net CO2 removal over 25 years, counting indirect emissions from capture and transport; the second stage minimises network cost subject to that capture target. It is applied to a small network (7 sources, 5 reservoirs) under four storage-capacity scenarios (100–500 Mt) and to a large network (80 sources, 5 reservoirs).",
+      "why_it_matters": "Shows how to put capture-technology choice and life-cycle net removal inside a source-sink network MILP. Nordic hub designs that currently fix capture at each emitter could use the same approach.",
+      "origin": "candidate",
+      "candidate_id": "ea9ac0de3e",
+      "authors": "Mohammad Kooshki, Sayed Alireza Hosseinzadeh Hejazi, Bahram Nasernejad",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Design Insights for Industrial CO2 Capture, Transport, and Storage Systems",
+          "url": "https://arxiv.org/abs/2403.17162",
+          "source": "arXiv",
+          "reason": "Another source-sink CCS design framework, here for industrial clusters in Louisiana. It shows how much shared pipelines cut transport cost per tonne compared with dedicated lines."
+        },
+        {
+          "title": "CO2 transport for fast-track CCS: Balancing economics and environmental impacts in industrial clusters",
+          "url": "https://eprints.whiterose.ac.uk/id/eprint/241340/",
+          "source": "International Journal of Greenhouse Gas Control (White Rose repository)",
+          "reason": "Multi-objective comparison of pipeline and barge hub-and-spoke shipping for a North Sea Port cluster: cost and environmental trade-offs in network design."
+        }
+      ]
+    },
+    {
+      "title": "Exergo-economic optimization of source-to-sink CO2 transport through a decommissioned pipeline",
+      "title_en": null,
+      "source": "Applied Thermal Engineering",
+      "date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+      "type": "paper",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "The title indicates an exergo-economic optimisation of source-to-sink CO2 transport through a decommissioned pipeline. The abstract is not yet available.",
+      "why_it_matters": "Reusing old pipelines changes the cost of transport links in North Sea network models; an optimisation of a repurposed line may give cost and operating data for those links.",
+      "origin": "candidate",
+      "candidate_id": "587f5af75b",
+      "authors": "Allan de Bastos Falcão, Marcus Vinícius P. Carneiro, Jaime A. Lozano, Jader R. Barbosa, Alexandre K. da Silva",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Studies on transporting carbon dioxide through new or repurposed offshore pipelines - July 2026",
+          "url": "https://www.nstauthority.co.uk/news-publications/studies-on-transporting-carbon-dioxide-through-new-or-repurposed-offshore-pipelines/",
+          "source": "North Sea Transition Authority",
+          "reason": "UK regulator's page for its commissioned studies on repurposing existing offshore hydrocarbon pipelines for CO2, with a methodology and case studies."
+        },
+        {
+          "title": "Offshore Carbon Dioxide pipeline repurposing potential in the UKCS",
+          "url": "https://www.dnv.com/publications/offshore-carbon-dioxide-pipeline-repurposing/",
+          "source": "DNV",
+          "reason": "DNV's report on converting existing North Sea hydrocarbon pipelines to CO2 service: the industry view of the same reuse question."
+        },
+        {
+          "title": "Pipelines May Find New Life Moving Carbon Dioxide",
+          "url": "https://jpt.spe.org/pipelines-may-find-new-life-moving-carbon-dioxide",
+          "source": "Journal of Petroleum Technology",
+          "reason": "Background on the DNV/Carbon Limits screening of about 58,000 km of European pipelines for CO2 reuse, and on running-fracture issues."
+        }
+      ]
     }
   ],
   "related_updates": []
