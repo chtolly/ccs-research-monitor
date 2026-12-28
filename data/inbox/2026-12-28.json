@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-28",
+  "searches_used": 43,
+  "notes": "collector run in sandbox (FRESH); 4 of 22 candidates kept; 4 items from web search; 40 searches + 3 related searches (Christmas week, few new items); Sodir, IEA, OIES blocked so site searches used; Eastern Lights academy skipped (application deadline 23 Dec passed); 20 related links",
+  "items": [
+    {
+      "title": "Infrastrukturprojekt ska möjliggöra transport av avskild koldioxid från Sverige",
+      "title_en": "Infrastructure project to enable transport of captured carbon dioxide from Sweden",
+      "source": "Geological Survey of Sweden (SGU)",
+      "date": "2026-12-17",
+      "url": "https://www.sgu.se/om-sgu/nyheter/2026/december/infrastrukturprojekt-ska-mojliggora-transport-av-avskild-koldioxid-fran-sverige/",
+      "type": "news",
+      "paywalled": false,
+      "category": "nordic_projects",
+      "summary": "SGU has recognised the Malmö CO2 Hub, owned by Nordion Energi AB, as Sweden's first strategic project linked to CO2 storage under the EU Net-Zero Industry Act. The planned facility at the Port of Malmö would receive, temporarily store and load captured CO2 for shipping abroad, for example to Danish North Sea storage. The status sets time limits on permit processes and gives the project a degree of priority; the Skåne County Administrative Board is its contact point.",
+      "why_it_matters": "First NZIA strategic-project status for a Swedish CO2 hub: speeds permitting for a southern-Sweden intermediate storage and ship-loading node feeding Danish storage, a key candidate hub in Nordic network-design models.",
+      "origin": "web_search",
+      "candidate_id": null,
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [
+        {
+          "source": "Carbon Herald",
+          "url": "https://carbonherald.com/sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone/"
+        }
+      ],
+      "related": [
+        {
+          "title": "Large-scale CO2 hub in the Port of Gothenburg",
+          "url": "https://portofgothenburg.com/about/future/co2hub",
+          "source": "Port of Gothenburg",
+          "reason": "Competing open-access Swedish west-coast CO2 hub: alternative intermediate-storage node for Swedish emitters in a hub-location model."
+        },
+        {
+          "title": "State funding brings Malmö CO₂ Hub project closer to realization",
+          "url": "https://www.sysav.se/om-oss/press-och-media/nyheter/state-funding-brings-malmo-co2-hub-project-closer-to-realization/",
+          "source": "Sysav",
+          "reason": "Background on the same hub: SEK 31 million Industriklivet grant and a 2027 FID target, with Sysav as anchor emitter."
+        },
+        {
+          "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+          "url": "https://www.hellenicshippingnews.com/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+          "source": "Hellenic Shipping News",
+          "reason": "Comparable Danish port CO2 reception hub with a long-term port agreement and EU CEF funding: a benchmark for Malmö's commercial set-up."
+        }
+      ]
+    },
+    {
+      "title": "UK And Netherlands Sign Deal To Advance Cross-Border CO2 Storage",
+      "title_en": null,
+      "source": "Carbon Herald",
+      "date": "2026-12-23",
+      "url": "https://carbonherald.com/uk-and-netherlands-sign-deal-to-advance-cross-border-co2-storage/",
+      "type": "news",
+      "paywalled": false,
+      "category": "policy",
+      "summary": "On 16 December the UK and Dutch climate ministers signed a memorandum of understanding under the London Protocol on transporting captured CO2 across the border for permanent geological storage beneath the seabed. The Dutch government calls it an initial step: cross-border shipments cannot start yet, and further arrangements are needed, including on differences between the UK and EU emissions trading systems.",
+      "why_it_matters": "Adds a UK–Netherlands leg to the web of London Protocol arrangements that determines which North Sea cross-border CO2 flows are legally possible in network models; ETS mismatch remains the binding constraint.",
+      "origin": "web_search",
+      "candidate_id": null,
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "UK–Belgium carbon capture, usage and storage arrangement",
+          "url": "https://www.gov.uk/government/publications/uk-belgium-carbon-capture-usage-and-storage-arrangement",
+          "source": "GOV.UK",
+          "reason": "The UK's earlier (June 2026) London Protocol arrangement with Belgium: the template the UK–NL MoU follows."
+        },
+        {
+          "title": "Memorandum of understanding between the governments of Norway and the Netherlands on cross-border transportation of CO2",
+          "url": "https://government.nl/documents/diplomatic-statements/2024/04/15/memorandum-of-understanding-between-the-governments-of-norway-and-the-netherlands-on-cross-border-transportation-of-co2-with-the-purpose-of-permanent-geological-storage",
+          "source": "Government of the Netherlands",
+          "reason": "The Dutch counterpart arrangement with Norway, useful for comparing terms across bilateral CO2 deals."
+        },
+        {
+          "title": "UK-EU ETS linking: a new pathway for cross-border CO₂ transport and storage",
+          "url": "https://cms.law/en/aut/legal-updates/uk-eu-ets-linking-a-new-pathway-for-cross-border-co-transport-and-storage",
+          "source": "CMS",
+          "reason": "Legal analysis of UK–EU ETS linking, the issue the Dutch government says must be resolved before shipments can start."
+        },
+        {
+          "title": "Guidance for Agreements to Transport CO2 Across National Boundaries Under the London Protocol",
+          "url": "https://ieaghg.org/publications/guidance-for-agreements-to-transport-co2-across-national-boundaries-under-the-london-protocol/",
+          "source": "IEAGHG",
+          "reason": "Handbook on drafting London Protocol bilateral agreements like this MoU."
+        }
+      ]
+    },
+    {
+      "title": "Alby PtX And Sundsvall Energi Partner On 170,000-Ton Carbon Capture Facility For e-SAF",
+      "title_en": null,
+      "source": "Carbon Herald",
+      "date": "2026-12-22",
+      "url": "https://carbonherald.com/alby-ptx-and-sundsvall-energi-partner-on-170000-ton-carbon-capture-facility-for-e-saf/",
+      "type": "news",
+      "paywalled": false,
+      "category": "transport",
+      "summary": "Swedish e-fuel developer Alby PtX and utility Sundsvall Energi signed an exclusive collaboration agreement (announced 18 December) to develop a carbon capture facility of up to 170,000 tonnes CO2 per year at the Korstaverket waste-to-energy plant. The CO2 would be liquefied on site and trucked about 115 km to Alby PtX's planned power-to-liquid plant in Ånge municipality to make about 66,000 tonnes of e-SAF a year. Both facilities target FID in 2028 and start-up in 2031.",
+      "why_it_matters": "A concrete inland Swedish truck-based LCO2 chain (115 km, ~170 kt/yr) and a utilisation sink that competes with storage for biogenic CO2: useful data for mode-choice and source–sink allocation models.",
+      "origin": "web_search",
+      "candidate_id": null,
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Enova åpner ny støtteordning for karbonfangst",
+          "url": "https://www.tu.no/artikler/enova-apner-ny-stotteordning-for-karbonfangst/572465",
+          "source": "Teknisk Ukeblad",
+          "reason": "Norway's new Enova scheme also supports CO2 receiving terminals for truck deliveries: policy support for the same truck-based logistics."
+        },
+        {
+          "title": "Aviation fuel from carbon dioxide? Finnair is supporting its path to reality",
+          "url": "https://www.finnair.com/se-en/bluewings/sustainability/aviation-fuel-from-carbon-dioxide--finnair-is-supporting-its-path-to-reality-4325406",
+          "source": "Finnair",
+          "reason": "Finnish eSAF pilot using biogenic CO2: another Nordic demand sink for captured biogenic CO2."
+        }
+      ]
+    },
+    {
+      "title": "Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses",
+      "title_en": null,
+      "source": "Northern Lights",
+      "date": "2026-12-22",
+      "url": "https://norlights.com/news/nine-new-co%e2%82%82-storage-tanks-installed-as-northern-lights-phase-2-expansion-progresses/",
+      "type": "news",
+      "paywalled": false,
+      "category": "ships_ports",
+      "summary": "Northern Lights has installed nine new CO2 storage tanks at its Øygarden receiving terminal as part of Phase 2, which will raise transport and storage capacity from 1.5 to more than 5 million tonnes per year. 2026 work also covered processing facilities, pumps, electrical infrastructure and a second jetty for larger carriers, and two subsea structures were installed at Aurora in August. Two more injection wells are to be drilled in 2027; Phase 2 is co-funded by the EU Connecting Europe Facility.",
+      "why_it_matters": "Expands intermediate storage and berth capacity at Europe's main open-access CO2 receiving terminal, directly changing terminal-capacity constraints and ship-scheduling assumptions in North Sea network models.",
+      "origin": "candidate",
+      "candidate_id": "4465cd8f21",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Northern Lights expands the fleet with four more CO₂ ships",
+          "url": "https://norlights.com/news/northern-lights-expands-the-fleet-with-four-more-co%e2%82%82-ships/",
+          "source": "Northern Lights",
+          "reason": "The shipping side of the same Phase 2 expansion: four more chartered LCO2 carriers toward 5 Mt/yr."
+        },
+        {
+          "title": "DNV and Partners commence second phase of low-pressure CO₂ ship transport project",
+          "url": "https://www.dnv.com/news/2026/dnv-and-partners-commence-second-phase-of-low-pressure-co-ship-transport-project/",
+          "source": "DNV",
+          "reason": "Low-pressure CO2 shipping research that could change carrier and terminal tank design for future expansions."
+        },
+        {
+          "title": "DNV assessment advances Aker BP and Höegh Evi's ship-based CO₂ transport and offshore injection concept",
+          "url": "https://www.dnv.com/news/2026/dnv-assessment-advances-aker-bp-and-hoegh-evis-ship-based-co2-transport-and-offshore-injection-concept/",
+          "source": "DNV",
+          "reason": "Alternative chain design that bypasses an onshore terminal via direct ship-to-well injection."
+        }
+      ]
+    },
+    {
+      "title": "Eni wins Dutch approval for offshore carbon capture project",
+      "title_en": null,
+      "source": "Upstream",
+      "date": "2026-12-21",
+      "url": "https://www.upstreamonline.com/carbon-capture/eni-wins-dutch-approval-for-offshore-carbon-capture-project/2-1-2092265",
+      "type": "news",
+      "paywalled": true,
+      "category": "policy",
+      "summary": "Upstream reports that the Dutch Ministry of Climate and Green Growth has granted Eni CCUS Holding and partners a permit for the L10-CCS project, allowing permanent storage of up to 100 million tonnes of CO2 in depleted gas reservoirs on the Dutch Continental Shelf. The project is designed for up to 5 million tonnes per year, with first injection expected in 2030 or 2031 subject to a final investment decision.",
+      "why_it_matters": "Adds a permitted 5 Mt/yr North Sea storage site linked to the Aramis system, increasing the competing storage capacity available to Nordic and NW European emitters.",
+      "origin": "candidate",
+      "candidate_id": "83bed7fe55",
+      "authors": null,
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "European energy leaders sign MoU to develop major cross border CO₂ infrastructure between Germany and the Netherlands",
+          "url": "https://oge.net/en/press-releases/2026/european-energy-leaders-sign-mou",
+          "source": "OGE",
+          "reason": "Eni is among the partners of the Delta Rhine Corridor pipeline that would bring German CO2 to Dutch stores such as L10."
+        },
+        {
+          "title": "Aramis takes next step towards investment decision",
+          "url": "https://www.gasunie.nl/en/news/aramis-takes-next-step-towards-investment-decision",
+          "source": "Gasunie",
+          "reason": "The Aramis transport backbone to which the L10 store is linked."
+        },
+        {
+          "title": "Dutch CO₂ Storage Project L10CCS Reaches FEED Phase",
+          "url": "https://www.oedigital.com/news/510091-dutch-co-storage-project-l10ccs-reaches-feed-phase",
+          "source": "Offshore Engineer",
+          "reason": "Earlier project history of L10CCS under Neptune Energy."
+        }
+      ]
+    },
+    {
+      "title": "The Costs and Benefits of Independent Regulation of Carbon Capture and Storage Transport Networks: Prices, Entry, and Access",
+      "title_en": null,
+      "source": "KAPSARC",
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.30573/ks--2026-rt04",
+      "type": "report",
+      "paywalled": false,
+      "category": "research",
+      "summary": "This KAPSARC paper gives a qualitative assessment of the costs and benefits of independent economic regulation of CCS pipeline transport networks and examines the regulatory paths chosen by a range of jurisdictions. It concludes that the benefits of independent economic regulation for CCS pipeline networks are lower than for traditional electricity or gas utilities.",
+      "why_it_matters": "Bears directly on how tariffs, entry and third-party access are modelled in CO2 network design, and on the EU debate about regulating CO2 transport as a natural monopoly.",
+      "origin": "candidate",
+      "candidate_id": "8badef23c4",
+      "authors": "Jeremy Rothfield, Simon Wheatley",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Carbon capture, usage and storage (CCUS): Ensuring fair access to CO2 infrastructure (accessible webpage)",
+          "url": "https://www.gov.uk/government/consultations/carbon-capture-usage-and-storage-ccus-ensuring-fair-access-to-co2-infrastructure/carbon-capture-usage-and-storage-ccus-ensuring-fair-access-to-co2-infrastructure-accessible-webpage",
+          "source": "GOV.UK",
+          "reason": "UK consultation on third-party access to CO2 pipelines and stores under economic regulation: a live case of the question the paper studies."
+        },
+        {
+          "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+          "url": "https://www.catf.us/de/resource/building-future-proof-co2-transport-infrastructure-europe",
+          "source": "Clean Air Task Force",
+          "reason": "Argues the opposite emphasis for the EU: a common framework for fair access and network planning."
+        }
+      ]
+    },
+    {
+      "title": "Markedsrapport om CO₂-håndtering",
+      "title_en": "Market report on CO₂ management",
+      "source": "Gassnova",
+      "date": "2026-12-18",
+      "url": "https://gassnova.no/nyheter/markedsrapport-om-co%e2%82%82-handtering",
+      "type": "report",
+      "paywalled": false,
+      "category": "nordic_projects",
+      "summary": "Gassnova has delivered a report to Norway's Ministry of Energy on the market for CO2 management in Europe (public version dated 27 November 2026). It finds the market has developed considerably, largely due to Langskip, but remains immature and uneven; projects proceed when technical feasibility, access to transport and storage, and sufficient revenue coincide. Gassnova expects support schemes to be needed alongside EU ETS for a long time, and notes that several Norwegian emitters, especially smaller ones, still lack a transport and storage solution.",
+      "why_it_matters": "State-agency map of Norwegian capture projects and their barriers; the finding that smaller emitters lack transport and storage access points straight at aggregation hubs and shared logistics.",
+      "origin": "web_search",
+      "candidate_id": null,
+      "authors": "Gassnova SF",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": [
+        {
+          "title": "Enova åpner ny støtteordning for karbonfangst",
+          "url": "https://www.tu.no/artikler/enova-apner-ny-stotteordning-for-karbonfangst/572465",
+          "source": "Teknisk Ukeblad",
+          "reason": "The new Norwegian support scheme for capture and CO2 receiving terminals that the report's industry interviews refer to."
+        },
+        {
+          "title": "CO₂-transport og -lagring er avgjørende for oppskalering av CCS",
+          "url": "https://ccsnorway.com/no/co2-transport-lagring-oppskalering-ccs",
+          "source": "CCS Norway (Gassnova)",
+          "reason": "Companion Langskip knowledge-sharing piece on shared infrastructure, flexible shipping and hubs."
+        },
+        {
+          "title": "International Carbon Dioxide Flows",
+          "url": "https://ieaghg.org/publications/international-carbon-dioxide-flows/",
+          "source": "IEAGHG",
+          "reason": "Outlook on cross-border CO2 flows to 2035 and 2050, the demand side for Norwegian storage."
+        }
+      ]
+    },
+    {
+      "title": "Assessing CCUS deployment readiness and phased cluster pathways for coal-fired power plants in northern Anhui, China",
+      "title_en": null,
+      "source": "Sustainable Energy Technologies and Assessments",
+      "date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.seta.2026.105763",
+      "type": "paper",
+      "paywalled": false,
+      "category": "research",
+      "summary": "The title indicates an assessment of CCUS deployment readiness and phased cluster development pathways for coal-fired power plants in northern Anhui, China. The abstract is not yet available.",
+      "why_it_matters": "Phased cluster pathway methods are transferable to staging hub-and-spoke CO2 networks in the Nordic region.",
+      "origin": "candidate",
+      "candidate_id": "c4484e493c",
+      "authors": "Zeping He, Miaomiao Guo, Qiyi Zhang, Zhongpeng Wang, Yibin Huang",
+      "event_date": null,
+      "also_reported_by": [],
+      "related": []
+    }
+  ],
+  "related_updates": []
+}
