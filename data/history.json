@@ -1,5 +1,284 @@
 [
  {
+  "id": "587f5af75b",
+  "url": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+  "doi": "10.1016/j.applthermaleng.2026.134511",
+  "title": "Exergo-economic optimization of source-to-sink CO2 transport through a decommissioned pipeline",
+  "date": "2026-12-28",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "ea9ac0de3e",
+  "url": "https://doi.org/10.1021/acs.energyfuels.6c04776",
+  "doi": "10.1021/acs.energyfuels.6c04776",
+  "title": "Optimization of CO2 Capture, Transport, and Storage Networks with Integrated Technology Selection",
+  "date": "2026-12-28",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "c4484e493c",
+  "url": "https://doi.org/10.1016/j.seta.2026.105763",
+  "doi": "10.1016/j.seta.2026.105763",
+  "title": "Assessing CCUS deployment readiness and phased cluster pathways for coal-fired power plants in northern Anhui, China",
+  "date": "2026-12-23",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "4465cd8f21",
+  "url": "https://norlights.com/news/nine-new-co%e2%82%82-storage-tanks-installed-as-northern-lights-phase-2-expansion-progresses/",
+  "doi": "",
+  "title": "Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses",
+  "date": "2026-12-22",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "83bed7fe55",
+  "url": "https://www.upstreamonline.com/carbon-capture/eni-wins-dutch-approval-for-offshore-carbon-capture-project/2-1-2092265",
+  "doi": "",
+  "title": "Eni wins Dutch approval for offshore carbon capture project",
+  "date": "2026-12-21",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "8badef23c4",
+  "url": "https://doi.org/10.30573/ks--2026-rt04",
+  "doi": "10.30573/ks--2026-rt04",
+  "title": "The Costs and Benefits of Independent Regulation of Carbon Capture and Storage Transport Networks: Prices, Entry, and Access",
+  "date": "2026-12-21",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "88a0db6720",
+  "url": "https://gassnova.no/nyheter/markedsrapport-om-co%e2%82%82-handtering",
+  "doi": "",
+  "title": "Markedsrapport om CO₂-håndtering",
+  "date": "2026-12-18",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "b8e084be99",
+  "url": "https://www.sgu.se/om-sgu/nyheter/2026/december/infrastrukturprojekt-ska-mojliggora-transport-av-avskild-koldioxid-fran-sverige/",
+  "doi": "",
+  "title": "Infrastrukturprojekt ska möjliggöra transport av avskild koldioxid från Sverige",
+  "date": "2026-12-17",
+  "status": "published",
+  "digest_date": "2026-12-28"
+ },
+ {
+  "id": "754a5a33b0",
+  "url": "https://www.energyconnects.com/news/renewables/2026/december/uk-rolls-back-net-zero-with-carbon-capture-cuts-to-fund-houses/",
+  "doi": "",
+  "title": "UK Rolls Back Net Zero With Carbon Capture Cuts to Fund Houses",
+  "date": "2026-12-18",
+  "status": "published",
+  "digest_date": "2026-12-21"
+ },
+ {
+  "id": "d13d43a166",
+  "url": "https://doi.org/10.1016/j.jpse.2026.100668",
+  "doi": "10.1016/j.jpse.2026.100668",
+  "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
+  "date": "2026-12-18",
+  "status": "published",
+  "digest_date": "2026-12-21"
+ },
+ {
+  "id": "6020b15a79",
+  "url": "https://www.porthosco2.nl/en/porthos-gasunie-and-ebn-set-out-agreements-regarding-the-operational-phase/",
+  "doi": "",
+  "title": "Porthos, Gasunie and EBN set out agreements regarding the operational phase",
+  "date": "2026-12-15",
+  "status": "published",
+  "digest_date": "2026-12-21"
+ },
+ {
+  "id": "29fcfe6f93",
+  "url": "https://carbon-pulse.com/581493/",
+  "doi": "",
+  "title": "EU CO2 infrastructure package kicked further into the long grass",
+  "date": "2026-12-14",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "60aacaff2f",
+  "url": "https://www.pipeline-journal.net/news/ozona-ccs-anchor-permian-platform-acquisition-181-mile-co2-pipeline-system",
+  "doi": "",
+  "title": "Ozona CCS to Anchor Permian Platform with Acquisition of 181-mile CO2 Pipeline System",
+  "date": "2026-12-14",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "6827449974",
+  "url": "https://carbonmanagementeurope.org/event/co2-storage-reservoir-modelling-webinar/",
+  "doi": "",
+  "title": "Introduction to fit-for-purpose CO₂ storage reservoir modelling",
+  "date": "2026-12-14",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "a1759284f9",
+  "url": "https://ieaghg.org/events/co2-conditioning-technologies-strategies/",
+  "doi": "",
+  "title": "CO2 Conditioning Technologies: Strategies & Cost Consideration for Commercial Deployment",
+  "date": "2026-12-14",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "be209a9cef",
+  "url": "https://www.hellenicshippingnews.com/from-validation-to-scale-advancing-low-pressure-co%e2%82%82-shipping-for-the-next-generation-of-ccs/",
+  "doi": "",
+  "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
+  "date": "2026-12-13",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "1a0ddd5043",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002707?dgcid=rss_sd_all",
+  "doi": "",
+  "title": "A source–sink matching scheme for onshore carbon capture and offshore storage in Fujian, China",
+  "date": "2026-12-09",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "4e9e0f50ea",
+  "url": "https://gigaccs.no/news/ccs-a-priority-in-norways-new-energy-research-strategy/",
+  "doi": "",
+  "title": "CCS a priority in Norway’s new energy research strategy",
+  "date": "2026-12-09",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "9c0f32d919",
+  "url": "https://doi.org/10.1016/j.jclepro.2026.150168",
+  "doi": "10.1016/j.jclepro.2026.150168",
+  "title": "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
+  "date": "2026-12-08",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "c2186f9f04",
+  "url": "https://doi.org/10.1016/j.clscn.2026.100388",
+  "doi": "10.1016/j.clscn.2026.100388",
+  "title": "Application of Shapley value and risk-sharing contracts to coordinate a sustainable supply chain implementing carbon capture and utilisation",
+  "date": "2026-12-08",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "c3ca3dfd29",
+  "url": "https://gigaccs.no/event/tccs-14/",
+  "doi": "",
+  "title": "TCCS-14",
+  "date": "2026-12-06",
+  "status": "published",
+  "digest_date": "2026-12-14"
+ },
+ {
+  "id": "0040d6e1c9",
+  "url": "https://gigaccs.no/event/webinar/virtual-book-launch-legal-frameworks-for-carbon-capture-and-storage-ccs-and-carbon-dioxide-removal-cdr/",
+  "doi": "",
+  "title": "Virtual book launch: “Legal Frameworks for Carbon Capture and Storage (CCS) and Carbon Dioxide Removal (CDR)”",
+  "date": "2026-12-07",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "43deea7cc2",
+  "url": "https://www.catf.us/2026/12/article-23-progress-reports-under-scrutiny/",
+  "doi": "",
+  "title": "Article 23 progress reports under scrutiny: Obligated entities indicate strong growth in the storage project pipeline, despite uneven commitment",
+  "date": "2026-12-07",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "d68bbdb458",
+  "url": "https://carbon-pulse.com/579000/",
+  "doi": "",
+  "title": "Cheaper bioCCS will dominate EU’s carbon removal buying up to 2040 -study",
+  "date": "2026-12-07",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "dd24c81e53",
+  "url": "https://ieaghg.org/news/ghgt-18-panel-6-the-role-of-insurance-in-scaling-up-ccs/",
+  "doi": "",
+  "title": "GHGT-18 Panel 6: The Role of Insurance in Scaling Up CCS",
+  "date": "2026-12-07",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "d377a5ff4a",
+  "url": "https://www.doi.dk/en/ccs/artikel/co-terminalprojekt-i-aalborg-skifter-haender",
+  "doi": "",
+  "title": "CO₂-terminalprojekt i Aalborg skifter hænder",
+  "date": "2026-12-04",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "268100da3a",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+  "doi": "",
+  "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+  "date": "2026-12-03",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "ca514ec688",
+  "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+  "doi": "",
+  "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+  "date": "2026-12-02",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "e5baa953d7",
+  "url": "https://www.nstauthority.co.uk/news-publications/five-awards-in-second-carbon-storage-licensing-round/",
+  "doi": "",
+  "title": "Five awards in second carbon storage licensing round",
+  "date": "2026-12-02",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "2ebe452017",
+  "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/",
+  "doi": "",
+  "title": "Germany’s offshore carbon storage legislation faces legal challenge",
+  "date": "2026-12-01",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
+  "id": "23b1731c9e",
+  "url": "https://doi.org/10.1080/03088839.2026.2769465",
+  "doi": "10.1080/03088839.2026.2769465",
+  "title": "The role of European ports in carbon capture, utilization, and storage systems",
+  "date": "2026-11-30",
+  "status": "published",
+  "digest_date": "2026-12-07"
+ },
+ {
   "id": "bc450d6cf2",
   "url": "https://carbonmanagementeurope.org/publication/joint-letter-ipcei-industrial-carbon-management/",
   "doi": "",
