@@ -19,6 +19,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Can the review space still save to GitHub?
+        env:
+          REVIEW_INGEST_KEY: ${{ secrets.REVIEW_INGEST_KEY }}
+        run: |
+          API=$(python3 -c "import yaml;print(yaml.safe_load(open('config.yaml'))['review']['api_url'])")
+          CODE=$(curl -s -o /tmp/gh_check.json -w '%{http_code}' -H "x-ingest-key: $REVIEW_INGEST_KEY" "$API/api/agent/github-check")
+          cat /tmp/gh_check.json; echo
+          if [ "$CODE" != "200" ]; then
+            echo "::error::The review space cannot save to GitHub (HTTP $CODE). Approvers will get an error when they approve or remove items."
+            echo "::error::Most likely the GitHub key has expired: make a new one and run: npx wrangler secret put GITHUB_TOKEN --config api/wrangler.jsonc (in editor/)."
+            exit 1
+          fi
       - name: Was this week's run published?
         run: |
           # The run happens on Monday; a check started later in the week (GitHub can be late) checks that Monday.

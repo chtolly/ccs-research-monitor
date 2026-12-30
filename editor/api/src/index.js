@@ -120,6 +120,8 @@ async function route(request, env, url) {
   // Agent endpoints (called by GitHub Actions with the ingest key)
   if (p === "/api/agent/ingest" && M === "POST") { requireAgent(request, env); return ingest(env, await body(request)); }
   if (p === "/api/agent/state" && M === "GET") { requireAgent(request, env); return agentState(env); }
+  // Weekly safety check: can the review space still save to GitHub? (reads config.yaml with the save key)
+  if (p === "/api/agent/github-check" && M === "GET") { requireAgent(request, env); await github(env, "GET", "config.yaml"); return json({ ok: true }); }
 
   const me = await person(request, env);
   if (p === "/api/me" && M === "GET") return json(me);
