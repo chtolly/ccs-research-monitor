@@ -1,0 +1,49 @@
+{
+ "id": "ca514ec688",
+ "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+ "title_en": null,
+ "source": "European Commission – DG CLIMA",
+ "date": "2026-12-02",
+ "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "The Commission announced the first signed and planned offtake agreements under the EU CRCF Buyers' Club: over €120 million from 24 corporate buyers for more than 390,000 tonnes of removals from 13 projects in seven countries, including Denmark, Norway and Sweden. The purchases cover BioCCS, DACCS and biochar; Stockholm Exergi's BECCS project is named. DG CLIMA says further agreements will be announced at regular intervals.",
+ "why_it_matters": "Voluntary removal offtakes are a revenue stream for Nordic BioCCS emitters, which affects how much CO2 enters shipping and storage chains such as Northern Lights.",
+ "candidate_id": "ca514ec688",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Carbon Management Europe",
+   "url": "https://carbonmanagementeurope.org/first-eu-buyers-club-purchases-of-carbon-removals-send-strong-signal-of-market-demand/"
+  }
+ ],
+ "related": [
+  {
+   "title": "Certification methodologies - Climate Action - European Commission",
+   "url": "https://climate.ec.europa.eu/areas-action/carbon-removals-and-carbon-farming/certification-methodologies_en",
+   "source": "European Commission",
+   "reason": "The CRCF methodologies (BioCCS, DACCS, biochar) that define which removals buyers can count."
+  },
+  {
+   "title": "Swedish Energy Agency grants SEK 9.3 billion to store 5.75 million tonnes of biogenic carbon dioxide",
+   "url": "https://www.energimyndigheten.se/en/news/2026/swedish-energy-agency-grants-sek-9.3-billion-to-store-5.75-million-tonnes-of-biogenic-carbon-dioxide/",
+   "source": "Swedish Energy Agency",
+   "reason": "Sweden's second bio-CCS reverse auction: the state-backed revenue stream that Nordic BioCCS projects stack with voluntary removal sales."
+  },
+  {
+   "title": "Stockholm Exergi: Where carbon turns to stone",
+   "url": "https://www.nib.int/articles/stockholm-exergi-where-carbon-turns-to-stone",
+   "source": "Nordic Investment Bank",
+   "reason": "Shows the actual financing stack (state support, Innovation Fund grant, NIB loan) of the largest Nordic BioCCS project."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}

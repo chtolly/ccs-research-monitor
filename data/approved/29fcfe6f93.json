@@ -1,0 +1,38 @@
+{
+ "id": "29fcfe6f93",
+ "title": "EU CO2 infrastructure package kicked further into the long grass",
+ "title_en": null,
+ "source": "Carbon Pulse",
+ "date": "2026-12-14",
+ "url": "https://carbon-pulse.com/581493/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "Carbon Pulse reports that the European Commission's long-anticipated proposal on cross-border CO2 transport may be delayed beyond Q1 2027. Even if it is not, member states are unlikely to engage with it before the second half of 2027. The full article is paywalled; this summary is based on the public teaser only.",
+ "why_it_matters": "A later EU framework for third-party access and cross-border CO2 transport prolongs regulatory uncertainty for Nordic shipping and pipeline network plans that depend on cross-border flows.",
+ "candidate_id": "29fcfe6f93",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Commission launches public consultation on CO2 markets and infrastructure",
+   "url": "https://energy.ec.europa.eu/news/commission-launches-public-consultation-co2-markets-and-infrastructure-2025-10-06_en",
+   "source": "European Commission",
+   "reason": "The 2025 consultation that started the CO2 markets and infrastructure initiative now reported as delayed."
+  },
+  {
+   "title": "Recommendations for the CO₂ markets and transportation infrastructure: Response to the European Commission's questionnaire",
+   "url": "https://carbonmanagementeurope.org/publication/recommendations-co2-markets-transportation-infrastructure",
+   "source": "Carbon Management Europe",
+   "reason": "Industry's asks for the delayed package: third-party access, light-touch rules for CO2 pipelines and storage."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T21:29:25Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T21:29:25Z"
+}

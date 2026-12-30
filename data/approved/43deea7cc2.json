@@ -1,0 +1,55 @@
+{
+ "id": "43deea7cc2",
+ "title_en": null,
+ "paywalled": false,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Carbon Pulse",
+   "url": "https://carbon-pulse.com/579064/"
+  }
+ ],
+ "title": "Article 23 progress reports under scrutiny: Obligated entities indicate strong growth in the storage project pipeline, despite uneven commitment",
+ "source": "Clean Air Task Force (CATF)",
+ "date": "2026-12-07",
+ "url": "https://www.catf.us/2026/12/article-23-progress-reports-under-scrutiny/",
+ "type": "news",
+ "category": "policy",
+ "summary": "A CATF briefing (Article 23 Watch) analyses the first progress reports of all 44 oil and gas producers obligated under Article 23 of the Net-Zero Industry Act. It identifies 31 CO₂ storage projects in ten Member States, with about 33 Mt/yr of reported capacity that could count toward the EU's 50 Mt/yr injection target for 2030, roughly two-thirds of it. Attribution of capacity to individual entities is often unclear, and many tie storage delivery to the wider CO₂ value chain.",
+ "why_it_matters": "Updated EU storage-supply figures (sites, countries, capacity) are direct inputs for sizing sink capacity and competition for Nordic shipping routes in 2030 network scenarios.",
+ "candidate_id": "43deea7cc2",
+ "related": [
+  {
+   "title": "The EU's 2030 carbon storage target",
+   "url": "https://climate.ec.europa.eu/eu-action/industrial-carbon-management/eus-2030-carbon-storage-target_en",
+   "source": "European Commission",
+   "reason": "The Commission's page on the 50 Mt/yr target and the annual reporting duty these progress reports come from."
+  },
+  {
+   "title": "Annual Report: The first year of Article 23",
+   "url": "https://www.catf.us/2026/03/annual-report-the-first-year-of-article-23/",
+   "source": "Clean Air Task Force",
+   "reason": "Earlier Article 23 Watch assessment, a baseline for comparing the new figures."
+  },
+  {
+   "title": "CO2 injection capacity obligations under the Net-Zero Industry Act and oil and gas production in the EU",
+   "url": "https://www.ibanet.org/co2-injection-capacity-obligations-net-zer0-industry-act",
+   "source": "International Bar Association",
+   "reason": "Legal analysis arguing the obligation may be unworkable until the wider value chain is coordinated."
+  },
+  {
+   "title": "Policy vs. Practicality: assessing the feasibility of meeting NZIA Article 23",
+   "url": "https://www.woodmac.com/ja/news/opinion/policy-vs-practicality-assessing-the-feasibility-of-meeting-nzia-article-23/",
+   "source": "Wood Mackenzie",
+   "reason": "A 2025 consultancy estimate of the pipeline gap against the 2030 target, for comparison."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T16:05:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T16:05:23Z"
+}

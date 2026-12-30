@@ -1,0 +1,38 @@
+{
+ "id": "268100da3a",
+ "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+ "title_en": null,
+ "source": "European Commission",
+ "date": "2026-12-03",
+ "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "The Commission opened five new Innovation Fund calls with a total budget of €5.2 billion from EU ETS revenues. According to CINEA's calls page, the 2026 round includes an SME call, a Maritime call and a Net-Zero Technologies call; carbon capture, use and storage is among the Fund's eligible sectors, and the Maritime and Net-Zero Technologies calls close on 22 April 2027.",
+ "why_it_matters": "The main EU grant route for CO2 capture, shipping and storage projects; Nordic chains such as Atlas and Beccs Stockholm were funded through earlier rounds.",
+ "candidate_id": "268100da3a",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "EU Innovation Fund awards EUR 223 million to Aker BP and Höegh Evi for the Atlas CO2 transport and storage project",
+   "url": "https://www.prnewswire.com/news-releases/eu-innovation-fund-awards-eur-223-million-to-aker-bp-and-hoegh-evi-for-the-atlas-co2-transport-and-storage-project-302913891.html",
+   "source": "Aker BP / Höegh Evi (PR Newswire)",
+   "reason": "Most recent Innovation Fund award to a Nordic ship-based CO2 transport and storage network; shows what the NZT call funds."
+  },
+  {
+   "title": "Ravenna CCS selected under the European Innovation Fund",
+   "url": "https://www.eni.com/en-IT/media/press-release/2026/10/ravenna-ccs-selected-under-the-european-innovation-fund.html",
+   "source": "Eni",
+   "reason": "Another IF25 large-scale award, for a multimodal CO2 transport and storage hub in the Adriatic."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}

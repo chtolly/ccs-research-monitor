@@ -1,0 +1,50 @@
+{
+ "id": "b8e084be99",
+ "title": "Infrastrukturprojekt ska möjliggöra transport av avskild koldioxid från Sverige",
+ "title_en": "Infrastructure project to enable transport of captured carbon dioxide from Sweden",
+ "source": "Geological Survey of Sweden (SGU)",
+ "date": "2026-12-17",
+ "url": "https://www.sgu.se/om-sgu/nyheter/2026/december/infrastrukturprojekt-ska-mojliggora-transport-av-avskild-koldioxid-fran-sverige/",
+ "type": "news",
+ "paywalled": false,
+ "category": "nordic_projects",
+ "summary": "SGU has recognised the Malmö CO2 Hub, owned by Nordion Energi AB, as Sweden's first strategic project linked to CO2 storage under the EU Net-Zero Industry Act. The planned facility at the Port of Malmö would receive, temporarily store and load captured CO2 for shipping abroad, for example to Danish North Sea storage. The status sets time limits on permit processes and gives the project a degree of priority; the Skåne County Administrative Board is its contact point.",
+ "why_it_matters": "First NZIA strategic-project status for a Swedish CO2 hub: speeds permitting for a southern-Sweden intermediate storage and ship-loading node feeding Danish storage, a key candidate hub in Nordic network-design models.",
+ "candidate_id": null,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Carbon Herald",
+   "url": "https://carbonherald.com/sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone/"
+  }
+ ],
+ "related": [
+  {
+   "title": "Large-scale CO2 hub in the Port of Gothenburg",
+   "url": "https://portofgothenburg.com/about/future/co2hub",
+   "source": "Port of Gothenburg",
+   "reason": "Competing open-access Swedish west-coast CO2 hub: alternative intermediate-storage node for Swedish emitters in a hub-location model."
+  },
+  {
+   "title": "State funding brings Malmö CO₂ Hub project closer to realization",
+   "url": "https://www.sysav.se/om-oss/press-och-media/nyheter/state-funding-brings-malmo-co2-hub-project-closer-to-realization/",
+   "source": "Sysav",
+   "reason": "Background on the same hub: SEK 31 million Industriklivet grant and a 2027 FID target, with Sysav as anchor emitter."
+  },
+  {
+   "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+   "url": "https://www.hellenicshippingnews.com/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+   "source": "Hellenic Shipping News",
+   "reason": "Comparable Danish port CO2 reception hub with a long-term port agreement and EU CEF funding: a benchmark for Malmö's commercial set-up."
+  }
+ ],
+ "date_unconfirmed": true,
+ "found_by": "web_search",
+ "run_date": "2026-12-28",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T05:15:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T05:15:23Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "6827449974",
+ "title": "Introduction to fit-for-purpose CO₂ storage reservoir modelling",
+ "title_en": null,
+ "source": "Carbon Management Europe",
+ "date": "2026-12-14",
+ "url": "https://carbonmanagementeurope.org/event/co2-storage-reservoir-modelling-webinar/",
+ "type": "event",
+ "paywalled": false,
+ "category": "events",
+ "summary": "Online webinar on 20 January 2027 (13:00–14:30 UTC) organised by Carbon Management Europe with TNO and SCCS, supported by IEAGHG. Speakers from TNO, SCCS and Carbon Management Europe cover reservoir simulation for capacity, injectivity and pressure build-up, fit-for-purpose model design, and building confidence through uncertainty analysis and history matching.",
+ "why_it_matters": "Storage capacity and injectivity estimates are key sink-side inputs (and uncertainties) in source–sink network optimisation.",
+ "candidate_id": "6827449974",
+ "authors": null,
+ "event_date": "2027-01-20",
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
+   "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
+   "source": "IEAGHG",
+   "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
+  },
+  {
+   "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
+   "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
+   "source": "Geological Survey of Sweden (SGU)",
+   "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
+  },
+  {
+   "title": "Unlocking Europe’s CO2 Storage Potential",
+   "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
+   "source": "Clean Air Task Force",
+   "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

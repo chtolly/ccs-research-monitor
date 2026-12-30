@@ -1,0 +1,33 @@
+{
+ "id": "4465cd8f21",
+ "candidate_id": "4465cd8f21",
+ "also_reported_by": [],
+ "found_by": "candidate",
+ "run_date": "2026-12-28",
+ "title": "Nine new CO₂ storage tanks installed as Northern Lights Phase 2 expansion progresses",
+ "title_en": null,
+ "url": "https://norlights.com/news/nine-new-co%e2%82%82-storage-tanks-installed-as-northern-lights-phase-2-expansion-progresses/",
+ "source": "Northern Lights",
+ "date": "2026-12-22",
+ "category": "ships_ports",
+ "type": "news",
+ "summary": "Northern Lights has installed nine new CO2 storage tanks at its Øygarden receiving terminal as part of Phase 2, which will raise transport and storage capacity from 1.5 to more than 5 million tonnes per year. 2026 work also covered processing facilities, pumps, electrical infrastructure and a second jetty for larger carriers, and two subsea structures were installed at Aurora in August. Two more injection wells are to be drilled in 2027; Phase 2 is co-funded by the EU Connecting Europe Facility.",
+ "why_it_matters": "Expands intermediate storage and berth capacity at Europe's main open-access CO2 receiving terminal, directly changing terminal-capacity constraints and ship-scheduling assumptions in North Sea network models.",
+ "authors": null,
+ "event_date": null,
+ "paywalled": false,
+ "doi": null,
+ "related": [
+  {
+   "title": "Northern Lights expands the fleet with four more CO₂ ships",
+   "url": "https://norlights.com/news/northern-lights-expands-the-fleet-with-four-more-co%e2%82%82-ships/",
+   "source": "Northern Lights",
+   "reason": "The shipping side of the same Phase 2 expansion: four more chartered LCO2 carriers toward 5 Mt/yr."
+  }
+ ],
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T05:15:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T05:15:23Z"
+}

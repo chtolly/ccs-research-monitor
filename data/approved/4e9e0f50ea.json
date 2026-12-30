@@ -1,0 +1,44 @@
+{
+ "id": "4e9e0f50ea",
+ "title": "CCS a priority in Norway’s new energy research strategy",
+ "title_en": null,
+ "source": "gigaCCS (SINTEF-led research centre)",
+ "date": "2026-12-09",
+ "url": "https://gigaccs.no/news/ccs-a-priority-in-norways-new-energy-research-strategy/",
+ "type": "news",
+ "paywalled": false,
+ "category": "research",
+ "summary": "Energi2050, the national strategy body for energy research under the Ministry of Energy, presented Norway's first energy research strategy covering the whole energy field to Energy Minister Terje Aasland on 1 December 2026. CCS is one of ten priority areas, with CO2 management among seven technology areas, and the strategy recommends a predictable multi-year increase in energy research funding.",
+ "why_it_matters": "Sets the direction of Norwegian public research funding for CO2 management, including transport and storage, for the coming years: relevant for SINTEF/NTNU project calls and partners.",
+ "candidate_id": "4e9e0f50ea",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "49 millioner kroner til CO2-fangst og -lagring",
+   "url": "https://www.forskningsradet.no/nyheter/2025/49-millioner-kroner-til-co2-fangst-og--lagring/",
+   "source": "Research Council of Norway",
+   "reason": "Recent Research Council funding for five CO2 handling projects: the kind of portfolio the new Energi2050 priorities will steer."
+  },
+  {
+   "title": "The entire CCS value chain must be considered as one system",
+   "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
+  },
+  {
+   "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
+   "url": "https://npf.no/konferansen/ccs-2026/",
+   "source": "Norsk Petroleumsforening",
+   "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "60aacaff2f",
+ "title": "Ozona CCS to Anchor Permian Platform with Acquisition of 181-mile CO2 Pipeline System",
+ "title_en": null,
+ "source": "Pipeline Technology Journal",
+ "date": "2026-12-14",
+ "url": "https://www.pipeline-journal.net/news/ozona-ccs-anchor-permian-platform-acquisition-181-mile-co2-pipeline-system",
+ "type": "news",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "Ozona CCS has agreed to buy the Trinity CO2 Pipeline System, about 181 miles of existing CO2 pipeline in West Texas and New Mexico (the 101-mile West Texas, 54-mile Llano and 27-mile Wellman pipelines), subject to approvals and closing conditions. Ozona plans to add gathering lines, compression, laterals and interconnections, linking CO2 sources to enhanced oil recovery and permanent storage, and says reusing the network reduces the need for new construction and permitting risk. Its initial project targets about 1 Mt CO2 per year, with FID targeted for Q1 2027.",
+ "why_it_matters": "A real-world case of building a CO2 network around acquired existing pipe rather than new build, relevant to reuse-versus-new-build choices in network design models.",
+ "candidate_id": "60aacaff2f",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Repurposing existing pipelines for CO2 transport: A techno-economic decision framework",
+   "url": "https://www.pgjonline.com/magazine/2026/november-2026-vol-253-no-11/features/repurposing-existing-pipelines-for-co2-transport-a-techno-economic-decision-framework",
+   "source": "Pipeline & Gas Journal",
+   "reason": "DNV framework for deciding when reusing an existing line beats a new build, the same trade-off Ozona cites."
+  },
+  {
+   "title": "NSTA reports find offshore pipeline reuse could support UK carbon storage projects",
+   "url": "https://www.offshore-mag.com/energy-transition/news/55394792/north-sea-transition-authority-nsta-nsta-reports-find-offshore-pipeline-reuse-could-support-uk-carbon-storage-projects",
+   "source": "Offshore Magazine",
+   "reason": "North Sea view on pipeline reuse for CO2: feasible and cheaper than new build, subject to asset condition."
+  },
+  {
+   "title": "Pipelines May Find New Life Moving Carbon Dioxide",
+   "url": "https://jpt.spe.org/pipelines-may-find-new-life-moving-carbon-dioxide",
+   "source": "Journal of Petroleum Technology",
+   "reason": "European DNV/Carbon Limits screening of oil and gas pipelines that could be reused for CO2."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T21:29:25Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T21:29:25Z"
+}

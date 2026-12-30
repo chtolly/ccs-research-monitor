@@ -1,0 +1,39 @@
+{
+ "id": "587f5af75b",
+ "title": "Exergo-economic optimization of source-to-sink CO2 transport through a decommissioned pipeline",
+ "title_en": null,
+ "source": "Applied Thermal Engineering",
+ "date": "2026-12-28",
+ "url": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+ "type": "paper",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "The title indicates an exergo-economic optimisation of source-to-sink CO2 transport through a decommissioned pipeline. The abstract is not yet available.",
+ "why_it_matters": "Reusing old pipelines changes the cost of transport links in North Sea network models; an optimisation of a repurposed line may give cost and operating data for those links.",
+ "candidate_id": "587f5af75b",
+ "authors": "Allan de Bastos Falcão, Marcus Vinícius P. Carneiro, Jaime A. Lozano, Jader R. Barbosa, Alexandre K. da Silva",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Studies on transporting carbon dioxide through new or repurposed offshore pipelines - July 2026",
+   "url": "https://www.nstauthority.co.uk/news-publications/studies-on-transporting-carbon-dioxide-through-new-or-repurposed-offshore-pipelines/",
+   "source": "North Sea Transition Authority",
+   "reason": "UK regulator's page for its commissioned studies on repurposing existing offshore hydrocarbon pipelines for CO2, with a methodology and case studies."
+  },
+  {
+   "title": "Pipelines May Find New Life Moving Carbon Dioxide",
+   "url": "https://jpt.spe.org/pipelines-may-find-new-life-moving-carbon-dioxide",
+   "source": "Journal of Petroleum Technology",
+   "reason": "Background on the DNV/Carbon Limits screening of about 58,000 km of European pipelines for CO2 reuse, and on running-fracture issues."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-28",
+ "doi": "10.1016/j.applthermaleng.2026.134511",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T13:39:45Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T13:39:45Z"
+}

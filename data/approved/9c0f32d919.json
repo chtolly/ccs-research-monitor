@@ -1,0 +1,51 @@
+{
+ "id": "9c0f32d919",
+ "title": "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
+ "title_en": null,
+ "source": "Journal of Cleaner Production",
+ "date": "2026-12-08",
+ "url": "https://doi.org/10.1016/j.jclepro.2026.150168",
+ "type": "paper",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "The study builds a disaggregated life-cycle cost model of the full CO2 shipping chain for the Solent cluster (5.41 Mt CO2/yr) shipping 624 km to Humber storage, sizing the fleet at four 32,000 m3 or ten 7,500 m3 carriers. Transport-and-liquefaction chain cost (excluding capture) is £50.1/t CO2 with 32,000 m3 ships and £59.6/t with 7,500 m3 ships, of which shipping alone is £23.6 and £36.6/t; the paper also analyses phased deployment and the crossover volume against pipelines.",
+ "why_it_matters": "Gives explicit cost figures and ship-vs-pipeline crossover volumes that can be used to calibrate mode-choice and fleet-sizing in Nordic CCS network models.",
+ "candidate_id": "9c0f32d919",
+ "authors": "Seyedvahid Vakili, Lindsay-Marie Armstrong, Damon A.H. Teagle, Lewis A.D. Waller, Stephen Turnock",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
+   "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
+   "source": "IEAGHG",
+   "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
+  },
+  {
+   "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
+   "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
+   "source": "ECMI",
+   "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
+  },
+  {
+   "title": "Potential for cost reductions in the CCS value chain (Free Download)",
+   "url": "https://ccsnorway.com/cost-reductions-in-the-ccs-value-chain",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Gassnova report on where costs can be cut across the CCS chain, drawing on Longship experience."
+  },
+  {
+   "title": "Svitzer targets CO2 shipping with ATBs",
+   "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
+   "source": "Riviera Maritime Media",
+   "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "doi": "10.1016/j.jclepro.2026.150168",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

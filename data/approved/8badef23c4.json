@@ -1,0 +1,39 @@
+{
+ "id": "8badef23c4",
+ "title": "The Costs and Benefits of Independent Regulation of Carbon Capture and Storage Transport Networks: Prices, Entry, and Access",
+ "title_en": null,
+ "source": "KAPSARC",
+ "date": "2026-12-21",
+ "url": "https://doi.org/10.30573/ks--2026-rt04",
+ "type": "report",
+ "paywalled": false,
+ "category": "research",
+ "summary": "This KAPSARC paper gives a qualitative assessment of the costs and benefits of independent economic regulation of CCS pipeline transport networks and examines the regulatory paths chosen by a range of jurisdictions. It concludes that the benefits of independent economic regulation for CCS pipeline networks are lower than for traditional electricity or gas utilities.",
+ "why_it_matters": "Bears directly on how tariffs, entry and third-party access are modelled in CO2 network design, and on the EU debate about regulating CO2 transport as a natural monopoly.",
+ "candidate_id": "8badef23c4",
+ "authors": "Jeremy Rothfield, Simon Wheatley",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Carbon capture, usage and storage (CCUS): Ensuring fair access to CO2 infrastructure (accessible webpage)",
+   "url": "https://www.gov.uk/government/consultations/carbon-capture-usage-and-storage-ccus-ensuring-fair-access-to-co2-infrastructure/carbon-capture-usage-and-storage-ccus-ensuring-fair-access-to-co2-infrastructure-accessible-webpage",
+   "source": "GOV.UK",
+   "reason": "UK consultation on third-party access to CO2 pipelines and stores under economic regulation: a live case of the question the paper studies."
+  },
+  {
+   "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+   "url": "https://www.catf.us/de/resource/building-future-proof-co2-transport-infrastructure-europe",
+   "source": "Clean Air Task Force",
+   "reason": "Argues the opposite emphasis for the EU: a common framework for fair access and network planning."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-28",
+ "doi": "10.30573/ks--2026-rt04",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T05:15:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T05:15:23Z"
+}

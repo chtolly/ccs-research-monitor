@@ -1,0 +1,44 @@
+{
+ "id": "dd24c81e53",
+ "title_en": null,
+ "paywalled": false,
+ "authors": "Frank Thomas",
+ "event_date": null,
+ "also_reported_by": [],
+ "title": "GHGT-18 Panel 6: The Role of Insurance in Scaling Up CCS",
+ "source": "IEAGHG",
+ "date": "2026-12-07",
+ "url": "https://ieaghg.org/news/ghgt-18-panel-6-the-role-of-insurance-in-scaling-up-ccs/",
+ "type": "news",
+ "category": "policy",
+ "summary": "An IEAGHG write-up of a GHGT-18 panel on how insurance can move CCS projects from technically viable to investable. Using a hypothetical 2 Mt/yr transport and storage project, panellists grouped risks into financial, technical, safety/operational, regulatory and integration (cross-chain) risks, and noted that conventional insurance struggles with long-term liability for stored CO₂. They urged early engagement between developers, regulators and insurers and allocating each risk to the party best able to control it.",
+ "why_it_matters": "Cross-chain and long-term liability risk allocation drives contract structures and risk premia between capture, shipping and storage operators in multi-party networks.",
+ "candidate_id": "dd24c81e53",
+ "related": [
+  {
+   "title": "OGCI publishes new reports on long-term CO₂ storage risk, liability and licence transfer considerations",
+   "url": "https://www.ogci.com/news/ogci-publishes-new-reports-on-long-term-co%E2%82%82-storage-risk-liability-and-licence-transfer-considerations/",
+   "source": "OGCI",
+   "reason": "OGCI's 2026 reports on post-injection risk and licence transfer, the long-term liability issue the panel discussed."
+  },
+  {
+   "title": "Financial Mechanisms for Long-Term CO₂ Storage Liabilities",
+   "url": "https://ieaghg.org/publications/financial-mechanisms-for-long-term-co2-storage-liabilities/",
+   "source": "IEAGHG",
+   "reason": "Earlier IEAGHG report on funding long-term storage liability and transfer to the state."
+  },
+  {
+   "title": "Expediting Sectoral Decarbonisation: Strategic implications for the insurance industry",
+   "url": "https://www.genevaassociation.org/node/20725",
+   "source": "The Geneva Association",
+   "reason": "The insurance industry's view of the new risks in industrial decarbonisation, beyond CCS."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T16:05:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T16:05:23Z"
+}

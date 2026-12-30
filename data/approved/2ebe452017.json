@@ -1,0 +1,49 @@
+{
+ "id": "2ebe452017",
+ "title": "Germany’s offshore carbon storage legislation faces legal challenge",
+ "title_en": null,
+ "source": "Splash247",
+ "date": "2026-12-01",
+ "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "German environmental organisation BUND, with several individual claimants, has filed a constitutional challenge at the Federal Constitutional Court in Karlsruhe against the legislation that allows commercial-scale CCS in Germany, including permanent CO2 storage beneath the North Sea.",
+ "why_it_matters": "Germany is expected to be a large CO2 exporter to Norwegian and Danish storage; legal uncertainty over its CCS law could affect cross-border volumes and pipeline and shipping plans.",
+ "candidate_id": "2ebe452017",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Upstream (paywalled)",
+   "url": "https://www.upstreamonline.com/carbon-capture/german-nonprofit-files-challenge-to-carbon-capture-law/2-1-2081769"
+  }
+ ],
+ "related": [
+  {
+   "title": "The 2025 amendment to the Carbon Dioxide Act: New legal framework for CO₂ transport and storage",
+   "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/the-2025-amendment-to-the-carbon-dioxide-act-new-legal-framework-for-co2-transport-and-storage.html",
+   "source": "Heuking",
+   "reason": "Explains the amended German act now being challenged, including its new CO2 pipeline framework."
+  },
+  {
+   "title": "German lawmakers pave way for CO2 export and offshore storage",
+   "url": "https://www.cleanenergywire.org/news/german-lawmakers-pave-way-co2-export-and-offshore-storage",
+   "source": "Clean Energy Wire",
+   "reason": "The January 2026 export and offshore-storage package that underpins German CO2 flows to Norwegian and Danish storage."
+  },
+  {
+   "title": "Weg frei für die Speicherung von Kohlendioxid",
+   "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/speicherung-von-kohlendioxid-2376946",
+   "source": "Bundesregierung",
+   "reason": "German government's own account of the amended storage act when it entered into force (in German)."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}

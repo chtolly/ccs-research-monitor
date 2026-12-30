@@ -1,0 +1,44 @@
+{
+ "id": "c3ca3dfd29",
+ "title": "TCCS-14",
+ "title_en": null,
+ "source": "gigaCCS (SINTEF-led research centre)",
+ "date": "2026-12-06",
+ "url": "https://gigaccs.no/event/tccs-14/",
+ "type": "event",
+ "paywalled": false,
+ "category": "events",
+ "summary": "The 14th Trondheim CCS Conference (TCCS-14), organised by gigaCCS, SINTEF and NTNU, takes place 7–10 June 2027 at NTNU Gløshaugen, Trondheim. The conference site (tccs.no) invites abstracts from across the CCS value chain; the abstract portal opens 1 January 2027 and registration is not yet open.",
+ "why_it_matters": "The main Nordic research conference on CCS, including CO2 transport and value-chain work: a natural venue for presenting supply-chain and network-optimisation results.",
+ "candidate_id": "c3ca3dfd29",
+ "authors": null,
+ "event_date": "2027-06-07",
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Carbon Capture and Storage Conference – CCS 2026 – Norsk Petroleumsforening",
+   "url": "https://npf.no/konferansen/ccs-2026/",
+   "source": "Norsk Petroleumsforening",
+   "reason": "Norwegian industry CCS conference (Dec 2026) on regulation, financing and value-chain development; complements research-focused TCCS."
+  },
+  {
+   "title": "Summer School 2027",
+   "url": "https://offshore.dtu.dk/about/events/summer-school",
+   "source": "DTU Offshore",
+   "reason": "Another 2027 Nordic training event on subsurface storage (7–10 Sept 2027, Lyngby)."
+  },
+  {
+   "title": "GHGT-18 Panel Discussion 5: How much storage is enough? Global CO2 storage resources under the spotlight",
+   "url": "https://ieaghg.org/news/ghgt-18-panel-discussion-5-how-much-storage-is-enough/",
+   "source": "IEAGHG",
+   "reason": "How storage resource estimates are made and used: the capacity numbers that reservoir models feed into network planning."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

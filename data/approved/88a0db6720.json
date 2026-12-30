@@ -1,0 +1,44 @@
+{
+ "id": "88a0db6720",
+ "title": "Markedsrapport om CO₂-håndtering",
+ "title_en": "Market report on CO₂ management",
+ "source": "Gassnova",
+ "date": "2026-12-18",
+ "url": "https://gassnova.no/nyheter/markedsrapport-om-co%e2%82%82-handtering",
+ "type": "report",
+ "paywalled": false,
+ "category": "nordic_projects",
+ "summary": "Gassnova has delivered a report to Norway's Ministry of Energy on the market for CO2 management in Europe (public version dated 27 November 2026). It finds the market has developed considerably, largely due to Langskip, but remains immature and uneven; projects proceed when technical feasibility, access to transport and storage, and sufficient revenue coincide. Gassnova expects support schemes to be needed alongside EU ETS for a long time, and notes that several Norwegian emitters, especially smaller ones, still lack a transport and storage solution.",
+ "why_it_matters": "State-agency map of Norwegian capture projects and their barriers; the finding that smaller emitters lack transport and storage access points straight at aggregation hubs and shared logistics.",
+ "candidate_id": null,
+ "authors": "Gassnova SF",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Enova åpner ny støtteordning for karbonfangst",
+   "url": "https://www.tu.no/artikler/enova-apner-ny-stotteordning-for-karbonfangst/572465",
+   "source": "Teknisk Ukeblad",
+   "reason": "The new Norwegian support scheme for capture and CO2 receiving terminals that the report's industry interviews refer to."
+  },
+  {
+   "title": "CO₂-transport og -lagring er avgjørende for oppskalering av CCS",
+   "url": "https://ccsnorway.com/no/co2-transport-lagring-oppskalering-ccs",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Companion Langskip knowledge-sharing piece on shared infrastructure, flexible shipping and hubs."
+  },
+  {
+   "title": "International Carbon Dioxide Flows",
+   "url": "https://ieaghg.org/publications/international-carbon-dioxide-flows/",
+   "source": "IEAGHG",
+   "reason": "Outlook on cross-border CO2 flows to 2035 and 2050, the demand side for Norwegian storage."
+  }
+ ],
+ "found_by": "web_search",
+ "run_date": "2026-12-28",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T05:15:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T05:15:23Z"
+}

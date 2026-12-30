@@ -1,0 +1,45 @@
+{
+ "id": "23b1731c9e",
+ "title": "The role of European ports in carbon capture, utilization, and storage systems",
+ "title_en": null,
+ "source": "Maritime Policy & Management",
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1080/03088839.2026.2769465",
+ "type": "paper",
+ "paywalled": false,
+ "category": "ships_ports",
+ "summary": "The paper examines the role of European ports in deploying CCUS systems, arguing that ports' expertise in infrastructure and management (land use, stakeholders, facilities) positions them as potential facilitators. The authors note that the literature on ports' role in CCUS is scarce and that empirical examples are few.",
+ "why_it_matters": "Ports are the hubs where ship-based CO2 chains are aggregated and buffered; research on their role informs terminal siting and hub-capacity assumptions in network models.",
+ "candidate_id": "23b1731c9e",
+ "authors": "Rikke Drustrup, Jesper Raakjær, Lucia Mortensen",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+   "url": "https://portofaalborg.dk/en/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+   "source": "Port of Aalborg",
+   "reason": "Background on the same Aalborg CO2 hub: lease, CEF grant and quay construction before the sale to LBC."
+  },
+  {
+   "title": "Vantaan Energia and the Port of Helsinki to collaborate – major industrial-scale carbon dioxide terminal, Vuosaari Carbon Hub, planned for Vuosaari Harbour",
+   "url": "https://www.portofhelsinki.fi/en/about-us/port-of-helsinki/whats-new/vantaan-energia-and-the-port-of-helsinki-to-collaborate-major-industrial-scale-carbon-dioxide-terminal-vuosaari-carbon-hub-planned-for-vuosaari-harbour/",
+   "source": "Port of Helsinki",
+   "reason": "A Baltic export-side CO2 terminal (liquefaction, buffer storage, ship loading) that could feed hubs such as Aalborg."
+  },
+  {
+   "title": "CO2 on sea routes. Time for shipping and ports [REPORT]",
+   "url": "https://www.bssc.pl/2026/03/01/co2-on-sea-routes-time-for-shipping-and-ports-report/",
+   "source": "Baltic Sea Shipping Club (BSSC)",
+   "reason": "Ports' role from the onboard-capture side: offloading and handling liquid CO2 from container ships."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "doi": "10.1080/03088839.2026.2769465",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}

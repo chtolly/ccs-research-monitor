@@ -1,0 +1,39 @@
+{
+ "id": "c2186f9f04",
+ "title": "Application of Shapley value and risk-sharing contracts to coordinate a sustainable supply chain implementing carbon capture and utilisation",
+ "title_en": null,
+ "source": "Cleaner Logistics and Supply Chain",
+ "date": "2026-12-08",
+ "url": "https://doi.org/10.1016/j.clscn.2026.100388",
+ "type": "paper",
+ "paywalled": false,
+ "category": "research",
+ "summary": "Motivated by a real-world case, the authors study a multi-echelon supply chain of four independent companies producing a low-carbon product using carbon capture and utilisation. They propose coordination mechanisms for two decision phases: investment, using the Shapley value for fair allocation, and operations, using risk-sharing contracts, to improve economic and environmental performance.",
+ "why_it_matters": "Shapley-based cost allocation and risk-sharing contracts are directly transferable to multi-actor CCS chains (emitter, shipper, terminal, storage) where cross-chain risk stalls investment.",
+ "candidate_id": "c2186f9f04",
+ "authors": "Venugopal Ramadasu, Lena Silbermayr, Gerald Reiner",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Connecting Europe through hydrogen: Cost allocation analysis of cross-border pipeline coalitions under varying subsidy policies",
+   "url": "https://unipub.lib.uni-corvinus.hu/13092/",
+   "source": "Energy Policy (Corvinus University repository)",
+   "reason": "Same cooperative game-theory toolbox applied to shared cross-border hydrogen pipelines, testing how subsidy design affects coalition stability."
+  },
+  {
+   "title": "The entire CCS value chain must be considered as one system",
+   "url": "https://ccsnorway.com/the-ccs-value-chain-must-be-considered-as-one-system",
+   "source": "CCS Norway (Gassnova)",
+   "reason": "Longship lessons that costs and risks build up at the capture–transport–storage interfaces, which argues for chain-wide coordination mechanisms."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "doi": "10.1016/j.clscn.2026.100388",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

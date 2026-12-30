@@ -1,0 +1,38 @@
+{
+ "id": "0040d6e1c9",
+ "title_en": null,
+ "paywalled": false,
+ "authors": null,
+ "event_date": "2026-12-15",
+ "also_reported_by": [],
+ "title": "Virtual book launch: “Legal Frameworks for Carbon Capture and Storage (CCS) and Carbon Dioxide Removal (CDR)”",
+ "source": "gigaCCS (SINTEF-led research centre)",
+ "date": "2026-12-07",
+ "url": "https://gigaccs.no/event/webinar/virtual-book-launch-legal-frameworks-for-carbon-capture-and-storage-ccs-and-carbon-dioxide-removal-cdr/",
+ "type": "event",
+ "category": "events",
+ "summary": "The Department for Energy and Resources Law at the University of Oslo, with FME gigaCCS, holds a free online webinar on 15 December 2026 (13:00–14:40 CET, Zoom) to launch a book edited by Prof. Catherine Banet. Talks cover EU CCS policy, regulation of marine CDR, the regulatory model and liability for transboundary geological CO₂ storage sites in European waters, and default and bankruptcy in Norwegian CO₂ storage licences.",
+ "why_it_matters": "Transboundary storage liability and licence default rules shape cross-border chain contracts and risk allocation in Nordic-North Sea network models.",
+ "candidate_id": "0040d6e1c9",
+ "related": [
+  {
+   "title": "Regulatory Barriers to a European Market for CO2 transport by ship",
+   "url": "https://www.slaughterandmay.com/insights/importedcontent/regulatory-barriers-to-a-european-market-for-co2-transport-by-ship/",
+   "source": "Slaughter and May",
+   "reason": "Law-firm analysis of treaty and EU ETS gaps affecting CO₂ shipping to storage."
+  },
+  {
+   "title": "OGCI publishes new reports on long-term CO₂ storage risk, liability and licence transfer considerations",
+   "url": "https://www.ogci.com/news/ogci-publishes-new-reports-on-long-term-co%E2%82%82-storage-risk-liability-and-licence-transfer-considerations/",
+   "source": "OGCI",
+   "reason": "Industry reports on storage licence transfer and long-term liability, the same issues as the book's Norwegian licence chapter."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T16:05:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T16:05:23Z"
+}

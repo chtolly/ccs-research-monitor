@@ -1,0 +1,39 @@
+{
+ "id": "d13d43a166",
+ "title": "Trajectory-Based Verification of Thermodynamic Tables for Transient Pure-CO₂ Pipeline Depressurization: Equation-of-State Auditing and a Saturation-Curve Quality Solver",
+ "title_en": null,
+ "source": "Journal of Pipeline Science and Engineering",
+ "date": "2026-12-18",
+ "url": "https://doi.org/10.1016/j.jpse.2026.100668",
+ "type": "paper",
+ "paywalled": false,
+ "category": "transport",
+ "summary": "Transient simulations of CO2 pipeline depressurisation usually look up thermodynamic properties in tables sampled from a reference equation of state, because direct evaluation costs about 500 times more per state. The paper reports that such tables can be badly wrong and proposes trajectory-based verification of the tables, equation-of-state auditing and a saturation-curve quality solver.",
+ "why_it_matters": "Depressurisation modelling sets safety distances, valve spacing and design pressures for CO2 pipelines, which feed into pipeline cost assumptions in network optimisation models.",
+ "candidate_id": "d13d43a166",
+ "authors": "Richard C. Aiken",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Effects of Flow Velocity on Transient Behaviour of Liquid CO2 Decompression during Pipeline Transportation",
+   "url": "https://www.mdpi.com/2227-9717/9/2/192",
+   "source": "Processes (MDPI)",
+   "reason": "Open-access CFD study of liquid CO2 decompression validated on a shock-tube test: the physical behaviour the thermodynamic tables must capture."
+  },
+  {
+   "title": "Systematic methods for smart management of CO2 transport and injection systems - SUBPRO-Zero - NTNU",
+   "url": "https://www.ntnu.edu/subpro-zero/systematic-methods-for-smart-management-of-co2-transport-and-injection-systems",
+   "source": "NTNU",
+   "reason": "NTNU project on decision tools for operating CO2 gathering, pipeline and shipping networks, where transient pipeline models are an input."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-21",
+ "doi": "10.1016/j.jpse.2026.100668",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-21)",
+ "submitted_at": "2026-12-21T05:14:52Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-21T05:14:52Z"
+}

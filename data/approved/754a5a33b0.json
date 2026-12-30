@@ -1,0 +1,49 @@
+{
+ "id": "754a5a33b0",
+ "title": "UK Rolls Back Net Zero With Carbon Capture Cuts to Fund Houses",
+ "title_en": null,
+ "source": "Bloomberg (via Energy Connects)",
+ "date": "2026-12-18",
+ "url": "https://www.energyconnects.com/news/renewables/2026/december/uk-rolls-back-net-zero-with-carbon-capture-cuts-to-fund-houses/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "The UK government will divert £20 billion planned for carbon capture and storage over the next decade to social housing, according to its 10-year economic plan; future CCS projects will no longer be financed from the government's balance sheet, while existing contractual commitments are unaffected. The government said it will seek alternative funding models for Harbour Energy's Viking and Storegga's Acorn projects. The CCSA called the change disappointing.",
+ "why_it_matters": "Acorn and Viking were planned North Sea CO2 transport-and-storage hubs; reduced UK public support changes the competitive landscape for Norwegian and Danish storage capacity and cross-border CO2 shipping demand.",
+ "candidate_id": null,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Upstream (paywalled)",
+   "url": "https://www.upstreamonline.com/carbon-capture/uk-cuts-funding-for-ccs-projects/2-1-2090417"
+  }
+ ],
+ "related": [
+  {
+   "title": "Funding secured for Britain's industrial future",
+   "url": "https://www.gov.uk/government/news/funding-secured-for-britains-industrial-future",
+   "source": "UK Government (DESNZ)",
+   "reason": "The June 2025 Spending Review release committing £9.4bn to CCS and development funding for Acorn and Viking, the baseline that is now being cut."
+  },
+  {
+   "title": "UK Carbon Capture Keeps Advancing Despite Critics",
+   "url": "https://oilprice.com/Energy/Energy-General/UK-Carbon-Capture-Keeps-Advancing-Despite-Critics.html",
+   "source": "OilPrice.com",
+   "reason": "Status of the already-funded Endurance store off Teesside, which is unaffected by the cut."
+  },
+  {
+   "title": "Pipeline studies will help carbon storage industry",
+   "url": "https://www.nstauthority.co.uk/news-publications/pipeline-studies-will-help-carbon-storage-industry/",
+   "source": "North Sea Transition Authority",
+   "reason": "UK studies on reusing oil and gas pipelines for CO2, relevant to Acorn's planned pipeline reuse."
+  }
+ ],
+ "found_by": "web_search",
+ "run_date": "2026-12-21",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-21)",
+ "submitted_at": "2026-12-21T05:14:52Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-21T05:14:52Z"
+}

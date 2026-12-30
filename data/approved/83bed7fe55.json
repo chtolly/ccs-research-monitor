@@ -1,0 +1,44 @@
+{
+ "id": "83bed7fe55",
+ "title": "Eni wins Dutch approval for offshore carbon capture project",
+ "title_en": null,
+ "source": "Upstream",
+ "date": "2026-12-21",
+ "url": "https://www.upstreamonline.com/carbon-capture/eni-wins-dutch-approval-for-offshore-carbon-capture-project/2-1-2092265",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "Upstream reports that the Dutch Ministry of Climate and Green Growth has granted Eni CCUS Holding and partners a permit for the L10-CCS project, allowing permanent storage of up to 100 million tonnes of CO2 in depleted gas reservoirs on the Dutch Continental Shelf. The project is designed for up to 5 million tonnes per year, with first injection expected in 2030 or 2031 subject to a final investment decision.",
+ "why_it_matters": "Adds a permitted 5 Mt/yr North Sea storage site linked to the Aramis system, increasing the competing storage capacity available to Nordic and NW European emitters.",
+ "candidate_id": "83bed7fe55",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "European energy leaders sign MoU to develop major cross border CO₂ infrastructure between Germany and the Netherlands",
+   "url": "https://oge.net/en/press-releases/2026/european-energy-leaders-sign-mou",
+   "source": "OGE",
+   "reason": "Eni is among the partners of the Delta Rhine Corridor pipeline that would bring German CO2 to Dutch stores such as L10."
+  },
+  {
+   "title": "Aramis takes next step towards investment decision",
+   "url": "https://www.gasunie.nl/en/news/aramis-takes-next-step-towards-investment-decision",
+   "source": "Gasunie",
+   "reason": "The Aramis transport backbone to which the L10 store is linked."
+  },
+  {
+   "title": "Dutch CO₂ Storage Project L10CCS Reaches FEED Phase",
+   "url": "https://www.oedigital.com/news/510091-dutch-co-storage-project-l10ccs-reaches-feed-phase",
+   "source": "Offshore Engineer",
+   "reason": "Earlier project history of L10CCS under Neptune Energy."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-28",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T05:15:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T05:15:23Z"
+}

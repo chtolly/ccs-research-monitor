@@ -1,0 +1,53 @@
+{
+ "id": "d377a5ff4a",
+ "title": "CO₂-terminalprojekt i Aalborg skifter hænder",
+ "title_en": "CO₂ terminal project in Aalborg changes hands",
+ "source": "DK Havenergi (Danish Offshore Industry)",
+ "date": "2026-12-04",
+ "url": "https://www.doi.dk/en/ccs/artikel/co-terminalprojekt-i-aalborg-skifter-haender",
+ "type": "news",
+ "paywalled": false,
+ "category": "ships_ports",
+ "summary": "LBC Tank Terminals has agreed to acquire Fidelis New Energy's CO2 import terminal project at the Port of Aalborg. LBC will develop, own and operate the terminal, designed in its first phase to receive up to 5 million tonnes of CO2 per year by ship, with a pipeline connection to permanent storage; a final investment decision is targeted for 2028. The doi.dk article is behind a subscription; open trade coverage is listed below.",
+ "why_it_matters": "A change of owner for a planned 5 Mt/yr Danish ship-receiving hub, a key node for Baltic and Nordic shipping routes into onshore Danish storage.",
+ "candidate_id": "d377a5ff4a",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "ChemXplore",
+   "url": "https://chemxplore.com/news/lbc-acquires-aalborg-co2-import-terminal"
+  },
+  {
+   "source": "Quantum Commodity Intelligence",
+   "url": "https://www.qcintel.com/hydrogen/article/lbc-agrees-to-acquire-co2-import-terminal-project-in-denmark-78880.html"
+  }
+ ],
+ "related": [
+  {
+   "title": "Norne and Port of Aalborg Sign 30-Year Exclusive Agreement, Accept EU CEF Grant and Launch Construction of CO2 Hub",
+   "url": "https://portofaalborg.dk/en/norne-and-port-of-aalborg-sign-30-year-exclusive-agreement-accept-eu-cef-grant-and-launch-construction-of-co2-hub/",
+   "source": "Port of Aalborg",
+   "reason": "Background on the same Aalborg CO2 hub: lease, CEF grant and quay construction before the sale to LBC."
+  },
+  {
+   "title": "Vantaan Energia and the Port of Helsinki to collaborate – major industrial-scale carbon dioxide terminal, Vuosaari Carbon Hub, planned for Vuosaari Harbour",
+   "url": "https://www.portofhelsinki.fi/en/about-us/port-of-helsinki/whats-new/vantaan-energia-and-the-port-of-helsinki-to-collaborate-major-industrial-scale-carbon-dioxide-terminal-vuosaari-carbon-hub-planned-for-vuosaari-harbour/",
+   "source": "Port of Helsinki",
+   "reason": "A Baltic export-side CO2 terminal (liquefaction, buffer storage, ship loading) that could feed hubs such as Aalborg."
+  },
+  {
+   "title": "LBC Terminals Signs MOU to Advance Carbon Shipping in North Sea",
+   "url": "https://www.txgulf.org/news/lbc-partners-with-associated-british-ports-and-north-sea-port-to-advance-carbon-shipping-in-north-se",
+   "source": "Greater Houston Port Bureau",
+   "reason": "LBC's other CO2 terminal and shipping-corridor plans (ABP, North Sea Port), showing how Aalborg fits its network."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}

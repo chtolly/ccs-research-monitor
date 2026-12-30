@@ -1,0 +1,32 @@
+{
+ "id": "a1759284f9",
+ "title": "CO2 Conditioning Technologies: Strategies & Cost Consideration for Commercial Deployment",
+ "title_en": null,
+ "source": "IEAGHG",
+ "date": "2026-12-14",
+ "url": "https://ieaghg.org/events/co2-conditioning-technologies-strategies/",
+ "type": "event",
+ "paywalled": false,
+ "category": "events",
+ "summary": "Free IEAGHG webinar on 21 January 2027 (15:00–16:00) presenting an IEAGHG study carried out by Wood on conditioning CO2 to meet quality specifications for transport, storage and utilisation. It covers impurity sources, how impurity loads affect conditioning costs, infrastructure and materials, and four industry examples (CHP, steel blast furnace, oxy-fuel power, bioethanol).",
+ "why_it_matters": "Conditioning cost per source type is a missing parameter in many CO2 network models; spec mismatches between shippers and terminals also shape hub design.",
+ "candidate_id": "a1759284f9",
+ "authors": null,
+ "event_date": "2027-01-21",
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Building Future-Proof CO2 Transport Infrastructure in Europe",
+   "url": "https://catf.us/resource/building-future-proof-co2-transport-infrastructure-europe",
+   "source": "Clean Air Task Force",
+   "reason": "Policy brief on regulation, funding, cross-chain risk and CO2 purity standards for a European CO2 transport network."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

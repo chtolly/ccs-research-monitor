@@ -1,0 +1,55 @@
+{
+ "id": "be209a9cef",
+ "title": "From validation to scale: Advancing low-pressure CO₂ shipping for the next generation of CCS",
+ "title_en": null,
+ "source": "Hellenic Shipping News",
+ "date": "2026-12-13",
+ "url": "https://www.hellenicshippingnews.com/from-validation-to-scale-advancing-low-pressure-co%e2%82%82-shipping-for-the-next-generation-of-ccs/",
+ "type": "news",
+ "paywalled": false,
+ "category": "ships_ports",
+ "summary": "Republication of a DNV expert story (first posted on dnv.com on 1 December 2026) on a low-pressure liquid CO2 carrier design by Shell and Brevik Engineering that received DNV Approval in Principle in March 2025: 74,000 cbm in 15 cylindrical tanks at about −50°C and 6–8 barg. DNV says the CETO joint industry project found no fundamental technical barriers at study level, with cargo-handling tests at DNV Spadeadam, and that lower pressure allows larger tanks and lower unit transport costs over long distances.",
+ "why_it_matters": "Large low-pressure carriers change the cost-per-tonne curve for long-haul CO2 shipping, which feeds vessel sizing, terminal tank design and ship-vs-pipeline breakpoints in network models.",
+ "candidate_id": "be209a9cef",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "DNV",
+   "url": "https://www.dnv.com/expert-story/maritime-impact/scaling-co2-shipping-through-low-pressure-innovation/"
+  }
+ ],
+ "related": [
+  {
+   "title": "What we know about CO2 shipping AiPs",
+   "url": "https://www.rivieramm.com/news-content-hub/what-we-know-about-co2-shipping-aips-88024",
+   "source": "Riviera Maritime Media",
+   "reason": "Overview of class approvals in principle for CO2 carrier and floating storage designs, placing the Shell/Brevik low-pressure AiP among competing concepts."
+  },
+  {
+   "title": "Time to decompress with new tank type",
+   "url": "https://www.lr.org/en/knowledge/insights-articles/time-to-decompress/",
+   "source": "Lloyd's Register",
+   "reason": "A different class society's view of low-pressure LCO2 carriers (22,000 cbm, ~8 bar), useful for comparing tank concepts and sizes."
+  },
+  {
+   "title": "The Status and Challenges of CO₂ Shipping Infrastructures",
+   "url": "https://ieaghg.org/publications/the-status-and-challenges-of-co2-shipping-infrastructures",
+   "source": "IEAGHG",
+   "reason": "Baseline IEAGHG report comparing CO2 tanker shipping (incl. via an intermediate port) with pipelines on cost, ship design and legal rules."
+  },
+  {
+   "title": "Svitzer targets CO2 shipping with ATBs",
+   "url": "https://www.rivieramm.com/news-content-hub/svitzer-targets-co2-shipping-with-atbs-87678",
+   "source": "Riviera Maritime Media",
+   "reason": "An alternative small-scale coastal mode (articulated tug-barges as floating storage and transport) at the other end of the vessel-size spectrum."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

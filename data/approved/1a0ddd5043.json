@@ -1,0 +1,44 @@
+{
+ "id": "1a0ddd5043",
+ "title": "A source–sink matching scheme for onshore carbon capture and offshore storage in Fujian, China",
+ "title_en": null,
+ "source": "International Journal of Greenhouse Gas Control",
+ "date": "2026-12-09",
+ "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002707?dgcid=rss_sd_all",
+ "type": "paper",
+ "paywalled": false,
+ "category": "research",
+ "summary": "Paper in International Journal of Greenhouse Gas Control (Volume 158, January 2027 issue) that, as the title indicates, develops a source–sink matching scheme linking onshore capture sites with offshore storage in Fujian province, China. The abstract is not yet available to this run (the publisher page could not be opened); Crossref registered the article (DOI 10.1016/j.ijggc.2026.104838) on 9 December 2026.",
+ "why_it_matters": "Source–sink matching for onshore emitters and offshore sinks is the same network-design problem facing Nordic-Baltic emitters relying on North Sea storage.",
+ "candidate_id": "1a0ddd5043",
+ "authors": "Jianghui Li, Hengnian Dong, Yanni Hou, Fengling Yu, Ziming Wang, Zhi Li",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Unlocking Europe’s CO2 Storage Potential",
+   "url": "https://www.catf.us/resource/unlocking-europes-co2-storage-potential/",
+   "source": "Clean Air Task Force",
+   "reason": "European-scale mapping of storage capacity against industrial emitters: the European counterpart to a regional source–sink matching exercise."
+  },
+  {
+   "title": "SGU finds suitable locations for carbon dioxide storage – more research needed",
+   "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/sgu-finds-suitable-locations-for-carbon-dioxide-storage--more-research-needed/",
+   "source": "Geological Survey of Sweden (SGU)",
+   "reason": "Two candidate Swedish offshore storage areas (south of Sweden, SE of Gotland): potential new sinks for Baltic Sea source–sink networks."
+  },
+  {
+   "title": "From gas networks to CO₂ pipelines: a new DFG transfer project",
+   "url": "https://ecmiindmath.org/2026/12/02/from-gas-networks-to-co%e2%82%82-pipelines-a-new-dfg-transfer-project/",
+   "source": "ECMI",
+   "reason": "Mathematical modelling and monitoring of CO2 flows in pipeline networks, adapted from gas-network methods: the pipeline side of mode choice."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-14",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-14)",
+ "submitted_at": "2026-12-14T05:14:56Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-14T05:14:56Z"
+}

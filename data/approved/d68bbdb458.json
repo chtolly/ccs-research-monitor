@@ -1,0 +1,32 @@
+{
+ "id": "d68bbdb458",
+ "title_en": null,
+ "paywalled": false,
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [],
+ "title": "Cheaper bioCCS will dominate EU’s carbon removal buying up to 2040 -study",
+ "source": "Carbon Pulse",
+ "date": "2026-12-07",
+ "url": "https://carbon-pulse.com/579000/",
+ "type": "news",
+ "category": "policy",
+ "summary": "Carbon Pulse reports on a new study finding that bioenergy with CCS is likely to be the largest source of permanent carbon removals under the EU ETS up to 2040, with upgrading of biomethane production facilities the cheapest technology. The article is paywalled; only the headline and teaser could be checked.",
+ "why_it_matters": "If ETS removal demand favours biomethane BioCCS, many small, dispersed CO₂ sources will need aggregation, which affects truck/rail/ship collection and hub design in Nordic networks.",
+ "candidate_id": "d68bbdb458",
+ "related": [
+  {
+   "title": "EU Emissions Trading System: Domestic Permanent Carbon Removals",
+   "url": "https://www.catf.us/resource/eu-emissions-trading-system-domestic-permanent-carbon-removals",
+   "source": "Clean Air Task Force",
+   "reason": "CATF on the Commission's proposal to procure 250 Mt of permanent removals for the ETS by 2040."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T16:05:23Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T16:05:23Z"
+}

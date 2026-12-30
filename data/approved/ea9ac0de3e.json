@@ -1,0 +1,39 @@
+{
+ "id": "ea9ac0de3e",
+ "title": "Optimization of CO2 Capture, Transport, and Storage Networks with Integrated Technology Selection",
+ "title_en": null,
+ "source": "Energy & Fuels",
+ "date": "2026-12-28",
+ "url": "https://doi.org/10.1021/acs.energyfuels.6c04776",
+ "type": "paper",
+ "paywalled": false,
+ "category": "research",
+ "summary": "The paper presents a two-stage mixed-integer linear programming (MILP) model for designing post-combustion CO2 capture, transport and storage networks, choosing between three capture technologies (MEA absorption, vacuum swing adsorption and pressure swing adsorption). The first stage maximises net CO2 removal over 25 years, counting indirect emissions from capture and transport; the second stage minimises network cost subject to that capture target. It is applied to a small network (7 sources, 5 reservoirs) under four storage-capacity scenarios (100–500 Mt) and to a large network (80 sources, 5 reservoirs).",
+ "why_it_matters": "Shows how to put capture-technology choice and life-cycle net removal inside a source-sink network MILP. Nordic hub designs that currently fix capture at each emitter could use the same approach.",
+ "candidate_id": "ea9ac0de3e",
+ "authors": "Mohammad Kooshki, Sayed Alireza Hosseinzadeh Hejazi, Bahram Nasernejad",
+ "event_date": null,
+ "also_reported_by": [],
+ "related": [
+  {
+   "title": "Design Insights for Industrial CO2 Capture, Transport, and Storage Systems",
+   "url": "https://arxiv.org/abs/2403.17162",
+   "source": "arXiv",
+   "reason": "Another source-sink CCS design framework, here for industrial clusters in Louisiana. It shows how much shared pipelines cut transport cost per tonne compared with dedicated lines."
+  },
+  {
+   "title": "CO2 transport for fast-track CCS: Balancing economics and environmental impacts in industrial clusters",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/241340/",
+   "source": "International Journal of Greenhouse Gas Control (White Rose repository)",
+   "reason": "Multi-objective comparison of pipeline and barge hub-and-spoke shipping for a North Sea Port cluster: cost and environmental trade-offs in network design."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-28",
+ "doi": "10.1021/acs.energyfuels.6c04776",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-28)",
+ "submitted_at": "2026-12-28T13:39:45Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-28T13:39:45Z"
+}

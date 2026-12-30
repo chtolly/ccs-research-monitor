@@ -1,0 +1,47 @@
+{
+ "id": "e5baa953d7",
+ "title": "Five awards in second carbon storage licensing round",
+ "title_en": null,
+ "source": "North Sea Transition Authority (UK)",
+ "date": "2026-12-02",
+ "url": "https://www.nstauthority.co.uk/news-publications/five-awards-in-second-carbon-storage-licensing-round/",
+ "type": "news",
+ "paywalled": false,
+ "category": "policy",
+ "summary": "The NSTA made five carbon storage licence offers in the first tranche of the UK's second licensing round, covering about 850,000 acres with potential to store up to 300 Mt of CO2. Equinor Low Carbon UK gets a new licence off Norfolk in the Southern North Sea; Spirit Energy and Net Zero North Sea Storage get areas merged into existing licences. Equinor's work programme starts with re-evaluating seismic data and could lead to an appraisal well and test injection.",
+ "why_it_matters": "Adds UK North Sea storage capacity that competes with Norwegian and Danish sites for continental European CO2 shipped across the North Sea.",
+ "candidate_id": "e5baa953d7",
+ "authors": null,
+ "event_date": null,
+ "also_reported_by": [
+  {
+   "source": "Splash247",
+   "url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/"
+  },
+  {
+   "source": "Upstream (paywalled)",
+   "url": "https://www.upstreamonline.com/carbon-capture/uk-awards-five-new-carbon-storage-licences/2-1-2082763"
+  }
+ ],
+ "related": [
+  {
+   "title": "TotalEnergies-led trio authorized to assess North Sea Inez area for CO2 storage",
+   "url": "https://www.offshore-mag.com/energy-transition/news/55344094/danish-energy-agency-totalenergies-led-trio-authorized-to-assess-north-sea-inez-area-for-co2-storage",
+   "source": "Offshore",
+   "reason": "Danish counterpart: a 2026 CO2 storage exploration permit, useful for comparing licensing pace around the North Sea."
+  },
+  {
+   "title": "The Ministry of Climate, Energy and Utilities grants Denmark’s first full-scale CO2 storage permits in the Danish North Sea",
+   "url": "https://ens.dk/en/press/ministry-climate-energy-and-utilities-grants-denmarks-first-full-scale-co2-storage-permits",
+   "source": "Danish Energy Agency",
+   "reason": "Denmark's first full-scale storage licences, for comparison of licence terms with the UK round."
+  }
+ ],
+ "found_by": "candidate",
+ "run_date": "2026-12-07",
+ "origin": "agent",
+ "submitted_by": "Claude (weekly run 2026-12-07)",
+ "submitted_at": "2026-12-07T05:14:35Z",
+ "approved_by": "Automatic (weekly run)",
+ "approved_at": "2026-12-07T05:14:35Z"
+}
