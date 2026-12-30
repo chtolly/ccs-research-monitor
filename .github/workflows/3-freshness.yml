@@ -1,5 +1,5 @@
 # Safety net. Every Monday at 12:00 Oslo time (after both routine runs), and again at 15:15, this checks
-# that this week's agent run reached the review queue AND was made from this week's collector list,
+# that this week's agent run was published AND was made from this week's collector list,
 # and that no source has failed 2 weekly runs in a row. If not, the run fails and GitHub emails you.
 name: 3 · Check this week's run
 
@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Did this week's run reach the review queue?
+      - name: Was this week's run published?
         run: |
           # The run happens on Monday; a check started later in the week (GitHub can be late) checks that Monday.
           MONDAY=$(TZ=Europe/Oslo date -d "$(TZ=Europe/Oslo date +%F) -$(( $(TZ=Europe/Oslo date +%u) - 1 )) days" +%F)
@@ -27,7 +27,7 @@ jobs:
           CAND=$(python3 -c "import json;print(json.load(open('data/candidates.json')).get('digest_date',''))" 2>/dev/null || echo "")
           echo "This week's run day (Oslo): $MONDAY | last processed run: ${LAST:-none} | last collector run: ${CAND:-none}"
           if [ "$LAST" != "$MONDAY" ]; then
-            echo "::error::This week's agent run has NOT reached the review queue. The review space has nothing new from the agent."
+            echo "::error::This week's agent run has NOT been published. The public page has nothing new from the agent."
             [ "$CAND" != "$MONDAY" ] && echo "::error::The collector (workflow 1) did not run this week either — check the Actions tab."
             echo "::error::Otherwise check the Claude routine at https://claude.ai/code/routines (usage limit? GitHub access?) and workflow 2."
             exit 1
@@ -44,8 +44,8 @@ jobs:
           print('; '.join(f'{n} (failed {v[\"fails\"]} runs in a row, last OK {v.get(\"last_ok\") or \"never\"})' for n, v in h.items() if v.get('fails', 0) >= 2))
           " 2>/dev/null || echo "")
           if [ -n "$BROKEN" ]; then
-            echo "::error::This week's run is in the review queue, but these sources have failed 2 weekly runs in a row: $BROKEN"
+            echo "::error::This week's run was published, but these sources have failed 2 weekly runs in a row: $BROKEN"
             echo "::error::Their news is not being collected. Fix or replace their address in config.yaml (feeds / watch_pages)."
             exit 1
           fi
-          echo "OK — this week's run is in the review queue, made from this week's list, and all sources are working."
+          echo "OK — this week's run was published, made from this week's list, and all sources are working."

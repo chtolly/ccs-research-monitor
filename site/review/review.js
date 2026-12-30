@@ -70,6 +70,7 @@
     const id = tab.id;
     if (id === "tab-queue") loadQueue();
     if (id === "tab-mine") loadMine();
+    if (id === "tab-public") loadPublic();
     if (id === "tab-people") loadPeople();
     if (id === "tab-log") loadLog();
     note("");
@@ -196,6 +197,18 @@
       <div class="actions"><button type="button" class="btn primary" data-act="approve">Approve</button><button type="button" class="btn" data-act="edit">Edit</button><button type="button" class="btn danger" data-act="reject">Reject</button></div>
       <div class="res" aria-live="polite"></div></article>`;
   }
+  // Same groups as the public page, so academic papers are not mixed with industry news
+  const GROUPS = [["paper", "Academic papers"], ["report", "Technical & industry reports"], ["news", "News & projects"], ["event", "Conferences, courses & calls"]];
+  function groupedQueue() {
+    const out = [];
+    for (const [t, name] of GROUPS) {
+      const list = QUEUE.filter((q) => q.kind === "item" && q.data.type === t);
+      if (list.length) out.push(`<h2 class="grp">${esc(name)} <span class="count">${list.length}</span></h2>` + list.map(queueCard).join(""));
+    }
+    const rel = QUEUE.filter((q) => q.kind !== "item");
+    if (rel.length) out.push(`<h2 class="grp">Related links for published items <span class="count">${rel.length}</span></h2>` + rel.map(queueCard).join(""));
+    return out.join("");
+  }
   async function loadQueue() {
     const box = $("#queue");
     box.innerHTML = '<p class="meta">Loading…</p>';
@@ -203,7 +216,7 @@
       QUEUE = await api("/api/pending");
       $("#n-queue").textContent = QUEUE.length || "";
       $("#bulk").hidden = !QUEUE.some((q) => q.kind === "item");
-      box.innerHTML = QUEUE.length ? QUEUE.map(queueCard).join("") : '<p class="empty">Nothing is waiting for review. 🎉</p>';
+      box.innerHTML = QUEUE.length ? groupedQueue() : '<p class="empty">Nothing is waiting for review. 🎉</p>';
       updateBulk();
     } catch (e) { box.innerHTML = ""; note(errHtml(e), "err"); }
   }
@@ -302,6 +315,48 @@
     updateBulk();
   });
 
+  // ── on the public page (approvers): remove an item ──
+  let PUBLIC = [];
+  const REMOVED = new Set();  // removed in this visit; the public list updates a few minutes later
+  function publicCard(it) {
+    return `<article class="item" data-id="${esc(it.id)}"><div class="badges"><span class="badge">${esc(typeName(it.type))}</span><span class="badge">${esc(catName(it.category))}</span><span class="meta">${esc(it.week_label || "")}</span></div>
+      <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+      <p class="meta">${esc(it.source)} · ${esc(it.date)}</p>
+      <div class="actions"><button type="button" class="btn danger" data-act="unpub">Remove from public page</button></div><div class="res" aria-live="polite"></div></article>`;
+  }
+  function showPublic() {
+    const q = ($("#pub-q").value || "").trim().toLowerCase();
+    const list = PUBLIC.filter((it) => !REMOVED.has(it.id) && (!q || (it.title + " " + (it.title_en || "") + " " + it.source).toLowerCase().includes(q)));
+    $("#public").innerHTML = list.length ? list.slice(0, 200).map(publicCard).join("") : '<p class="empty">No items found.</p>';
+  }
+  async function loadPublic() {
+    $("#public").innerHTML = '<p class="meta">Loading…</p>';
+    try {
+      PUBLIC = await (await fetch("../items.json", { cache: "no-store" })).json();
+      PUBLIC.sort((a, b) => String(b.approved_at).localeCompare(String(a.approved_at)));
+      showPublic();
+    } catch (e) { $("#public").innerHTML = ""; note("Could not load the public items. Please reload the page.", "err"); }
+  }
+  $("#pub-q").addEventListener("input", showPublic);
+  $("#public").addEventListener("click", async (ev) => {
+    const btn = ev.target.closest("button[data-act]");
+    if (!btn) return;
+    const card = btn.closest(".item"), res = card.querySelector(".res"), id = card.dataset.id;
+    const act = btn.dataset.act;
+    if (act === "unpub") {
+      res.innerHTML = `<div class="inline"><input type="text" class="why-rej" placeholder="Reason (optional), e.g. off-topic, wrong summary" aria-label="Reason for removing"><button type="button" class="btn danger" data-act="unpub-yes">Yes, remove</button><button type="button" class="btn" data-act="cancel">Cancel</button></div>`;
+      res.querySelector("input").focus();
+    } else if (act === "cancel") res.innerHTML = "";
+    else if (act === "unpub-yes") {
+      note("Removing…", "ok", res);
+      try {
+        const r = await api(`/api/items/${encodeURIComponent(id)}/unpublish`, { reason: res.querySelector(".why-rej") ? res.querySelector(".why-rej").value : "" });
+        REMOVED.add(id);
+        card.innerHTML = `<p class="meta">✗ ${esc(r.message)}</p>`;
+      } catch (e) { note(errHtml(e), "err", res); }
+    }
+  });
+
   // ── my submissions ──
   async function loadMine() {
     const box = $("#mine");
@@ -357,14 +412,14 @@
     const box = $("#log");
     try {
       const rows = await api("/api/log");
-      const what = { submit: "submitted", edit: "edited", approve: "approved", reject: "rejected", ingest: "weekly agent run added items", person_add: "added a person", person_update: "changed a person", person_remove: "removed a person" };
+      const what = { submit: "submitted", edit: "edited", approve: "approved", reject: "rejected", unpublish: "removed from the public page", ingest: "weekly agent run added items", person_add: "added a person", person_update: "changed a person", person_remove: "removed a person" };
       box.innerHTML = rows.length ? `<table><thead><tr><th>When</th><th>Who</th><th>What</th></tr></thead><tbody>` + rows.map((r) => {
         const d = r.details || {};
         let detail = d.title ? `“${esc(d.title)}”` : "";
         if (r.action === "ingest") detail = `${d.added ?? 0} new item(s)${d.related_added ? `, ${d.related_added} related-link update(s)` : ""}${d.run_date ? ` (run of ${esc(d.run_date)})` : ""}`;
         if (r.action.startsWith("person")) detail = `${esc(d.name || "")} (${esc(d.email || "")})${d.role ? " as " + esc(d.role) : ""}`;
         if (r.action === "edit" && d.changed) detail += ` — changed: ${esc(d.changed.join(", "))}`;
-        if (r.action === "reject" && d.reason) detail += ` — reason: ${esc(d.reason)}`;
+        if ((r.action === "reject" || r.action === "unpublish") && d.reason) detail += ` — reason: ${esc(d.reason)}`;
         return `<tr><td>${esc(when(r.at))}</td><td>${esc(r.actor_name)}</td><td>${esc(what[r.action] || r.action)} ${detail}</td></tr>`;
       }).join("") + "</tbody></table>" : '<p class="empty">Nothing yet.</p>';
     } catch (e) { note(errHtml(e), "err"); }

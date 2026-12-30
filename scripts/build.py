@@ -38,11 +38,13 @@ SITE = ROOT / "_site"
 REVIEW_SRC = ROOT / "site" / "review"
 REQUIRED = ["title", "source", "date", "url", "category", "type", "summary", "why_it_matters", "origin"]
 TYPES = ["paper", "report", "news", "event"]
-TYPE_LABEL = {"paper": "Research paper", "report": "Technical report", "news": "News", "event": "Event"}
+TYPE_LABEL = {"paper": "Academic paper", "report": "Technical report", "news": "News", "event": "Event"}
 # Sections of the public page, in order: (anchor, heading, content types)
 SECTIONS = [("news", "News & projects", ["news"]),
-            ("research", "Research & publications", ["paper", "report"]),
+            ("papers", "Academic papers", ["paper"]),
+            ("reports", "Technical & industry reports", ["report"]),
             ("events", "Conferences, courses & calls", ["event"])]
+AUTO = "Automatic (weekly run)"  # approver name on items the weekly run publishes by itself
 DATE_RX = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -371,21 +373,38 @@ def process_inbox(path: Path, state: dict, pending: list[dict], network: bool = 
         for r in rel_dropped:
             dropped.append({"title": r["title"], "url": r["url"], "reason": f"related link for {u['item_id']}: {r['reason_dropped']}"})
 
+    # Publish: items that passed all checks go straight onto the public page (no approval click needed;
+    # approvers can remove an item afterwards in the review space). Written here, by the GitHub run itself.
+    now = oslo_now().isoformat(timespec="seconds")
+    for it in accepted:
+        item = {k: v for k, v in it.items() if k not in ("related_dropped", "link_note")}
+        item.update(origin="agent", submitted_by=f"Claude (weekly run {run_date})", submitted_at=now, approved_by=AUTO, approved_at=now)
+        save_json(APPROVED / f"{it['id']}.json", item)
+    # Related links for items that are already public are added directly too; links for items that are
+    # still waiting in the review queue (submitted by editors) go to the queue with that item.
+    to_queue = []
+    for u in updates:
+        f = APPROVED / f"{u['item_id']}.json"
+        pub = load_json(f, None) if f.exists() else None
+        if pub is None:
+            to_queue.append(u)
+        elif not pub.get("related"):
+            pub.update(related=u["related"], related_approved_by=AUTO, related_approved_at=now)
+            save_json(f, pub)
+
     sent = None
-    if send:
-        to_send = [{k: v for k, v in it.items() if k != "related_dropped"} for it in accepted]
-        sent = review("/api/agent/ingest", {"run_date": run_date, "items": to_send, "related_updates": updates})
+    if send and to_queue:
+        sent = review("/api/agent/ingest", {"run_date": run_date, "items": [], "related_updates": to_queue})
         if sent is None:
-            raise SystemExit("REVIEW_API_URL / REVIEW_INGEST_KEY are not set, so the items cannot be sent to the review queue. "
-                             "Nothing was lost: the draft stays in data/inbox/ and is sent on the next run.")
-        print(f"Sent to the review queue: {sent.get('added')} added, {len(sent.get('skipped', []))} already known, "
-              f"{sent.get('related_added')} related-link updates.")
+            raise SystemExit("REVIEW_API_URL / REVIEW_INGEST_KEY are not set, so related links for items waiting in the review "
+                             "queue cannot be sent. Nothing was lost: the draft stays in data/inbox/ and is sent on the next run.")
+        print(f"Sent to the review queue: {sent.get('related_added')} related-link updates for items waiting for review.")
     run = {
         "date": run_date,
         "processed_at": oslo_now().isoformat(timespec="seconds"),
         "searches_used": doc.get("searches_used"),
         "notes": doc.get("notes", ""),
-        "sent_to_review": accepted,
+        "published": accepted,
         "related_updates": updates,
         "dropped": dropped,
         "review_queue_result": sent,
@@ -395,7 +414,7 @@ def process_inbox(path: Path, state: dict, pending: list[dict], network: bool = 
     save_json(RUNS / f"{run_date}.json", run)
     state["last_run_date"] = max(state.get("last_run_date") or run_date, run_date)
     state.setdefault("processed", {})[path.name] = hashlib.sha1(path.read_bytes()).hexdigest()
-    print(f"Run {run_date}: {len(accepted)} items to review, {len(dropped)} dropped.")
+    print(f"Run {run_date}: {len(accepted)} items published, {len(dropped)} dropped.")
     return run
 
 
@@ -609,14 +628,14 @@ def header(cfg: dict, updated: str, depth: int = 0) -> str:
     pre = "../" * depth
     return f"""<header><div class="wrap"><h1><a href="{pre}index.html" style="color:inherit;text-decoration:none">{e(cfg['site']['title'])}</a></h1>
 <p class="sub">{e(cfg['site']['subtitle'])}</p>
-<p class="meta">Updated weekly (new items appear once an approver has reviewed them). Last update: <strong>{e(updated)}</strong> (Oslo time)</p>
+<p class="meta">Updated every Monday. Last update: <strong>{e(updated)}</strong> (Oslo time)</p>
 <nav class="top"><a href="{pre}index.html#latest">This week</a><a href="{pre}index.html#upcoming">Upcoming events</a><a href="{pre}index.html#archive">Archive</a><a href="{pre}index.html#about">About</a><a href="{pre}feed.xml">RSS feed</a></nav></div></header>"""
 
 
 def footer(cfg: dict, depth: int = 0) -> str:
     pre = "../" * depth
-    return (f'<footer><div class="wrap">Maintained by {e(cfg["site"]["maintainer"])}. Summaries are written by Claude (AI) or by editors and '
-            f'checked by an approver before they appear — always check the linked source. '
+    return (f'<footer><div class="wrap">Maintained by {e(cfg["site"]["maintainer"])}. Summaries are written by Claude (AI) or by editors '
+            f'and can contain mistakes — always check the linked source. '
             f'<a href="{pre}review/">Review space</a> (editors and approvers only).</div></footer>')
 
 
@@ -669,10 +688,10 @@ def build_site(cfg: dict) -> None:
         n = len(weeks[latest])
         latest_html = f'<h2>{"This week" if latest == this_week else "Latest week"}: {e(week_label(latest))} <span class="tag">{n} item{"s" if n != 1 else ""}</span></h2>'
         if latest != this_week:
-            latest_html = '<p class="meta">No new items have been approved yet this week; showing the most recent week.</p>' + latest_html
+            latest_html = '<p class="meta">No new items yet this week; showing the most recent week.</p>' + latest_html
         latest_html += render_week(weeks[latest], categories)
     else:
-        latest_html = '<p class="meta">No items have been approved yet.</p>'
+        latest_html = '<p class="meta">No items yet.</p>'
     arch = "".join(f'<li><a href="archive/{k}.html">{e(week_label(k))}</a> <span class="tag">{len(weeks[k])}</span></li>' for k in keys)
 
     # Upcoming conferences, courses and deadlines stay visible until their date passes
@@ -691,10 +710,10 @@ def build_site(cfg: dict) -> None:
     cat_list = "".join(f"<li><strong>{e(c['name'])}</strong> — {e(c['description'])}</li>" for c in categories)
     n_src = len(cfg.get("feeds", [])) + len(cfg.get("watch_pages", [])) + len(cfg.get("event_pages", []))
     about = f"""<section id="about" class="about"><h2>About</h2>
-<p>This page tracks new research, technical reports, news, projects, policy and events relevant to the {e(cfg['site']['project'])}. It is updated once a week: every Monday morning (Oslo time) new items are collected, and they appear here after an approver has reviewed them.</p>
-<p><strong>Sections:</strong> <em>News &amp; projects</em> (project launches, FIDs, awards, contracts, partnerships, ship orders, port and terminal developments, policy news), <em>Research &amp; publications</em> (journal papers and technical or industry reports; reports whose full text is not free are marked “paywalled” and summarised only from their public page) and <em>Conferences, courses &amp; calls</em>. Every item is tagged with one topic:</p><ul>{cat_list}</ul>
-<p><strong>How it works:</strong> each Monday a script collects new items from about {n_src} organisation news feeds and pages (SINTEF and its CCS research centres gigaCCS and NCCS, NTNU, CCUS Norway, Gassnova, Northern Lights, Longship, the IEA, Global CCS Institute, IEAGHG, ZEP, DNV, Bellona, CATF, the EU Innovation Fund, DG CLIMA, the Danish Energy Agency and others) and from the OpenAlex and Crossref research databases. Claude (an AI model by Anthropic) adds web searches, removes off-topic and repeated items and writes the summaries. Registered editors can also submit items. Every link is checked automatically, and nothing appears here until an approver has approved it.</p>
-<p><strong>“You might also be interested in”:</strong> some items have a few related links on neighbouring topics (for example hydrogen or ammonia shipping, port electrification or energy policy). They were opened and checked, and approved together with the item.</p>
+<p>This page tracks new research, technical reports, news, projects, policy and events relevant to the {e(cfg['site']['project'])}. It is updated once a week: every Monday morning (Oslo time) new items are collected, checked and published here.</p>
+<p><strong>Sections:</strong> <em>News &amp; projects</em> (project launches, FIDs, awards, contracts, partnerships, ship orders, port and terminal developments, policy news), <em>Academic papers</em> (journal and conference papers), <em>Technical &amp; industry reports</em> (reports whose full text is not free are marked “paywalled” and summarised only from their public page) and <em>Conferences, courses &amp; calls</em>. Every item is tagged with one topic:</p><ul>{cat_list}</ul>
+<p><strong>How it works:</strong> each Monday a script collects new items from about {n_src} organisation news feeds and pages (SINTEF and its CCS research centres gigaCCS and NCCS, NTNU, CCUS Norway, Gassnova, Northern Lights, Longship, the IEA, Global CCS Institute, IEAGHG, ZEP, DNV, Bellona, CATF, the EU Innovation Fund, DG CLIMA, the Danish Energy Agency and others) and from the OpenAlex and Crossref research databases. Claude (an AI model by Anthropic) adds web searches, removes off-topic and repeated items and writes the summaries. Every link is checked automatically before an item is published. Registered editors can also submit items; those appear after an approver has checked them. Approvers can remove any item from this page.</p>
+<p><strong>“You might also be interested in”:</strong> some items have a few related links on neighbouring topics (for example hydrogen or ammonia shipping, port electrification or energy policy). They were opened and checked together with the item.</p>
 <p><strong>Please note:</strong> summaries and “why it matters” notes can contain mistakes. Always check the linked source before relying on an item. Items in Norwegian, Swedish or Danish keep their original title, with an English translation underneath.</p>
 <p><strong>Missing a source?</strong> Suggestions, especially Swedish and Danish CCS organisations, are welcome. Send them to the maintainer.</p>
 <p>Maintained by {e(cfg['site']['maintainer'])}. Subscribe via the <a href="feed.xml">RSS feed</a>.</p></section>"""
@@ -731,7 +750,7 @@ def build_site(cfg: dict) -> None:
         save_json(SITE / "review" / "config.json", {
             "api_url": rv.get("api_url", ""), "login_url": rv.get("login_url", ""),
             "categories": [{"key": c["key"], "name": c["name"]} for c in categories],
-            "types": [{"key": k, "name": {"paper": "Research paper", "report": "Technical report", "news": "News / project announcement",
+            "types": [{"key": k, "name": {"paper": "Academic paper (journal or conference)", "report": "Technical report", "news": "News / project announcement",
                                           "event": "Conference, course or call"}[k]} for k in TYPES],
         })
 

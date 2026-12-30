@@ -165,6 +165,16 @@ if rel:
     rec = json.loads(f.read_text())
     check("approving them adds the links to the published item", s == 200 and len(rec.get("related", [])) == 1 and rec.get("related_approved_by") == "Test Approver", rec)
 
+print("Remove an item from the public page")
+check("editor cannot remove a published item", call("/api/items/agenttest01/unpublish", {}, tok=E)[0] == 403)
+s, b, _ = call("/api/items/agenttest01/unpublish", {"reason": "local test removal"}, tok=A)
+pa, pr = REPO / "data/approved/agenttest01.json", REPO / "data/rejected/agenttest01.json"
+recr = json.loads(pr.read_text()) if pr.exists() else {}
+check("unpublish deletes data/approved/<id>.json and writes data/rejected/<id>.json",
+      s == 200 and not pa.exists() and recr.get("removed_from_public_page") and recr.get("rejected_by") == "Test Approver"
+      and recr.get("reason") == "local test removal" and "@" not in json.dumps(recr), (b, recr))
+check("removing it again → 404", call("/api/items/agenttest01/unpublish", {}, tok=A)[0] == 404)
+
 print("People")
 s, b, _ = call("/api/people", {"email": "New.Editor@Example.test", "name": "New Editor", "role": "editor"}, tok=A)
 check("approver adds an editor (email stored in lower case)", s == 200 and any(p["email"] == "new.editor@example.test" for p in call("/api/people", tok=A)[1]), b)
@@ -180,7 +190,7 @@ print("Activity log")
 s, log, _ = call("/api/log", tok=A)
 acts = {x["action"] for x in log}
 check("log records submit, edit, approve, reject, ingest and people changes",
-      {"submit", "edit", "approve", "reject", "ingest", "person_add", "person_remove"} <= acts, acts)
+      {"submit", "edit", "approve", "reject", "unpublish", "ingest", "person_add", "person_remove"} <= acts, acts)
 check("editor cannot read the log", call("/api/log", tok=E)[0] == 403)
 
 print(f"\n{OK} passed, {len(BAD)} failed")

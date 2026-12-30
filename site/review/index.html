@@ -29,6 +29,7 @@
   <section id="app" hidden>
     <nav class="tabs" role="tablist" aria-label="Review space sections">
       <button type="button" role="tab" id="tab-queue" aria-controls="p-queue" data-role="approver">Waiting for review <span class="count" id="n-queue"></span></button>
+      <button type="button" role="tab" id="tab-public" aria-controls="p-public" data-role="approver">On the public page</button>
       <button type="button" role="tab" id="tab-submit" aria-controls="p-submit">Submit an item</button>
       <button type="button" role="tab" id="tab-mine" aria-controls="p-mine">My submissions</button>
       <button type="button" role="tab" id="tab-people" aria-controls="p-people" data-role="approver">People</button>
@@ -37,13 +38,20 @@
 
     <!-- Approvers: the shared pending queue -->
     <section id="p-queue" role="tabpanel" aria-labelledby="tab-queue" hidden>
-      <p class="help">Everything new waits here: items found by the weekly agent run and items submitted by editors. Nothing here is public. <strong>Approve</strong> puts an item on the public page (it appears within a few minutes). <strong>Reject</strong> removes it, and it will never be suggested again.</p>
+      <p class="help">Items found by the weekly run are published automatically, so they do not wait here. This list holds items submitted by editors (and anything left from before 30 Dec 2026). Nothing here is public. <strong>Approve</strong> puts an item on the public page (it appears within a few minutes). <strong>Reject</strong> removes it, and it will never be suggested again.</p>
       <div class="bulk" id="bulk" hidden>
         <label><input type="checkbox" id="sel-all"> Select all</label>
         <button type="button" class="btn primary" id="bulk-approve" disabled>Approve selected</button>
         <span class="meta" id="bulk-n"></span>
       </div>
       <div id="queue"></div>
+    </section>
+
+    <!-- Approvers: what is on the public page, with a remove button -->
+    <section id="p-public" role="tabpanel" aria-labelledby="tab-public" hidden>
+      <p class="help">Everything on the public page, newest first. <strong>Remove from public page</strong> takes an item off the page (within a few minutes), and it will never be suggested again.</p>
+      <label class="filter">Search <input type="search" id="pub-q" placeholder="Words in the title or source" autocomplete="off"></label>
+      <div id="public"></div>
     </section>
 
     <!-- Everyone: submit an item -->

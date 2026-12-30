@@ -130,11 +130,12 @@ async function route(request, env, url) {
 
   requireApprover(me);
   if (p === "/api/pending" && M === "GET") return pending(env);
-  let m = p.match(/^\/api\/items\/([\w-]+)\/(edit|approve|reject)$/);
+  let m = p.match(/^\/api\/items\/([\w-]+)\/(edit|approve|reject|unpublish)$/);
   if (m && M === "POST") {
     const b = await body(request);
     if (m[2] === "edit") return edit(env, me, m[1], b);
     if (m[2] === "approve") return approve(env, me, m[1], b);
+    if (m[2] === "unpublish") return unpublish(env, me, m[1], b);
     return reject(env, me, m[1], b);
   }
   if (p === "/api/people" && M === "GET") return json((await env.DB.prepare("SELECT email, name, role, added_by, added_at FROM people ORDER BY role DESC, name").all()).results);
@@ -350,6 +351,26 @@ async function reject(env, me, id, b) {
   return json({ ok: true, message: "Rejected. It will not be suggested again." });
 }
 
+// Take an item off the public page. It is recorded as rejected, so it is never suggested again.
+async function unpublish(env, me, id, b) {
+  const path = `data/approved/${id}.json`;
+  const file = await github(env, "GET", path);
+  if (!file) fail(404, "This item is not on the public page (any more).");
+  const item = JSON.parse(b64decodeUtf8(file.content));
+  const at = nowIso();
+  const reason = clean(b.reason, 300) || null;
+  const rec = { id, url: item.url, title: item.title, doi: item.doi || null, origin: item.origin, rejected_by: me.name, rejected_at: at, reason,
+    removed_from_public_page: true, was_approved_by: item.approved_by || null };
+  const rpath = `data/rejected/${id}.json`;
+  const existing = await github(env, "GET", rpath);
+  await github(env, "PUT", rpath, { content: rec, sha: existing?.sha, message: `Remove from public page: ${String(item.title).slice(0, 60)} (by ${me.name})` });
+  await github(env, "DELETE", path, { sha: file.sha, message: `Remove from public page: ${String(item.title).slice(0, 60)} (by ${me.name})` });
+  await env.DB.prepare("UPDATE queue SET status = 'rejected', decided_by = ?, decided_by_name = ?, decided_at = ?, reason = ? WHERE id = ? AND kind = 'item'")
+    .bind(me.email, me.name, at, reason, id).run();
+  await audit(env, me, "unpublish", id, { title: item.title, reason });
+  return json({ ok: true, message: "Removed. It will be gone from the public page in a few minutes, and it will not be suggested again." });
+}
+
 // ── people ──
 async function savePerson(env, me, b) {
   const email = clean(b.email, 200).toLowerCase();
@@ -454,10 +475,10 @@ async function github(env, method, path, opts = {}) {
     "x-github-api-version": "2022-11-28", "user-agent": "ccs-review-api",
   };
   const init = { method, headers };
-  if (method === "PUT") {
+  if (method === "PUT" || method === "DELETE") {
     init.body = JSON.stringify({
       message: opts.message, branch: env.GITHUB_BRANCH, sha: opts.sha || undefined,
-      content: b64encodeUtf8(JSON.stringify(opts.content, null, 1) + "\n"),
+      content: method === "PUT" ? b64encodeUtf8(JSON.stringify(opts.content, null, 1) + "\n") : undefined,
       committer: { name: "CCS review space", email: "41898282+github-actions[bot]@users.noreply.github.com" },
     });
     headers["content-type"] = "application/json";
@@ -474,6 +495,7 @@ async function github(env, method, path, opts = {}) {
     if (r.status === 409 || r.status >= 500) { await new Promise((s) => setTimeout(s, 800 * (attempt + 1))); continue; }
     const t = await r.text();
     console.error("GitHub", method, path, r.status, t.slice(0, 300));
+    if (r.status === 401) fail(502, "The review space's key for saving to GitHub was refused (it has probably expired). Nothing was changed. Please tell Kshitij.");
     fail(502, `Could not save to GitHub (HTTP ${r.status}). Nothing was changed; please try again.`);
   }
   fail(502, "GitHub was busy. Nothing was changed; please try again.");

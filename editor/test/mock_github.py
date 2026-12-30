@@ -1,5 +1,5 @@
 """Tiny stand-in for the GitHub contents API, for local tests only.
-GET/PUT /repos/<owner>/<repo>/contents/<path> read and write files under REPO_DIR.
+GET/PUT/DELETE /repos/<owner>/<repo>/contents/<path> read and write files under REPO_DIR.
 Usage: python3 mock_github.py <repo_dir> [port]"""
 import base64, hashlib, json, sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -38,6 +38,14 @@ class H(BaseHTTPRequestHandler):
         p.write_bytes(base64.b64decode(body["content"]))
         with LOG.open("a") as f: f.write(json.dumps({"path": str(p.relative_to(ROOT)), "message": body["message"], "branch": body.get("branch"), "committer": body.get("committer")}) + "\n")
         self._send(201, {"content": {"path": str(p.relative_to(ROOT))}, "commit": {"message": body["message"]}})
+    def do_DELETE(self):
+        p = target(self.path)
+        if not p or not p.exists(): return self._send(404, {"message": "Not Found"})
+        body = json.loads(self.rfile.read(int(self.headers["content-length"])))
+        if body.get("sha") != hashlib.sha1(p.read_bytes()).hexdigest(): return self._send(409, {"message": "sha mismatch"})
+        p.unlink()
+        with LOG.open("a") as f: f.write(json.dumps({"path": str(p.relative_to(ROOT)), "message": body["message"], "branch": body.get("branch"), "deleted": True}) + "\n")
+        self._send(200, {"commit": {"message": body["message"]}})
     def log_message(self, *a): pass
 
 ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()

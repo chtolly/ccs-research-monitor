@@ -5,7 +5,7 @@
 
 A web page that is updated **once a week** with new research, technical reports, news, projects, policy and events on CO₂ capture, transport and storage networks. It was built for the CCS supply-chain optimisation project at BI Norwegian Business School and its Swedish partners. It runs in the cloud, so nobody's laptop needs to be on.
 
-Nothing goes on the public page by itself. Everything new, whether Claude found it or a person submitted it, waits in the review space until an approver approves it.
+Items found by the weekly Claude run go onto the public page by themselves once every link has passed the automatic checks (since 30 Dec 2026). Approvers can take any item off the page on the **On the public page** tab. Items submitted by people wait in the review space until an approver approves them.
 
 Maintained by Kshitij Chaudhary.
 
@@ -39,7 +39,8 @@ Editors cannot publish anything themselves.
    - Many good items? Tick them and click **Approve selected**.
 4. Sometimes there is a card "New related links for a published item". These are suggestions for an item a person submitted earlier. Approve or reject them the same way.
 5. **People**: add editors and approvers (email, name, role), change a role, or remove someone. A new person can log in at once; a removed person is locked out at once. There is always at least one approver, and you cannot remove yourself.
-6. **Activity log**: who submitted, edited, approved, rejected or added people, and when.
+6. **On the public page**: everything that is public, newest first. **Remove from public page** takes an item off (and it is never suggested again).
+7. **Activity log**: who submitted, edited, approved, rejected, removed or added people, and when.
 
 The public page records who approved each item (by name, never by email), in `data/approved/`.
 
@@ -53,9 +54,9 @@ The public page records who approved each item (by name, never by email), in `da
 |---|---|---|---|
 | Monday from 05:30 | **Collect.** A script reads about 75 news feeds, news and report pages and event lists, plus the OpenAlex and Crossref research databases. It keeps only items that are new since last week and not already published, rejected or waiting for review, and saves them to `data/candidates.json`. **When it finishes, it starts Claude.** GitHub often starts this late; if the list is missing, Claude runs the collector itself in its own sandbox. | GitHub Actions ("1 · Collect candidates") | Free |
 | right after | **Select and summarise.** Claude screens the candidates, runs up to 40 web searches, opens pages to check titles and dates, writes summaries, labels each item (news, paper, technical report, event; paywalled or not), finds 3–5 related links per item, and saves a draft in `data/inbox/`. Its instructions are in `ROUTINE.md`. Claude's own schedule (Monday 06:00 and 09:00 Oslo in winter, 07:00 and 10:00 in summer) also starts it; if this week's run is done, that run stops at once. | A Claude Code scheduled task ("routine") on Kshitij's Claude subscription | Subscription usage, no extra bill |
-| ~15 min later | **Check and send to review.** A script checks every link (also the related links), drops dead links, made-up titles, repeats and anything rejected before, and sends the rest to the review queue. | GitHub Actions ("2 · Verify & publish") | Free |
-| any time | **Approve / reject** in the review space. Each approval rebuilds the public page within a few minutes. | Cloudflare (review space) + GitHub Actions | Free |
-| Monday 12:00, again 15:15 | **Safety check.** Emails you if this week's run did not reach the review queue, was made from an old list, or a source failed 2 weeks in a row. | GitHub Actions ("3 · Check this week's run") | Free |
+| ~15 min later | **Check and send to review.** A script checks every link (also the related links), drops dead links, made-up titles, repeats and anything rejected before, and publishes the rest on the public page. | GitHub Actions ("2 · Verify & publish") | Free |
+| any time | **Approve / reject** items submitted by editors, or **remove** a published item, in the review space. Each approval rebuilds the public page within a few minutes. | Cloudflare (review space) + GitHub Actions | Free |
+| Monday 12:00, again 15:15 | **Safety check.** Emails you if this week's run was not published, was made from an old list, or a source failed 2 weeks in a row. | GitHub Actions ("3 · Check this week's run") | Free |
 
 The GitHub schedules use `timezone: Europe/Oslo`, so they stay at the same Oslo time in summer and winter. Claude's own schedule is in UTC (`0 5,8 * * 1`), so it runs an hour later in summer; that is only the backup.
 
@@ -133,7 +134,7 @@ Done once by the maintainer; the steps are here in case it has to be redone.
 
 ### Technical notes
 
-- `scripts/collect.py` collects candidates (no AI). `scripts/build.py` checks drafts, sends them to the review queue and builds the site from `data/approved/` only. `scripts/common.py` holds shared helpers.
+- `scripts/collect.py` collects candidates (no AI). `scripts/build.py` checks drafts, publishes the items that pass (writes `data/approved/`) and builds the site from `data/approved/` only. `scripts/common.py` holds shared helpers.
 - `data/approved/<id>.json`: one file per public item, with `submitted_by`, `submitted_at`, `approved_by`, `approved_at`. `data/rejected/<id>.json`: rejected items (never suggested again). `data/runs/`: one record per agent run (the daily runs before 19 Nov 2026 are there too). `data/history.json` and `data/recent_titles.json` are rebuilt from approved and rejected items and used to avoid repeats. The 27 items published before the review step were migrated as approved (`scripts/migrate_to_review.py`).
 - The review space: `site/review/` (static page on GitHub Pages) talks to two Cloudflare Workers in `editor/`: `login` (behind Cloudflare Access; signs a 14-day session) and `api` (pending queue, people and activity log in a private D1 database; writes approvals to the repository through the GitHub contents API). Pending items are never in the public repository.
 - The public page is static HTML in `_site/`, deployed by GitHub Actions to GitHub Pages. Search and the topic filter run in the browser over `items.json`; the related-links dialog is a native `<dialog>` (keyboard, Esc, close button, full-width on phones). Search engines are asked not to index it.
